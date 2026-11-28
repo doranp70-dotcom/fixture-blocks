@@ -1,0 +1,189 @@
+match_id,statshub_id,date,home,away,ft,ht,has_events
+E3-Accringt-Colchest,accrington-stanley-v-colchester-united.12rmhed,15/08/2026,Accrington,Colchester,2-2,2-1,1
+E3-Barnet-Salford,barnet-v-salford-city.1n21kmp,15/08/2026,Barnet,Salford,3-1,2-0,1
+E3-Cheltenh-Rotherha,cheltenham-town-v-rotherham-united.07y7dkr,15/08/2026,Cheltenham,Rotherham,2-1,1-0,1
+E3-Chesterf-Fleetwoo,chesterfield-v-fleetwood-town.03aap79,15/08/2026,Chesterfield,Fleetwood,0-1,0-1,1
+E3-Crawley-Crewe,crawley-town-v-crewe-alexandra.10p8p2y,15/08/2026,Crawley,Crewe,0-1,0-0,1
+E3-Gillingh-Walsall,gillingham-v-walsall.0gdxhtg,15/08/2026,Gillingham,Walsall,0-3,0-0,1
+E3-Grimsby-Exeter,grimsby-town-v-exeter-city.1d4v2bv,15/08/2026,Grimsby,Exeter,1-0,1-0,1
+E3-Newport-Rochdale,newport-county-v-rochdale.049hm3y,15/08/2026,Newport,Rochdale,3-0,2-0,1
+E3-Northamp-Swindon,northampton-town-v-swindon-town.1q5hdjw,15/08/2026,Northampton,Swindon,0-0,0-0,1
+E3-Oldham-PortVale,oldham-athletic-v-port-vale.09t7edd,15/08/2026,Oldham,Port Vale,2-0,0-0,1
+E3-Tranmere-Shrewsbu,tranmere-rovers-v-shrewsbury-town.1iahlms,15/08/2026,Tranmere,Shrewsbury,2-0,1-0,1
+E3-York-BristolR,york-city-v-bristol-rovers.0s04xqd,15/08/2026,York,Bristol Rovers,3-2,0-1,1
+E3-BristolR-Newport,bristol-rovers-v-newport-county.1ij359y,22/08/2026,Bristol Rovers,Newport,5-3,1-1,1
+E3-Colchest-Oldham,colchester-united-v-oldham-athletic.1xphsrd,22/08/2026,Colchester,Oldham,2-1,0-1,1
+E3-Crewe-Northamp,crewe-alexandra-v-northampton-town.1c7krzd,22/08/2026,Crewe,Northampton,1-0,0-0,1
+E3-Exeter-Accringt,exeter-city-v-accrington-stanley.1c94a37,22/08/2026,Exeter,Accrington,2-0,2-0,1
+E3-Fleetwoo-Gillingh,fleetwood-town-v-gillingham.0z26gm1,22/08/2026,Fleetwood,Gillingham,0-0,0-0,1
+E3-PortVale-Tranmere,port-vale-v-tranmere-rovers.0dhuxih,22/08/2026,Port Vale,Tranmere,1-1,1-0,1
+E3-Rochdale-Crawley,rochdale-v-crawley-town.0db1yqr,22/08/2026,Rochdale,Crawley,1-2,0-1,1
+E3-Rotherha-York,rotherham-united-v-york-city.00toz8n,22/08/2026,Rotherham,York,1-1,1-1,1
+E3-Salford-Chesterf,salford-city-v-chesterfield.02zwyyc,22/08/2026,Salford,Chesterfield,0-1,0-1,1
+E3-Shrewsbu-Barnet,shrewsbury-town-v-barnet.0yri8y5,22/08/2026,Shrewsbury,Barnet,1-3,1-1,1
+E3-Swindon-Cheltenh,swindon-town-v-cheltenham-town.0nfzo98,22/08/2026,Swindon,Cheltenham,2-1,1-0,1
+E3-Walsall-Grimsby,walsall-v-grimsby-town.0fw8vj4,22/08/2026,Walsall,Grimsby,0-0,0-0,1
+E3-Barnet-Cheltenh,barnet-v-cheltenham-town.0dgtr87,29/08/2026,Barnet,Cheltenham,2-2,1-0,1
+E3-Colchest-Rochdale,colchester-united-v-rochdale.0gtm9l7,29/08/2026,Colchester,Rochdale,1-0,,0
+E3-Crawley-BristolR,crawley-town-v-bristol-rovers.0jsu9u0,29/08/2026,Crawley,Bristol Rovers,0-2,,0
+E3-Gillingh-Northamp,gillingham-v-northampton-town.17si1zj,29/08/2026,Gillingham,Northampton,1-1,,0
+E3-Grimsby-Fleetwoo,grimsby-town-v-fleetwood-town.0svzi9l,29/08/2026,Grimsby,Fleetwood,2-2,1-1,1
+E3-Newport-Tranmere,newport-county-v-tranmere-rovers.01tdr3e,29/08/2026,Newport,Tranmere,2-2,,0
+E3-Oldham-Swindon,oldham-athletic-v-swindon-town.1ogbenf,29/08/2026,Oldham,Swindon,3-0,,0
+E3-PortVale-Crewe,port-vale-v-crewe-alexandra.1ppb5mh,29/08/2026,Port Vale,Crewe,0-0,0-0,1
+E3-Rotherha-Chesterf,rotherham-united-v-chesterfield.1vuyqwz,29/08/2026,Rotherham,Chesterfield,2-1,1-0,1
+E3-Shrewsbu-Salford,shrewsbury-town-v-salford-city.1uazyew,29/08/2026,Shrewsbury,Salford,1-0,,0
+E3-Walsall-Accringt,walsall-v-accrington-stanley.0mhlbq7,29/08/2026,Walsall,Accrington,3-2,,0
+E3-York-Exeter,york-city-v-exeter-city.13pq6vb,29/08/2026,York,Exeter,2-1,,0
+E3-Accringt-Grimsby,accrington-stanley-v-grimsby-town.0uvegzv,01/09/2026,Accrington,Grimsby,2-2,,0
+E3-BristolR-Colchest,bristol-rovers-v-colchester-united.1am5pqw,01/09/2026,Bristol Rovers,Colchester,2-0,,0
+E3-Cheltenh-York,cheltenham-town-v-york-city.1ci2qew,01/09/2026,Cheltenham,York,3-2,,0
+E3-Chesterf-Gillingh,chesterfield-v-gillingham.1fv2xl7,01/09/2026,Chesterfield,Gillingham,1-1,,0
+E3-Crewe-Walsall,crewe-alexandra-v-walsall.1qdn2s5,01/09/2026,Crewe,Walsall,2-2,,0
+E3-Exeter-Barnet,exeter-city-v-barnet.1g557cz,01/09/2026,Exeter,Barnet,1-1,,0
+E3-Fleetwoo-Oldham,fleetwood-town-v-oldham-athletic.1brnx6v,01/09/2026,Fleetwood,Oldham,1-1,,0
+E3-Northamp-Crawley,northampton-town-v-crawley-town.14a7d8s,01/09/2026,Northampton,Crawley,1-1,,0
+E3-Rochdale-Shrewsbu,rochdale-v-shrewsbury-town.03p5209,01/09/2026,Rochdale,Shrewsbury,3-0,,0
+E3-Salford-Newport,salford-city-v-newport-county.1tbo6g7,01/09/2026,Salford,Newport,2-1,,0
+E3-Swindon-PortVale,swindon-town-v-port-vale.03xwklm,01/09/2026,Swindon,Port Vale,3-1,,0
+E3-Tranmere-Rotherha,tranmere-rovers-v-rotherham-united.10m7ama,01/09/2026,Tranmere,Rotherham,2-2,,0
+E3-Accringt-Crawley,accrington-stanley-v-crawley-town.0wi81n5,05/09/2026,Accrington,Crawley,3-2,,0
+E3-BristolR-Rotherha,bristol-rovers-v-rotherham-united.1h5b01c,05/09/2026,Bristol Rovers,Rotherham,1-0,,0
+E3-Cheltenh-Grimsby,cheltenham-town-v-grimsby-town.0i2uijl,05/09/2026,Cheltenham,Grimsby,2-2,,0
+E3-Chesterf-Barnet,chesterfield-v-barnet.1rzs5c1,05/09/2026,Chesterfield,Barnet,3-3,,0
+E3-Crewe-York,crewe-alexandra-v-york-city.1bqe0r9,05/09/2026,Crewe,York,1-1,,0
+E3-Exeter-Walsall,exeter-city-v-walsall.0pc2owy,05/09/2026,Exeter,Walsall,0-0,,0
+E3-Fleetwoo-Shrewsbu,fleetwood-town-v-shrewsbury-town.0ooczt5,05/09/2026,Fleetwood,Shrewsbury,2-0,,0
+E3-Northamp-Newport,northampton-town-v-newport-county.0nka1kq,05/09/2026,Northampton,Newport,1-0,,0
+E3-Rochdale-Gillingh,rochdale-v-gillingham.00d3af2,05/09/2026,Rochdale,Gillingham,1-4,,0
+E3-Salford-PortVale,salford-city-v-port-vale.0ranqys,05/09/2026,Salford,Port Vale,1-0,,0
+E3-Swindon-Colchest,swindon-town-v-colchester-united.1s1v7w1,05/09/2026,Swindon,Colchester,3-1,,0
+E3-Tranmere-Oldham,tranmere-rovers-v-oldham-athletic.0wksos2,05/09/2026,Tranmere,Oldham,2-0,,0
+E3-Barnet-Accringt,barnet-v-accrington-stanley.0z4g31w,12/09/2026,Barnet,Accrington,2-1,,0
+E3-Colchest-Crewe,colchester-united-v-crewe-alexandra.12cwmz5,12/09/2026,Colchester,Crewe,1-1,,0
+E3-Crawley-Cheltenh,crawley-town-v-cheltenham-town.0xf6xap,12/09/2026,Crawley,Cheltenham,1-3,,0
+E3-Gillingh-Tranmere,gillingham-v-tranmere-rovers.1n74udp,12/09/2026,Gillingham,Tranmere,2-0,,0
+E3-Grimsby-BristolR,grimsby-town-v-bristol-rovers.1oez3x2,12/09/2026,Grimsby,Bristol Rovers,2-0,,0
+E3-Newport-Fleetwoo,newport-county-v-fleetwood-town.1lp3pgn,12/09/2026,Newport,Fleetwood,1-1,,0
+E3-Oldham-Chesterf,oldham-athletic-v-chesterfield.16pucgp,12/09/2026,Oldham,Chesterfield,1-2,,0
+E3-PortVale-Exeter,port-vale-v-exeter-city.0yumxly,12/09/2026,Port Vale,Exeter,1-0,,0
+E3-Rotherha-Salford,rotherham-united-v-salford-city.1iur35i,12/09/2026,Rotherham,Salford,3-3,,0
+E3-Shrewsbu-Northamp,shrewsbury-town-v-northampton-town.11ifk18,12/09/2026,Shrewsbury,Northampton,2-0,,0
+E3-Walsall-Rochdale,walsall-v-rochdale.1wqrz5n,12/09/2026,Walsall,Rochdale,0-0,,0
+E3-York-Swindon,york-city-v-swindon-town.0025ona,12/09/2026,York,Swindon,4-0,,0
+E3-Accringt-Newport,accrington-stanley-v-newport-county.0acfaic,19/09/2026,Accrington,Newport,0-0,0-0,1
+E3-Barnet-Fleetwoo,barnet-v-fleetwood-town.1xgf0fm,19/09/2026,Barnet,Fleetwood,3-1,1-1,1
+E3-Chesterf-York,chesterfield-v-york-city.05ucno2,19/09/2026,Chesterfield,York,2-0,0-0,1
+E3-Colchest-Cheltenh,colchester-united-v-cheltenham-town.08g51ex,19/09/2026,Colchester,Cheltenham,1-1,0-0,1
+E3-Crewe-Shrewsbu,crewe-alexandra-v-shrewsbury-town.0clmish,19/09/2026,Crewe,Shrewsbury,1-1,1-1,1
+E3-Exeter-Tranmere,exeter-city-v-tranmere-rovers.0fy7bva,19/09/2026,Exeter,Tranmere,0-0,0-0,1
+E3-Gillingh-BristolR,gillingham-v-bristol-rovers.1qrpj1w,19/09/2026,Gillingham,Bristol Rovers,3-0,0-0,1
+E3-Grimsby-Crawley,grimsby-town-v-crawley-town.0ay72t4,19/09/2026,Grimsby,Crawley,2-0,2-0,1
+E3-Northamp-Rotherha,northampton-town-v-rotherham-united.1ryzmba,19/09/2026,Northampton,Rotherham,0-1,0-0,1
+E3-Rochdale-Oldham,rochdale-v-oldham-athletic.0z0mruy,19/09/2026,Rochdale,Oldham,2-0,1-0,1
+E3-Salford-Swindon,salford-city-v-swindon-town.0rwe77u,19/09/2026,Salford,Swindon,1-0,0-0,1
+E3-Walsall-PortVale,walsall-v-port-vale.1f26gmh,19/09/2026,Walsall,Port Vale,2-0,1-0,1
+E3-BristolR-Exeter,bristol-rovers-v-exeter-city.0zvnfze,26/09/2026,Bristol Rovers,Exeter,1-0,0-0,1
+E3-Cheltenh-Chesterf,cheltenham-town-v-chesterfield.1yntl2f,26/09/2026,Cheltenham,Chesterfield,2-1,2-0,1
+E3-Fleetwoo-Rochdale,fleetwood-town-v-rochdale.0resdwr,26/09/2026,Fleetwood,Rochdale,1-2,1-2,1
+E3-Newport-Grimsby,newport-county-v-grimsby-town.092ynjd,26/09/2026,Newport,Grimsby,2-1,0-0,1
+E3-Oldham-Salford,oldham-athletic-v-salford-city.13031xy,26/09/2026,Oldham,Salford,1-4,1-2,1
+E3-Rotherha-Crewe,rotherham-united-v-crewe-alexandra.0nb6rlg,26/09/2026,Rotherham,Crewe,1-1,1-1,1
+E3-Shrewsbu-Colchest,shrewsbury-town-v-colchester-united.1lb904v,26/09/2026,Shrewsbury,Colchester,2-2,1-1,1
+E3-Swindon-Accringt,swindon-town-v-accrington-stanley.0s3sy82,26/09/2026,Swindon,Accrington,1-1,1-1,1
+E3-Tranmere-Walsall,tranmere-rovers-v-walsall.1g8yjt5,26/09/2026,Tranmere,Walsall,1-1,0-0,1
+E3-York-Gillingh,york-city-v-gillingham.037zwvg,26/09/2026,York,Gillingham,3-0,1-0,1
+E3-Accringt-Cheltenh,accrington-stanley-v-cheltenham-town.0gi92g8,03/10/2026,Accrington,Cheltenham,2-0,0-0,1
+E3-Chesterf-Tranmere,chesterfield-v-tranmere-rovers.03ntiik,03/10/2026,Chesterfield,Tranmere,4-2,1-0,1
+E3-Crewe-BristolR,crewe-alexandra-v-bristol-rovers.1h458t7,03/10/2026,Crewe,Bristol Rovers,3-1,2-0,1
+E3-Exeter-Rotherha,exeter-city-v-rotherham-united.1kv20e3,03/10/2026,Exeter,Rotherham,1-0,0-0,1
+E3-Gillingh-Newport,gillingham-v-newport-county.11nixgi,03/10/2026,Gillingham,Newport,0-0,0-0,1
+E3-Grimsby-Shrewsbu,grimsby-town-v-shrewsbury-town.0yw3rft,03/10/2026,Grimsby,Shrewsbury,1-2,0-1,1
+E3-Rochdale-Swindon,rochdale-v-swindon-town.0ne3qa3,03/10/2026,Rochdale,Swindon,1-0,0-0,1
+E3-Salford-Fleetwoo,salford-city-v-fleetwood-town.126vsoc,03/10/2026,Salford,Fleetwood,1-0,0-0,1
+E3-BristolR-Barnet,bristol-rovers-v-barnet.0qazsnc,10/10/2026,Bristol Rovers,Barnet,1-3,1-0,1
+E3-Cheltenh-Salford,cheltenham-town-v-salford-city.0x8g3a7,10/10/2026,Cheltenham,Salford,0-2,0-0,1
+E3-Crawley-Chesterf,crawley-town-v-chesterfield.1516q0l,10/10/2026,Crawley,Chesterfield,2-2,0-1,1
+E3-Fleetwoo-Walsall,fleetwood-town-v-walsall.08uyi4j,10/10/2026,Fleetwood,Walsall,1-1,0-0,1
+E3-Newport-Colchest,newport-county-v-colchester-united.1gbxekw,10/10/2026,Newport,Colchester,1-0,0-0,1
+E3-Oldham-Accringt,oldham-athletic-v-accrington-stanley.0uet6wi,10/10/2026,Oldham,Accrington,0-0,0-0,1
+E3-PortVale-Grimsby,port-vale-v-grimsby-town.1kl7mum,10/10/2026,Port Vale,Grimsby,1-0,1-0,1
+E3-Rotherha-Gillingh,rotherham-united-v-gillingham.0gvvq2h,10/10/2026,Rotherham,Gillingham,1-4,1-1,1
+E3-Shrewsbu-Exeter,shrewsbury-town-v-exeter-city.1inp3xo,10/10/2026,Shrewsbury,Exeter,0-1,0-0,1
+E3-Swindon-Crewe,swindon-town-v-crewe-alexandra.1thetnz,10/10/2026,Swindon,Crewe,0-1,0-0,1
+E3-Tranmere-Rochdale,tranmere-rovers-v-rochdale.17csb0z,10/10/2026,Tranmere,Rochdale,1-1,1-0,1
+E3-York-Northamp,york-city-v-northampton-town.1e7j0yt,10/10/2026,York,Northampton,1-1,0-1,1
+E3-Accringt-Gillingh,accrington-stanley-v-gillingham.00w5n0c,17/10/2026,Accrington,Gillingham,3-1,2-1,1
+E3-Colchest-Exeter,colchester-united-v-exeter-city.1i9rrfy,17/10/2026,Colchester,Exeter,0-0,0-0,1
+E3-Crewe-Rochdale,crewe-alexandra-v-rochdale.1f9ki9w,17/10/2026,Crewe,Rochdale,3-2,2-0,1
+E3-Fleetwoo-Rotherha,fleetwood-town-v-rotherham-united.1inj7gm,17/10/2026,Fleetwood,Rotherham,2-0,0-0,1
+E3-Grimsby-Northamp,grimsby-town-v-northampton-town.1tvvajx,17/10/2026,Grimsby,Northampton,0-2,0-1,1
+E3-Newport-York,newport-county-v-york-city.0yuz2mm,17/10/2026,Newport,York,1-1,0-1,1
+E3-Oldham-Cheltenh,oldham-athletic-v-cheltenham-town.0udvmxk,17/10/2026,Oldham,Cheltenham,4-1,3-1,1
+E3-PortVale-Chesterf,port-vale-v-chesterfield.0d2jfgf,17/10/2026,Port Vale,Chesterfield,1-0,1-0,1
+E3-Salford-Crawley,salford-city-v-crawley-town.1e7xwkx,17/10/2026,Salford,Crawley,2-1,1-0,1
+E3-Shrewsbu-BristolR,shrewsbury-town-v-bristol-rovers.1przua6,17/10/2026,Shrewsbury,Bristol Rovers,1-0,0-0,1
+E3-Swindon-Walsall,swindon-town-v-walsall.1dlvm17,17/10/2026,Swindon,Walsall,1-1,1-0,1
+E3-Tranmere-Barnet,tranmere-rovers-v-barnet.0bl4mu9,17/10/2026,Tranmere,Barnet,1-2,1-0,1
+E3-Barnet-Swindon,barnet-v-swindon-town.0zegfls,20/10/2026,Barnet,Swindon,1-3,0-3,1
+E3-BristolR-Salford,bristol-rovers-v-salford-city.1ca3gvp,20/10/2026,Bristol Rovers,Salford,1-2,0-2,1
+E3-Cheltenh-Fleetwoo,cheltenham-town-v-fleetwood-town.1ps4w2c,20/10/2026,Cheltenham,Fleetwood,4-2,3-0,1
+E3-Chesterf-Colchest,chesterfield-v-colchester-united.03ebkuj,20/10/2026,Chesterfield,Colchester,1-1,1-0,1
+E3-Crawley-Shrewsbu,crawley-town-v-shrewsbury-town.0wt5ne5,20/10/2026,Crawley,Shrewsbury,2-3,1-0,1
+E3-Exeter-Crewe,exeter-city-v-crewe-alexandra.0j51iaw,20/10/2026,Exeter,Crewe,2-0,1-0,1
+E3-Gillingh-PortVale,gillingham-v-port-vale.16hlslz,20/10/2026,Gillingham,Port Vale,1-1,1-0,1
+E3-Northamp-Tranmere,northampton-town-v-tranmere-rovers.08nkz28,20/10/2026,Northampton,Tranmere,0-1,0-1,1
+E3-Rochdale-Grimsby,rochdale-v-grimsby-town.1ws0la1,20/10/2026,Rochdale,Grimsby,2-2,1-0,1
+E3-Rotherha-Newport,rotherham-united-v-newport-county.0x35iqy,20/10/2026,Rotherham,Newport,2-2,2-1,1
+E3-Walsall-Oldham,walsall-v-oldham-athletic.1sn9p3w,20/10/2026,Walsall,Oldham,3-0,2-0,1
+E3-York-Accringt,york-city-v-accrington-stanley.18ppf0u,20/10/2026,York,Accrington,1-1,0-0,1
+E3-Barnet-Oldham,barnet-v-oldham-athletic.1ojx5ug,24/10/2026,Barnet,Oldham,1-1,1-0,1
+E3-BristolR-Swindon,bristol-rovers-v-swindon-town.1qqoo6o,24/10/2026,Bristol Rovers,Swindon,0-0,0-0,1
+E3-Cheltenh-Newport,cheltenham-town-v-newport-county.1eollz7,24/10/2026,Cheltenham,Newport,1-0,1-0,1
+E3-Chesterf-Crewe,chesterfield-v-crewe-alexandra.0nlcr06,24/10/2026,Chesterfield,Crewe,5-1,5-0,1
+E3-Crawley-Tranmere,crawley-town-v-tranmere-rovers.0j2kjb2,24/10/2026,Crawley,Tranmere,1-1,0-0,1
+E3-Exeter-Fleetwoo,exeter-city-v-fleetwood-town.1hhfw7w,24/10/2026,Exeter,Fleetwood,2-1,0-0,1
+E3-Gillingh-Grimsby,gillingham-v-grimsby-town.1usyui4,24/10/2026,Gillingham,Grimsby,1-4,1-1,1
+E3-Northamp-Colchest,northampton-town-v-colchester-united.1wb8q8k,24/10/2026,Northampton,Colchester,2-0,1-0,1
+E3-Rochdale-Accringt,rochdale-v-accrington-stanley.079g38l,24/10/2026,Rochdale,Accrington,0-5,0-3,1
+E3-Rotherha-Shrewsbu,rotherham-united-v-shrewsbury-town.1sun10m,24/10/2026,Rotherham,Shrewsbury,3-3,2-1,1
+E3-York-PortVale,york-city-v-port-vale.0wtchfm,24/10/2026,York,Port Vale,2-0,0-0,1
+E3-Walsall-Salford,walsall-v-salford-city.1ne224j,26/10/2026,Walsall,Salford,2-4,0-1,1
+E3-Barnet-York,barnet-v-york-city.1c2hn2d,27/10/2026,Barnet,York,3-1,1-1,1
+E3-Newport-Chesterf,newport-county-v-chesterfield.1v0ki25,30/10/2026,Newport,Chesterfield,4-1,4-0,1
+E3-Accringt-Northamp,accrington-stanley-v-northampton-town.1nggxe8,31/10/2026,Accrington,Northampton,1-1,1-0,1
+E3-Colchest-Walsall,colchester-united-v-walsall.0wy004z,31/10/2026,Colchester,Walsall,1-3,1-1,1
+E3-Crewe-Barnet,crewe-alexandra-v-barnet.12ibtq3,31/10/2026,Crewe,Barnet,1-1,0-1,1
+E3-Fleetwoo-BristolR,fleetwood-town-v-bristol-rovers.1k3w45x,31/10/2026,Fleetwood,Bristol Rovers,3-1,1-0,1
+E3-Grimsby-York,grimsby-town-v-york-city.1ne2nwg,31/10/2026,Grimsby,York,5-2,2-2,1
+E3-Oldham-Crawley,oldham-athletic-v-crawley-town.1m9jbra,31/10/2026,Oldham,Crawley,0-1,0-0,1
+E3-PortVale-Rochdale,port-vale-v-rochdale.1soinbe,31/10/2026,Port Vale,Rochdale,4-2,3-0,1
+E3-Salford-Exeter,salford-city-v-exeter-city.13sbqq5,31/10/2026,Salford,Exeter,2-1,0-1,1
+E3-Shrewsbu-Gillingh,shrewsbury-town-v-gillingham.1ii7caf,31/10/2026,Shrewsbury,Gillingham,1-2,0-1,1
+E3-Swindon-Rotherha,swindon-town-v-rotherham-united.1r99mz7,31/10/2026,Swindon,Rotherham,2-1,1-0,1
+E3-Tranmere-Cheltenh,tranmere-rovers-v-cheltenham-town.0jml8u3,31/10/2026,Tranmere,Cheltenham,3-1,3-1,1
+E3-Northamp-Oldham,northampton-town-v-oldham-athletic.0iz9hvb,03/11/2026,Northampton,Oldham,0-1,0-0,1
+E3-BristolR-Chesterf,bristol-rovers-v-chesterfield.065lobh,14/11/2026,Bristol Rovers,Chesterfield,0-2,0-1,1
+E3-Colchest-Gillingh,colchester-united-v-gillingham.1r0p8xd,14/11/2026,Colchester,Gillingham,2-0,0-0,1
+E3-Crewe-Newport,crewe-alexandra-v-newport-county.1cux8da,14/11/2026,Crewe,Newport,2-2,0-2,1
+E3-Exeter-Cheltenh,exeter-city-v-cheltenham-town.14iwkd9,14/11/2026,Exeter,Cheltenham,1-0,0-0,1
+E3-Fleetwoo-Tranmere,fleetwood-town-v-tranmere-rovers.143qg34,14/11/2026,Fleetwood,Tranmere,1-0,0-0,1
+E3-PortVale-Accringt,port-vale-v-accrington-stanley.07vzr2h,14/11/2026,Port Vale,Accrington,4-2,2-0,1
+E3-Rochdale-York,rochdale-v-york-city.0apomm2,14/11/2026,Rochdale,York,0-1,0-0,1
+E3-Salford-Northamp,salford-city-v-northampton-town.0qpx4m4,14/11/2026,Salford,Northampton,1-1,0-1,1
+E3-Shrewsbu-Oldham,shrewsbury-town-v-oldham-athletic.18du614,14/11/2026,Shrewsbury,Oldham,2-1,0-0,1
+E3-Swindon-Grimsby,swindon-town-v-grimsby-town.0r7xnnk,14/11/2026,Swindon,Grimsby,1-4,0-2,1
+E3-Accringt-Salford,accrington-stanley-v-salford-city.01igx5z,21/11/2026,Accrington,Salford,1-1,0-0,1
+E3-Barnet-PortVale,barnet-v-port-vale.0lxmslm,21/11/2026,Barnet,Port Vale,2-1,1-1,1
+E3-Cheltenh-BristolR,cheltenham-town-v-bristol-rovers.1f0lbgj,21/11/2026,Cheltenham,Bristol Rovers,0-3,0-2,1
+E3-Chesterf-Shrewsbu,chesterfield-v-shrewsbury-town.0o3tx0q,21/11/2026,Chesterfield,Shrewsbury,4-1,3-1,1
+E3-Crawley-Fleetwoo,crawley-town-v-fleetwood-town.1n1ywu2,21/11/2026,Crawley,Fleetwood,2-1,1-0,1
+E3-Gillingh-Crewe,gillingham-v-crewe-alexandra.0tx3hih,21/11/2026,Gillingham,Crewe,3-3,2-1,1
+E3-Grimsby-Rotherha,grimsby-town-v-rotherham-united.0ooax3i,21/11/2026,Grimsby,Rotherham,0-0,0-0,1
+E3-Newport-Swindon,newport-county-v-swindon-town.199obwn,21/11/2026,Newport,Swindon,2-0,2-0,1
+E3-Northamp-Rochdale,northampton-town-v-rochdale.1tzn5mu,21/11/2026,Northampton,Rochdale,3-2,1-0,1
+E3-Oldham-Exeter,oldham-athletic-v-exeter-city.1nedozf,21/11/2026,Oldham,Exeter,1-1,1-0,1
+E3-Tranmere-Colchest,tranmere-rovers-v-colchester-united.1x15jji,21/11/2026,Tranmere,Colchester,2-1,1-1,1
+E3-York-Walsall,york-city-v-walsall.1oc27rf,21/11/2026,York,Walsall,0-0,0-0,1
+E3-Crawley-Barnet,crawley-town-v-barnet.0626qi0,24/11/2026,Crawley,Barnet,0-0,0-0,1
+E3-PortVale-Northamp,port-vale-v-northampton-town.0zk6dlo,24/11/2026,Port Vale,Northampton,1-1,0-0,1

@@ -1,0 +1,181 @@
+match_id,statshub_id,date,home,away,ft,ht,has_events
+E2-Barnsley-Bromley,barnsley-v-bromley.1xrlfp0,15/08/2026,Barnsley,Bromley,0-1,0-0,1
+E2-Blackpoo-Wycombe,blackpool-v-wycombe-wanderers.1u5gujk,15/08/2026,Blackpool,Wycombe,1-1,0-1,1
+E2-Bradford-Peterbor,bradford-city-v-peterborough-united.1lqsg4h,15/08/2026,Bradford,Peterborough,2-0,0-0,1
+E2-Burton-Stevenag,burton-albion-v-stevenage.074244a,15/08/2026,Burton,Stevenage,1-1,0-0,1
+E2-Cambridg-Wigan,cambridge-united-v-wigan-athletic.0s8zq1t,15/08/2026,Cambridge,Wigan,3-2,2-0,1
+E2-Huddersf-AFCWimbl,huddersfield-town-v-afc-wimbledon.0dugtdg,15/08/2026,Huddersfield,AFC Wimbledon,3-0,2-0,1
+E2-LeytonOr-Sheffiel,leyton-orient-v-sheffield-wednesday.0vlay3f,15/08/2026,Leyton Orient,Sheffield Wed,1-2,1-1,1
+E2-Mansfiel-Doncaste,mansfield-town-v-doncaster-rovers.1ya9zm3,15/08/2026,Mansfield,Doncaster,2-1,1-0,1
+E2-NottsCou-Leiceste,notts-county-v-leicester-city.07ujga0,15/08/2026,Notts County,Leicester,1-1,0-0,1
+E2-Oxford-MKDons,oxford-united-v-milton-keynes-dons.1voctpa,15/08/2026,Oxford,MK Dons,2-2,1-2,1
+E2-Plymouth-Stockpor,plymouth-argyle-v-stockport-county.1485wbs,15/08/2026,Plymouth,Stockport,1-3,0-2,1
+E2-Reading-Luton,reading-v-luton-town.1bhdrjz,15/08/2026,Reading,Luton,3-4,3-1,1
+E2-Sheffiel-Bradford,sheffield-wednesday-v-bradford-city.1y6qobh,20/08/2026,Sheffield Wed,Bradford,0-1,0-0,1
+E2-AFCWimbl-Reading,afc-wimbledon-v-reading.08o2ofz,22/08/2026,AFC Wimbledon,Reading,0-0,0-0,1
+E2-Bromley-Cambridg,bromley-v-cambridge-united.1jy7qx0,22/08/2026,Bromley,Cambridge,1-1,0-0,1
+E2-Doncaste-Barnsley,doncaster-rovers-v-barnsley.1ujak19,22/08/2026,Doncaster,Barnsley,0-0,0-0,1
+E2-Leiceste-Burton,leicester-city-v-burton-albion.0gmpovt,22/08/2026,Leicester,Burton,1-2,1-2,1
+E2-Luton-NottsCou,luton-town-v-notts-county.17okca6,22/08/2026,Luton,Notts County,2-2,1-1,1
+E2-MKDons-Huddersf,milton-keynes-dons-v-huddersfield-town.1sjpdye,22/08/2026,MK Dons,Huddersfield,1-1,0-1,1
+E2-Peterbor-Mansfiel,peterborough-united-v-mansfield-town.13j1u9i,22/08/2026,Peterborough,Mansfield,2-1,0-0,1
+E2-Stevenag-Oxford,stevenage-v-oxford-united.0ic3lti,22/08/2026,Stevenage,Oxford,1-2,0-0,1
+E2-Stockpor-Blackpoo,stockport-county-v-blackpool.14ta8l0,22/08/2026,Stockport,Blackpool,1-2,0-2,1
+E2-Wigan-LeytonOr,wigan-athletic-v-leyton-orient.0r156ee,22/08/2026,Wigan,Leyton Orient,0-2,0-1,1
+E2-Wycombe-Plymouth,wycombe-wanderers-v-plymouth-argyle.1en2ofe,22/08/2026,Wycombe,Plymouth,1-1,0-1,1
+E2-Blackpoo-Peterbor,blackpool-v-peterborough-united.0hhy395,29/08/2026,Blackpool,Peterborough,4-0,2-0,1
+E2-Cambridg-Huddersf,cambridge-united-v-huddersfield-town.15rykm6,29/08/2026,Cambridge,Huddersfield,1-2,0-0,1
+E2-LeytonOr-Barnsley,leyton-orient-v-barnsley.1nyp93d,29/08/2026,Leyton Orient,Barnsley,1-3,0-1,1
+E2-MKDons-Leiceste,milton-keynes-dons-v-leicester-city.0pq92z6,29/08/2026,MK Dons,Leicester,0-0,0-0,1
+E2-NottsCou-Burton,notts-county-v-burton-albion.15r4ini,29/08/2026,Notts County,Burton,2-1,0-1,1
+E2-Plymouth-Bradford,plymouth-argyle-v-bradford-city.1hwdbqz,29/08/2026,Plymouth,Bradford,2-0,1-0,1
+E2-Sheffiel-Bromley,sheffield-wednesday-v-bromley.07naxr3,29/08/2026,Sheffield Wed,Bromley,7-2,3-0,1
+E2-Stevenag-Doncaste,stevenage-v-doncaster-rovers.043yarl,29/08/2026,Stevenage,Doncaster,2-2,0-0,1
+E2-Stockpor-Wycombe,stockport-county-v-wycombe-wanderers.0hh9elr,29/08/2026,Stockport,Wycombe,5-1,2-1,1
+E2-AFCWimbl-Wigan,afc-wimbledon-v-wigan-athletic.1h24lx2,30/08/2026,AFC Wimbledon,Wigan,1-0,0-0,1
+E2-Mansfiel-Luton,mansfield-town-v-luton-town.18xeuip,30/08/2026,Mansfield,Luton,5-2,3-0,1
+E2-Bradford-Cambridg,bradford-city-v-cambridge-united.0zeq0nq,01/09/2026,Bradford,Cambridge,1-2,0-0,1
+E2-Bromley-LeytonOr,bromley-v-leyton-orient.0ipxj5a,01/09/2026,Bromley,Leyton Orient,0-5,0-1,1
+E2-Doncaste-NottsCou,doncaster-rovers-v-notts-county.0yry0mp,01/09/2026,Doncaster,Notts County,1-1,1-0,1
+E2-Huddersf-Oxford,huddersfield-town-v-oxford-united.034vwnu,01/09/2026,Huddersfield,Oxford,3-1,0-0,1
+E2-Leiceste-Plymouth,leicester-city-v-plymouth-argyle.189xepp,01/09/2026,Leicester,Plymouth,2-0,2-0,1
+E2-Peterbor-Stevenag,peterborough-united-v-stevenage.1vw6l3m,01/09/2026,Peterborough,Stevenage,0-0,0-0,1
+E2-Wycombe-Sheffiel,wycombe-wanderers-v-sheffield-wednesday.09o8x35,01/09/2026,Wycombe,Sheffield Wed,1-2,1-2,1
+E2-Barnsley-Blackpoo,barnsley-v-blackpool.0k7gyf5,02/09/2026,Barnsley,Blackpool,2-1,0-0,1
+E2-Burton-AFCWimbl,burton-albion-v-afc-wimbledon.0vtiov1,02/09/2026,Burton,AFC Wimbledon,4-1,2-1,1
+E2-Luton-Stockpor,luton-town-v-stockport-county.0zsaqyh,02/09/2026,Luton,Stockport,2-0,0-0,1
+E2-Reading-Mansfiel,reading-v-mansfield-town.1kfysl5,02/09/2026,Reading,Mansfield,5-0,3-0,1
+E2-Wigan-MKDons,wigan-athletic-v-milton-keynes-dons.13znksa,02/09/2026,Wigan,MK Dons,3-1,1-0,1
+E2-Barnsley-Stevenag,barnsley-v-stevenage.046st6w,05/09/2026,Barnsley,Stevenage,1-5,,0
+E2-Bradford-Mansfiel,bradford-city-v-mansfield-town.1bomdwz,05/09/2026,Bradford,Mansfield,1-0,,0
+E2-Burton-Cambridg,burton-albion-v-cambridge-united.0n4zbgn,05/09/2026,Burton,Cambridge,2-2,,0
+E2-Doncaste-Plymouth,doncaster-rovers-v-plymouth-argyle.003rhzu,05/09/2026,Doncaster,Plymouth,2-3,,0
+E2-Huddersf-NottsCou,huddersfield-town-v-notts-county.0odwqd7,05/09/2026,Huddersfield,Notts County,1-1,,0
+E2-Leiceste-Oxford,leicester-city-v-oxford-united.16lksa1,05/09/2026,Leicester,Oxford,0-4,,0
+E2-Luton-LeytonOr,luton-town-v-leyton-orient.0m9afcj,05/09/2026,Luton,Leyton Orient,1-1,,0
+E2-Peterbor-Sheffiel,peterborough-united-v-sheffield-wednesda.1k3ayia,05/09/2026,Peterborough,Sheffield Wed,1-2,0-1,1
+E2-Reading-Blackpoo,reading-v-blackpool.0b9yya6,05/09/2026,Reading,Blackpool,3-1,,0
+E2-Wigan-Stockpor,wigan-athletic-v-stockport-county.04wowbj,05/09/2026,Wigan,Stockport,0-4,0-3,1
+E2-Wycombe-MKDons,wycombe-wanderers-v-milton-keynes-dons.1064kbg,05/09/2026,Wycombe,MK Dons,3-3,,0
+E2-Bromley-AFCWimbl,bromley-v-afc-wimbledon.14gmcyq,07/09/2026,Bromley,AFC Wimbledon,0-2,,0
+E2-Stevenag-Luton,stevenage-v-luton-town.173n5uh,10/09/2026,Stevenage,Luton,2-1,,0
+E2-AFCWimbl-Doncaste,afc-wimbledon-v-doncaster-rovers.05y5552,12/09/2026,AFC Wimbledon,Doncaster,1-0,,0
+E2-Blackpoo-Bromley,blackpool-v-bromley.0xrh1ce,12/09/2026,Blackpool,Bromley,2-2,,0
+E2-Cambridg-Reading,cambridge-united-v-reading.00iywwx,12/09/2026,Cambridge,Reading,2-1,,0
+E2-LeytonOr-Wycombe,leyton-orient-v-wycombe-wanderers.002saux,12/09/2026,Leyton Orient,Wycombe,2-3,,0
+E2-MKDons-Peterbor,milton-keynes-dons-v-peterborough-united.13u7or4,12/09/2026,MK Dons,Peterborough,1-1,,0
+E2-Mansfiel-Huddersf,mansfield-town-v-huddersfield-town.0pyfsxt,12/09/2026,Mansfield,Huddersfield,0-0,,0
+E2-NottsCou-Bradford,notts-county-v-bradford-city.1kzzfbu,12/09/2026,Notts County,Bradford,0-1,,0
+E2-Oxford-Burton,oxford-united-v-burton-albion.0cec9oi,12/09/2026,Oxford,Burton,3-0,,0
+E2-Plymouth-Barnsley,plymouth-argyle-v-barnsley.1twphr7,12/09/2026,Plymouth,Barnsley,3-0,,0
+E2-Sheffiel-Wigan,sheffield-wednesday-v-wigan-athletic.06twf6i,12/09/2026,Sheffield Wed,Wigan,0-0,,0
+E2-Stockpor-Leiceste,stockport-county-v-leicester-city.184qjlg,12/09/2026,Stockport,Leicester,3-4,,0
+E2-AFCWimbl-MKDons,afc-wimbledon-v-milton-keynes-dons.1op1ndv,17/09/2026,AFC Wimbledon,MK Dons,0-0,0-0,1
+E2-Barnsley-Leiceste,barnsley-v-leicester-city.173u3kw,19/09/2026,Barnsley,Leicester,1-1,0-1,1
+E2-Blackpoo-Plymouth,blackpool-v-plymouth-argyle.0ynzmre,19/09/2026,Blackpool,Plymouth,2-4,1-1,1
+E2-Bromley-Huddersf,bromley-v-huddersfield-town.03pn978,19/09/2026,Bromley,Huddersfield,2-1,1-1,1
+E2-Burton-Mansfiel,burton-albion-v-mansfield-town.1lot9lv,19/09/2026,Burton,Mansfield,2-2,2-1,1
+E2-LeytonOr-Stevenag,leyton-orient-v-stevenage.1vspol4,19/09/2026,Leyton Orient,Stevenage,1-0,0-0,1
+E2-Luton-Bradford,luton-town-v-bradford-city.0cxhgaw,19/09/2026,Luton,Bradford,0-1,0-1,1
+E2-Oxford-Cambridg,oxford-united-v-cambridge-united.0n6wwlw,19/09/2026,Oxford,Cambridge,1-1,1-0,1
+E2-Peterbor-Doncaste,peterborough-united-v-doncaster-rovers.0mmq2f7,19/09/2026,Peterborough,Doncaster,0-2,0-1,1
+E2-Reading-NottsCou,reading-v-notts-county.0ra7lz5,19/09/2026,Reading,Notts County,2-0,0-0,1
+E2-Sheffiel-Stockpor,sheffield-wednesday-v-stockport-county.0bv9i0k,19/09/2026,Sheffield Wed,Stockport,0-0,0-0,1
+E2-Wigan-Wycombe,wigan-athletic-v-wycombe-wanderers.0lz28ln,19/09/2026,Wigan,Wycombe,0-1,0-0,1
+E2-Cambridg-AFCWimbl,cambridge-united-v-afc-wimbledon.0i5k9ue,26/09/2026,Cambridge,AFC Wimbledon,1-1,0-1,1
+E2-Plymouth-Burton,plymouth-argyle-v-burton-albion.03oxosd,26/09/2026,Plymouth,Burton,0-1,0-0,1
+E2-Stockpor-Peterbor,stockport-county-v-peterborough-united.1kkcz1o,26/09/2026,Stockport,Peterborough,1-0,0-0,1
+E2-Wycombe-Reading,wycombe-wanderers-v-reading.0ui9oy2,26/09/2026,Wycombe,Reading,2-2,0-0,1
+E2-Burton-Huddersf,burton-albion-v-huddersfield-town.0ph6pza,03/10/2026,Burton,Huddersfield,1-3,1-2,1
+E2-LeytonOr-Plymouth,leyton-orient-v-plymouth-argyle.0vm705z,03/10/2026,Leyton Orient,Plymouth,0-2,0-0,1
+E2-Reading-Bradford,reading-v-bradford-city.045c92m,03/10/2026,Reading,Bradford,1-1,0-1,1
+E2-Bradford-LeytonOr,bradford-city-v-leyton-orient.0k4gn1d,10/10/2026,Bradford,Leyton Orient,0-0,0-0,1
+E2-Cambridg-Blackpoo,cambridge-united-v-blackpool.1c9w0of,10/10/2026,Cambridge,Blackpool,1-0,0-0,1
+E2-Doncaste-Burton,doncaster-rovers-v-burton-albion.0m6iuks,10/10/2026,Doncaster,Burton,1-0,1-0,1
+E2-Huddersf-Sheffiel,huddersfield-town-v-sheffield-wednesday.0mgrigh,10/10/2026,Huddersfield,Sheffield Wed,2-2,0-0,1
+E2-Leiceste-Peterbor,leicester-city-v-peterborough-united.1qahchf,10/10/2026,Leicester,Peterborough,1-3,0-3,1
+E2-MKDons-Reading,milton-keynes-dons-v-reading.024c5ze,10/10/2026,MK Dons,Reading,1-5,0-1,1
+E2-Mansfiel-Bromley,mansfield-town-v-bromley.13bzw22,10/10/2026,Mansfield,Bromley,2-1,1-1,1
+E2-NottsCou-Oxford,notts-county-v-oxford-united.1xsgcv1,10/10/2026,Notts County,Oxford,1-2,0-1,1
+E2-Plymouth-AFCWimbl,plymouth-argyle-v-afc-wimbledon.1xr9bya,10/10/2026,Plymouth,AFC Wimbledon,2-1,1-1,1
+E2-Stevenag-Wigan,stevenage-v-wigan-athletic.1roowsy,10/10/2026,Stevenage,Wigan,1-0,0-0,1
+E2-Stockpor-Barnsley,stockport-county-v-barnsley.0kebr1o,10/10/2026,Stockport,Barnsley,3-1,0-1,1
+E2-Wycombe-Luton,wycombe-wanderers-v-luton-town.18lr506,10/10/2026,Wycombe,Luton,1-4,0-2,1
+E2-Mansfiel-Oxford,mansfield-town-v-oxford-united.03gwmj8,15/10/2026,Mansfield,Oxford,1-1,0-1,1
+E2-Barnsley-Cambridg,barnsley-v-cambridge-united.0grdsyo,17/10/2026,Barnsley,Cambridge,1-2,1-0,1
+E2-Bradford-Stevenag,bradford-city-v-stevenage.1lnr8c5,17/10/2026,Bradford,Stevenage,2-0,0-0,1
+E2-Leiceste-Doncaste,leicester-city-v-doncaster-rovers.0x0j23f,17/10/2026,Leicester,Doncaster,2-1,1-0,1
+E2-LeytonOr-Blackpoo,leyton-orient-v-blackpool.12o7qi2,17/10/2026,Leyton Orient,Blackpool,2-0,1-0,1
+E2-MKDons-Luton,milton-keynes-dons-v-luton-town.1q4nzux,17/10/2026,MK Dons,Luton,2-1,1-0,1
+E2-Peterbor-Burton,peterborough-united-v-burton-albion.14yyp1j,17/10/2026,Peterborough,Burton,2-2,1-1,1
+E2-Plymouth-Huddersf,plymouth-argyle-v-huddersfield-town.1hpioit,17/10/2026,Plymouth,Huddersfield,0-2,0-1,1
+E2-Sheffiel-AFCWimbl,sheffield-wednesday-v-afc-wimbledon.1l5ndc4,17/10/2026,Sheffield Wed,AFC Wimbledon,5-0,3-0,1
+E2-Stockpor-Bromley,stockport-county-v-bromley.13i1xpq,17/10/2026,Stockport,Bromley,1-0,1-0,1
+E2-Wigan-Reading,wigan-athletic-v-reading.0odbj8u,17/10/2026,Wigan,Reading,1-0,0-0,1
+E2-Wycombe-NottsCou,wycombe-wanderers-v-notts-county.0v8n4cp,17/10/2026,Wycombe,Notts County,2-0,1-0,1
+E2-AFCWimbl-Mansfiel,afc-wimbledon-v-mansfield-town.0wmjiff,20/10/2026,AFC Wimbledon,Mansfield,0-3,0-2,1
+E2-Blackpoo-MKDons,blackpool-v-milton-keynes-dons.19mmqnf,20/10/2026,Blackpool,MK Dons,2-0,0-0,1
+E2-Bromley-Leiceste,bromley-v-leicester-city.0dhycmj,20/10/2026,Bromley,Leicester,0-4,0-3,1
+E2-Burton-Bradford,burton-albion-v-bradford-city.1xmiv7y,20/10/2026,Burton,Bradford,0-0,0-0,1
+E2-Cambridg-Wycombe,cambridge-united-v-wycombe-wanderers.1d8yqrq,20/10/2026,Cambridge,Wycombe,2-2,0-1,1
+E2-Doncaste-Stockpor,doncaster-rovers-v-stockport-county.1wb7fvt,20/10/2026,Doncaster,Stockport,0-2,0-0,1
+E2-Huddersf-Peterbor,huddersfield-town-v-peterborough-united.1pmcgz3,20/10/2026,Huddersfield,Peterborough,4-1,1-0,1
+E2-Luton-Barnsley,luton-town-v-barnsley.05pyj8r,20/10/2026,Luton,Barnsley,2-1,2-0,1
+E2-NottsCou-Sheffiel,notts-county-v-sheffield-wednesday.0a5yx6h,20/10/2026,Notts County,Sheffield Wed,2-0,1-0,1
+E2-Oxford-Wigan,oxford-united-v-wigan-athletic.1ieamxo,20/10/2026,Oxford,Wigan,2-1,1-0,1
+E2-Stevenag-Plymouth,stevenage-v-plymouth-argyle.1cgslzb,20/10/2026,Stevenage,Plymouth,3-0,2-0,1
+E2-Reading-LeytonOr,reading-v-leyton-orient.0ydodjj,21/10/2026,Reading,Leyton Orient,1-0,0-0,1
+E2-AFCWimbl-Wycombe,afc-wimbledon-v-wycombe-wanderers.1rkyjzu,24/10/2026,AFC Wimbledon,Wycombe,1-1,1-0,1
+E2-Blackpoo-Mansfiel,blackpool-v-mansfield-town.1eibclc,24/10/2026,Blackpool,Mansfield,1-4,1-1,1
+E2-Bromley-Peterbor,bromley-v-peterborough-united.0a2t464,24/10/2026,Bromley,Peterborough,1-1,1-0,1
+E2-Burton-LeytonOr,burton-albion-v-leyton-orient.1rl3oll,24/10/2026,Burton,Leyton Orient,2-1,0-1,1
+E2-Cambridg-Plymouth,cambridge-united-v-plymouth-argyle.079hhk3,24/10/2026,Cambridge,Plymouth,2-3,0-1,1
+E2-Doncaste-Sheffiel,doncaster-rovers-v-sheffield-wednesday.01s4234,24/10/2026,Doncaster,Sheffield Wed,2-0,2-0,1
+E2-Huddersf-Wigan,huddersfield-town-v-wigan-athletic.04zprj1,24/10/2026,Huddersfield,Wigan,2-1,1-0,1
+E2-Luton-Leiceste,luton-town-v-leicester-city.1y3se6g,24/10/2026,Luton,Leicester,2-1,1-0,1
+E2-NottsCou-Stockpor,notts-county-v-stockport-county.1cd8ybz,24/10/2026,Notts County,Stockport,1-1,1-0,1
+E2-Oxford-Bradford,oxford-united-v-bradford-city.0trxg9l,24/10/2026,Oxford,Bradford,0-0,0-0,1
+E2-Reading-Barnsley,reading-v-barnsley.1d0mt00,24/10/2026,Reading,Barnsley,2-1,0-1,1
+E2-Stevenag-MKDons,stevenage-v-milton-keynes-dons.160jz5e,24/10/2026,Stevenage,MK Dons,0-1,0-0,1
+E2-Leiceste-Wigan,leicester-city-v-wigan-athletic.1slpmt3,27/10/2026,Leicester,Wigan,3-0,1-0,1
+E2-Luton-Doncaste,luton-town-v-doncaster-rovers.0qept3p,27/10/2026,Luton,Doncaster,3-1,1-0,1
+E2-MKDons-Bromley,milton-keynes-dons-v-bromley.02mwvq1,27/10/2026,MK Dons,Bromley,4-1,1-1,1
+E2-Oxford-Stockpor,oxford-united-v-stockport-county.19pqt2p,27/10/2026,Oxford,Stockport,1-0,1-0,1
+E2-Sheffiel-Cambridg,sheffield-wednesday-v-cambridge-united.1g14jsr,27/10/2026,Sheffield Wed,Cambridge,1-1,0-0,1
+E2-Barnsley-Oxford,barnsley-v-oxford-united.0fsv3wf,31/10/2026,Barnsley,Oxford,1-1,1-0,1
+E2-Bradford-Huddersf,bradford-city-v-huddersfield-town.0cg5stv,31/10/2026,Bradford,Huddersfield,0-3,0-1,1
+E2-Leiceste-Stevenag,leicester-city-v-stevenage.09dynmu,31/10/2026,Leicester,Stevenage,2-2,1-1,1
+E2-LeytonOr-Cambridg,leyton-orient-v-cambridge-united.0h2n4mq,31/10/2026,Leyton Orient,Cambridge,3-0,1-0,1
+E2-MKDons-Doncaste,milton-keynes-dons-v-doncaster-rovers.0pa40im,31/10/2026,MK Dons,Doncaster,6-1,2-0,1
+E2-Mansfiel-NottsCou,mansfield-town-v-notts-county.0sv2ux8,31/10/2026,Mansfield,Notts County,0-2,0-1,1
+E2-Peterbor-Luton,peterborough-united-v-luton-town.12b3p01,31/10/2026,Peterborough,Luton,0-2,0-1,1
+E2-Plymouth-Reading,plymouth-argyle-v-reading.1o4kvsq,31/10/2026,Plymouth,Reading,0-0,0-0,1
+E2-Stockpor-AFCWimbl,stockport-county-v-afc-wimbledon.14fht6u,31/10/2026,Stockport,AFC Wimbledon,2-1,0-0,1
+E2-Wigan-Bromley,wigan-athletic-v-bromley.174l8hh,31/10/2026,Wigan,Bromley,3-2,2-2,1
+E2-Wycombe-Burton,wycombe-wanderers-v-burton-albion.19l1rbg,31/10/2026,Wycombe,Burton,2-0,,0
+E2-Sheffiel-Blackpoo,sheffield-wednesday-v-blackpool.1akj4mx,01/11/2026,Sheffield Wed,Blackpool,1-1,,0
+E2-Huddersf-Luton,huddersfield-town-v-luton-town.1hagvfx,03/11/2026,Huddersfield,Luton,1-1,0-1,1
+E2-Wigan-Mansfiel,wigan-athletic-v-mansfield-town.1m9pl20,03/11/2026,Wigan,Mansfield,0-0,0-0,1
+E2-Oxford-Reading,oxford-united-v-reading.0a2oj4s,04/11/2026,Oxford,Reading,2-0,0-0,1
+E2-AFCWimbl-Blackpoo,afc-wimbledon-v-blackpool.0bdgdh3,14/11/2026,AFC Wimbledon,Blackpool,1-0,,0
+E2-MKDons-Burton,milton-keynes-dons-v-burton-albion.10ot23q,14/11/2026,MK Dons,Burton,6-2,,0
+E2-Sheffiel-Plymouth,sheffield-wednesday-v-plymouth-argyle.0nflch5,14/11/2026,Sheffield Wed,Plymouth,3-0,,0
+E2-Stockpor-Reading,stockport-county-v-reading.02m9upa,14/11/2026,Stockport,Reading,3-1,,0
+E2-Wigan-Barnsley,wigan-athletic-v-barnsley.1hv7fce,14/11/2026,Wigan,Barnsley,2-1,,0
+E2-Barnsley-Sheffiel,barnsley-v-sheffield-wednesday.1l22e1h,20/11/2026,Barnsley,Sheffield Wed,1-2,,0
+E2-Blackpoo-Wigan,blackpool-v-wigan-athletic.1d9zi66,21/11/2026,Blackpool,Wigan,1-2,,0
+E2-Bradford-Doncaste,bradford-city-v-doncaster-rovers.0iedh87,21/11/2026,Bradford,Doncaster,2-2,,0
+E2-Burton-Luton,burton-albion-v-luton-town.0w90zoy,21/11/2026,Burton,Luton,1-2,,0
+E2-Cambridg-Stockpor,cambridge-united-v-stockport-county.1ha65wr,21/11/2026,Cambridge,Stockport,0-3,,0
+E2-Huddersf-Leiceste,huddersfield-town-v-leicester-city.0uwct2g,21/11/2026,Huddersfield,Leicester,0-1,,0
+E2-LeytonOr-AFCWimbl,leyton-orient-v-afc-wimbledon.1hqwaei,21/11/2026,Leyton Orient,AFC Wimbledon,4-1,,0
+E2-Mansfiel-MKDons,mansfield-town-v-milton-keynes-dons.0k2z7yb,21/11/2026,Mansfield,MK Dons,1-1,,0
+E2-NottsCou-Stevenag,notts-county-v-stevenage.0x5x6st,21/11/2026,Notts County,Stevenage,0-1,,0
+E2-Oxford-Wycombe,oxford-united-v-wycombe-wanderers.1jejfeb,21/11/2026,Oxford,Wycombe,4-3,,0
+E2-Plymouth-Peterbor,plymouth-argyle-v-peterborough-united.0e1gq4g,21/11/2026,Plymouth,Peterborough,0-2,,0
+E2-Reading-Bromley,reading-v-bromley.1ml8r06,21/11/2026,Reading,Bromley,0-1,,0
+E2-Blackpoo-Leiceste,blackpool-v-leicester-city.1kbqdgc,24/11/2026,Blackpool,Leicester,1-1,0-0,1
+E2-Bradford-Barnsley,bradford-city-v-barnsley.0ajqzcv,24/11/2026,Bradford,Barnsley,3-0,1-0,1
+E2-Bromley-Wycombe,bromley-v-wycombe-wanderers.16h4i1l,24/11/2026,Bromley,Wycombe,1-1,0-0,1
+E2-Stevenag-Sheffiel,stevenage-v-sheffield-wednesday.1ityyzl,24/11/2026,Stevenage,Sheffield Wed,0-0,0-0,1
+E2-Doncaste-Huddersf,doncaster-rovers-v-huddersfield-town.0x6wig5,26/11/2026,Doncaster,Huddersfield,2-3,,0

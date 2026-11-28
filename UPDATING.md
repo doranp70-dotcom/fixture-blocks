@@ -28,5 +28,6 @@ Outputs land in `out/`. Ratings are cached in `data/ratings_*.csv` — the marke
 ### File formats
 `data/fixtures_E*.csv`: `round,date,home,away,result` — `dd/mm/yyyy HH:MM`, result `2 - 1` or `-`.
 `data/xg_E*.csv`: `date,home,away,home_goals,away_goals,home_xg,away_xg,source` — team names can be any form listed in `names.py`.
+`data/goals_E*.csv`: one row per goal — `match_id,date,home,away,side,minute,stoppage,type,scorer` (StatsHub events; `45+2` is minute 45, stoppage 2). `data/goal_matches_E*.csv` lists which played matches have events (`has_events`). Both are filled by `ingest.py` from `inbox/goals/*.json` — see WEEKLY.md §1b. They feed the dashboard's **Match preview** goal-times tables only.
 
 Team-name aliases live in `names.py` (fixturedownload, Sky Bet and OddAlerts each spell clubs differently). An unknown name stops the build with a clear message — add it to `ALIASES`.

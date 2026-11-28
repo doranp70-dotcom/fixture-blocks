@@ -71,6 +71,22 @@ def load_history():
     return out
 
 
+def load_goals(div):
+    """Goal minutes from StatsHub events (data/goals_<div>.csv) in a compact form for the match preview panel."""
+    mf, ef = ROOT / "data" / f"goal_matches_{div}.csv", ROOT / "data" / f"goals_{div}.csv"
+    if not mf.exists():
+        return {"cov": {}, "ev": []}
+    gm = pd.read_csv(mf)
+    cov = {r.match_id: [r.ht if isinstance(r.ht, str) else None, int(r.has_events)] for r in gm.itertuples()}
+    ev = []
+    if ef.exists():
+        ge = pd.read_csv(ef)
+        tcode = {"normal": "n", "penalty": "p", "own goal": "o"}
+        for r in ge.itertuples():
+            ev.append([r.match_id, 0 if r.side == "home" else 1, int(r.minute), int(r.stoppage), tcode.get(str(r.type).lower(), "n")])
+    return {"cov": cov, "ev": ev}
+
+
 def build(results: dict, path: Path):
     snap = results.get("_snapshot", {})
     mkt = results.get("_markets", {})
@@ -150,7 +166,8 @@ def build(results: dict, path: Path):
                 tend[x.team] = {k: clean(x[k]) for k in tdf.columns if k not in ("div", "team")}
         data["divs"][d] = {"markets": mrows, "tend": tend, "week": week, "augDate": aug_date, "augBook": "Sky Bet", "liveDate": live_date, "liveBook": "bet365", "name": cfg["name"], "short": cfg["short"], "n": cfg["n"], "relegated": cfg["relegated"],
                            "top": cfg["top"], "topLabel": cfg["top_label"], "games": 2 * (cfg["n"] - 1), "promo": cfg["promo"],
-                           "teams": teams, "blocks": blocks, "gamesByTeam": games, "scanner": scanner, "fixtures": fixtures, "movers": movers}
+                           "teams": teams, "blocks": blocks, "gamesByTeam": games, "scanner": scanner, "fixtures": fixtures, "movers": movers,
+                           "goals": load_goals(d)}
     tpl = (ROOT / "dashboard_template.html").read_text()
     html = tpl.replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
     path.write_text(html)

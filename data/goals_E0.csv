@@ -1,0 +1,212 @@
+match_id,date,home,away,side,minute,stoppage,type,scorer
+E0-Arsenal-Coventry,21/08/2026,Arsenal,Coventry,home,15,0,normal,Kai Havertz
+E0-Arsenal-Coventry,21/08/2026,Arsenal,Coventry,home,23,0,normal,Bukayo Saka
+E0-Arsenal-Coventry,21/08/2026,Arsenal,Coventry,home,49,0,normal,Martin Ødegaard
+E0-Brentfor-Tottenha,22/08/2026,Brentford,Tottenham,home,12,0,normal,Keane Lewis-Potter
+E0-Brentfor-Tottenha,22/08/2026,Brentford,Tottenham,home,33,0,normal,Vitaly Janelt
+E0-Brentfor-Tottenha,22/08/2026,Brentford,Tottenham,home,49,0,normal,Michael Kayode
+E0-Everton-CrystalP,22/08/2026,Everton,Crystal Palace,home,42,0,normal,Kiernan Dewsbury-Hall
+E0-Everton-CrystalP,22/08/2026,Everton,Crystal Palace,home,53,0,normal,Thierno Barry
+E0-Hull-ManUtd,22/08/2026,Hull,Man Utd,home,17,0,normal,Semi Ajayi
+E0-Hull-ManUtd,22/08/2026,Hull,Man Utd,home,38,0,normal,Nobel Mendy
+E0-Ipswich-Sunderla,22/08/2026,Ipswich,Sunderland,home,24,0,normal,Emersonn
+E0-Ipswich-Sunderla,22/08/2026,Ipswich,Sunderland,away,39,0,normal,Nilson Angulo
+E0-Ipswich-Sunderla,22/08/2026,Ipswich,Sunderland,home,90,0,normal,Jack Clarke
+E0-NottmFor-Leeds,22/08/2026,Nott'm Forest,Leeds,away,88,0,normal,Anton Stach
+E0-Brighton-AstonVil,23/08/2026,Brighton,Aston Villa,home,8,0,own goal,Victor Lindelöf
+E0-Brighton-AstonVil,23/08/2026,Brighton,Aston Villa,home,18,0,normal,Maxim De Cuyper
+E0-Brighton-AstonVil,23/08/2026,Brighton,Aston Villa,home,30,0,normal,Jack Hinshelwood
+E0-Brighton-AstonVil,23/08/2026,Brighton,Aston Villa,home,31,0,normal,Jack Hinshelwood
+E0-ManCity-Bournemo,23/08/2026,Man City,Bournemouth,away,26,0,normal,Marcus Tavernier
+E0-ManCity-Bournemo,23/08/2026,Man City,Bournemouth,home,84,0,normal,Marc Guéhi
+E0-ManCity-Bournemo,23/08/2026,Man City,Bournemouth,home,90,1,normal,Joško Gvardiol
+E0-Newcastl-Liverpoo,23/08/2026,Newcastle,Liverpool,home,5,0,normal,Anthony Elanga
+E0-Newcastl-Liverpoo,23/08/2026,Newcastle,Liverpool,away,55,0,normal,Cody Gakpo
+E0-Newcastl-Liverpoo,23/08/2026,Newcastle,Liverpool,home,57,0,normal,Joe Willock
+E0-Newcastl-Liverpoo,23/08/2026,Newcastle,Liverpool,away,90,9,penalty,Dominik Szoboszlai
+E0-Fulham-Chelsea,24/08/2026,Fulham,Chelsea,away,1,0,normal,João Pedro
+E0-Fulham-Chelsea,24/08/2026,Fulham,Chelsea,home,23,0,normal,Josh King
+E0-Fulham-Chelsea,24/08/2026,Fulham,Chelsea,away,41,0,normal,Morgan Rogers
+E0-Fulham-Chelsea,24/08/2026,Fulham,Chelsea,away,49,0,normal,Cole Palmer
+E0-Fulham-Chelsea,24/08/2026,Fulham,Chelsea,home,54,0,normal,Gonzalo García
+E0-CrystalP-ManCity,28/08/2026,Crystal Palace,Man City,away,17,0,normal,Erling Haaland
+E0-CrystalP-ManCity,28/08/2026,Crystal Palace,Man City,away,54,0,normal,Rayan Cherki
+E0-CrystalP-ManCity,28/08/2026,Crystal Palace,Man City,home,56,0,own goal,Gianluigi Donnarumma
+E0-CrystalP-ManCity,28/08/2026,Crystal Palace,Man City,away,59,0,normal,Rayan Cherki
+E0-CrystalP-ManCity,28/08/2026,Crystal Palace,Man City,away,84,0,normal,Erling Haaland
+E0-Bournemo-Everton,29/08/2026,Bournemouth,Everton,home,41,0,normal,Alex Scott
+E0-Bournemo-Everton,29/08/2026,Bournemouth,Everton,away,90,1,normal,James Tarkowski
+E0-Coventry-Hull,29/08/2026,Coventry,Hull,away,82,0,normal,Liam Millar
+E0-Liverpoo-NottmFor,29/08/2026,Liverpool,Nott'm Forest,away,24,0,normal,Dan Ndoye
+E0-Liverpoo-NottmFor,29/08/2026,Liverpool,Nott'm Forest,home,60,0,normal,Alexander Isak
+E0-Liverpoo-NottmFor,29/08/2026,Liverpool,Nott'm Forest,away,70,0,penalty,Morgan Gibbs-White
+E0-Liverpoo-NottmFor,29/08/2026,Liverpool,Nott'm Forest,home,82,0,normal,Víctor Muñoz
+E0-Tottenha-Newcastl,29/08/2026,Tottenham,Newcastle,away,62,0,normal,Anthony Elanga
+E0-Tottenha-Newcastl,29/08/2026,Tottenham,Newcastle,away,72,0,normal,Yoane Wissa
+E0-Chelsea-Brighton,30/08/2026,Chelsea,Brighton,home,4,0,normal,Roméo Lavia
+E0-Chelsea-Brighton,30/08/2026,Chelsea,Brighton,home,14,0,normal,Pedro Neto
+E0-Chelsea-Brighton,30/08/2026,Chelsea,Brighton,home,32,0,normal,João Pedro
+E0-Chelsea-Brighton,30/08/2026,Chelsea,Brighton,away,35,0,normal,Malick Yalcouyé
+E0-Chelsea-Brighton,30/08/2026,Chelsea,Brighton,away,63,0,own goal,João Pedro
+E0-Chelsea-Brighton,30/08/2026,Chelsea,Brighton,home,74,0,normal,Cole Palmer
+E0-Chelsea-Brighton,30/08/2026,Chelsea,Brighton,away,90,6,normal,Pascal Groß
+E0-Leeds-Brentfor,30/08/2026,Leeds,Brentford,away,41,0,normal,Kevin Schade
+E0-Leeds-Brentfor,30/08/2026,Leeds,Brentford,home,79,0,normal,Dominic Calvert-Lewin
+E0-ManUtd-Ipswich,30/08/2026,Man Utd,Ipswich,away,29,0,normal,Leif Davis
+E0-ManUtd-Ipswich,30/08/2026,Man Utd,Ipswich,home,40,0,normal,Bruno Fernandes
+E0-ManUtd-Ipswich,30/08/2026,Man Utd,Ipswich,home,56,0,own goal,Jacob Greaves
+E0-ManUtd-Ipswich,30/08/2026,Man Utd,Ipswich,home,61,0,penalty,Bruno Fernandes
+E0-ManUtd-Ipswich,30/08/2026,Man Utd,Ipswich,home,68,0,normal,Bruno Fernandes
+E0-ManUtd-Ipswich,30/08/2026,Man Utd,Ipswich,home,82,0,normal,Bryan Mbeumo
+E0-ManUtd-Ipswich,30/08/2026,Man Utd,Ipswich,away,90,1,normal,Chuba Akpom
+E0-Sunderla-Fulham,30/08/2026,Sunderland,Fulham,home,75,0,normal,Wilson Isidor
+E0-AstonVil-Arsenal,31/08/2026,Aston Villa,Arsenal,away,59,0,normal,Bukayo Saka
+E0-Ipswich-Liverpoo,04/09/2026,Ipswich,Liverpool,away,6,0,normal,Alexander Isak
+E0-Ipswich-Liverpoo,04/09/2026,Ipswich,Liverpool,away,9,0,normal,Alexander Isak
+E0-Brentfor-Sunderla,05/09/2026,Brentford,Sunderland,home,57,0,normal,Vitaly Janelt
+E0-Brentfor-Sunderla,05/09/2026,Brentford,Sunderland,away,82,0,penalty,Enzo Le Fée
+E0-Brighton-Leeds,05/09/2026,Brighton,Leeds,away,15,0,normal,Jayden Bogle
+E0-Brighton-Leeds,05/09/2026,Brighton,Leeds,home,71,0,normal,Luka Vušković
+E0-Fulham-CrystalP,05/09/2026,Fulham,Crystal Palace,home,11,0,normal,Josh King
+E0-Fulham-CrystalP,05/09/2026,Fulham,Crystal Palace,away,35,0,normal,Tyrick Mitchell
+E0-Fulham-CrystalP,05/09/2026,Fulham,Crystal Palace,home,42,0,normal,César Palacios
+E0-Fulham-CrystalP,05/09/2026,Fulham,Crystal Palace,away,54,0,normal,Tyrick Mitchell
+E0-Fulham-CrystalP,05/09/2026,Fulham,Crystal Palace,away,77,0,normal,Ben Chilwell
+E0-ManCity-Coventry,05/09/2026,Man City,Coventry,home,26,0,normal,Erling Haaland
+E0-Newcastl-Bournemo,05/09/2026,Newcastle,Bournemouth,away,9,0,normal,Marcus Tavernier
+E0-Newcastl-Bournemo,05/09/2026,Newcastle,Bournemouth,away,35,0,own goal,Malick Thiaw
+E0-Newcastl-Bournemo,05/09/2026,Newcastle,Bournemouth,home,37,0,normal,Harvey Barnes
+E0-Newcastl-Bournemo,05/09/2026,Newcastle,Bournemouth,home,88,0,normal,Jacob Ramsey
+E0-Arsenal-Chelsea,06/09/2026,Arsenal,Chelsea,away,2,0,normal,Morgan Rogers
+E0-Arsenal-Chelsea,06/09/2026,Arsenal,Chelsea,home,25,0,normal,Kai Havertz
+E0-Arsenal-Chelsea,06/09/2026,Arsenal,Chelsea,home,50,0,normal,Martin Ødegaard
+E0-Everton-ManUtd,06/09/2026,Everton,Man Utd,away,46,0,normal,Bryan Mbeumo
+E0-Everton-ManUtd,06/09/2026,Everton,Man Utd,home,83,0,normal,Tyrique George
+E0-Everton-ManUtd,06/09/2026,Everton,Man Utd,away,88,0,normal,Benjamin Šeško
+E0-Everton-ManUtd,06/09/2026,Everton,Man Utd,home,90,6,normal,Ainsley Maitland-Niles
+E0-AstonVil-NottmFor,12/09/2026,Aston Villa,Nott'm Forest,away,46,0,normal,Liam Delap
+E0-AstonVil-NottmFor,12/09/2026,Aston Villa,Nott'm Forest,home,74,0,normal,Alysson
+E0-AstonVil-NottmFor,12/09/2026,Aston Villa,Nott'm Forest,away,88,0,normal,Igor Jesus
+E0-Bournemo-Brentfor,12/09/2026,Bournemouth,Brentford,away,34,0,normal,Kevin Schade
+E0-Bournemo-Brentfor,12/09/2026,Bournemouth,Brentford,home,38,0,normal,Justin Kluivert
+E0-Bournemo-Brentfor,12/09/2026,Bournemouth,Brentford,home,52,0,normal,Marcus Tavernier
+E0-Bournemo-Brentfor,12/09/2026,Bournemouth,Brentford,away,56,0,normal,Kevin Schade
+E0-Chelsea-Hull,12/09/2026,Chelsea,Hull,home,7,0,normal,Morgan Rogers
+E0-Chelsea-Hull,12/09/2026,Chelsea,Hull,away,28,0,normal,Mohamed Belloumi
+E0-Chelsea-Hull,12/09/2026,Chelsea,Hull,away,34,0,normal,Mohamed Belloumi
+E0-Chelsea-Hull,12/09/2026,Chelsea,Hull,home,66,0,normal,João Pedro
+E0-CrystalP-Ipswich,12/09/2026,Crystal Palace,Ipswich,home,14,0,normal,Anan Khalaili
+E0-CrystalP-Ipswich,12/09/2026,Crystal Palace,Ipswich,away,23,0,normal,Emersonn
+E0-CrystalP-Ipswich,12/09/2026,Crystal Palace,Ipswich,away,45,0,normal,Leif Davis
+E0-CrystalP-Ipswich,12/09/2026,Crystal Palace,Ipswich,home,75,0,normal,Jørgen Strand Larsen
+E0-CrystalP-Ipswich,12/09/2026,Crystal Palace,Ipswich,away,90,0,normal,Zian Flemming
+E0-Sunderla-Arsenal,12/09/2026,Sunderland,Arsenal,away,58,0,normal,Bruno Guimarães
+E0-Sunderla-Arsenal,12/09/2026,Sunderland,Arsenal,away,90,7,penalty,Bukayo Saka
+E0-Coventry-Brighton,13/09/2026,Coventry,Brighton,away,35,0,normal,Charalampos Kostoulas
+E0-Coventry-Brighton,13/09/2026,Coventry,Brighton,away,51,0,normal,Malick Yalcouyé
+E0-Coventry-Brighton,13/09/2026,Coventry,Brighton,away,70,0,penalty,Pascal Groß
+E0-Coventry-Brighton,13/09/2026,Coventry,Brighton,away,83,0,normal,Lewis Dunk
+E0-Coventry-Brighton,13/09/2026,Coventry,Brighton,away,90,4,normal,Yasin Ayari
+E0-ManUtd-ManCity,13/09/2026,Man Utd,Man City,away,60,0,normal,Erling Haaland
+E0-Leeds-Newcastl,14/09/2026,Leeds,Newcastle,home,32,0,own goal,Lewis Miley
+E0-Leeds-Newcastl,14/09/2026,Leeds,Newcastle,home,34,0,normal,Jayden Bogle
+E0-Leeds-Newcastl,14/09/2026,Leeds,Newcastle,home,45,1,normal,Dominic Calvert-Lewin
+E0-Leeds-Newcastl,14/09/2026,Leeds,Newcastle,home,59,0,normal,Noah Okafor
+E0-Leeds-Newcastl,14/09/2026,Leeds,Newcastle,away,90,0,normal,Bazoumana Touré
+E0-Brentfor-Chelsea,18/09/2026,Brentford,Chelsea,home,61,0,normal,Jaidon Anthony
+E0-Brentfor-Chelsea,18/09/2026,Brentford,Chelsea,home,83,0,normal,Igor Thiago
+E0-Brentfor-Chelsea,18/09/2026,Brentford,Chelsea,home,90,4,normal,Fabio Carvalho
+E0-Brighton-Arsenal,19/09/2026,Brighton,Arsenal,home,31,0,normal,Pascal Groß
+E0-Brighton-Arsenal,19/09/2026,Brighton,Arsenal,home,45,0,normal,Charalampos Kostoulas
+E0-Brighton-Arsenal,19/09/2026,Brighton,Arsenal,home,57,0,normal,Chema Andrés
+E0-Everton-Ipswich,19/09/2026,Everton,Ipswich,home,11,0,normal,Thierno Barry
+E0-Newcastl-Hull,19/09/2026,Newcastle,Hull,home,3,0,normal,Joe Willock
+E0-Newcastl-Hull,19/09/2026,Newcastle,Hull,home,7,0,normal,Lewis Hall
+E0-Newcastl-Hull,19/09/2026,Newcastle,Hull,away,67,0,normal,Mohamed Ali Cho
+E0-NottmFor-Coventry,19/09/2026,Nott'm Forest,Coventry,away,55,0,normal,Jay DaSilva
+E0-Tottenha-AstonVil,19/09/2026,Tottenham,Aston Villa,away,45,4,normal,Johan Manzambi
+E0-Tottenha-AstonVil,19/09/2026,Tottenham,Aston Villa,away,67,0,normal,Nicolas Jackson
+E0-Tottenha-AstonVil,19/09/2026,Tottenham,Aston Villa,away,79,0,normal,Emiliano Buendía
+E0-Tottenha-AstonVil,19/09/2026,Tottenham,Aston Villa,home,86,0,normal,Conor Gallagher
+E0-Tottenha-AstonVil,19/09/2026,Tottenham,Aston Villa,home,90,8,normal,Jan Paul van Hecke
+E0-Bournemo-Liverpoo,20/09/2026,Bournemouth,Liverpool,away,57,0,normal,Alexander Isak
+E0-Fulham-ManUtd,20/09/2026,Fulham,Man Utd,home,63,0,own goal,Lisandro Martínez
+E0-Fulham-ManUtd,20/09/2026,Fulham,Man Utd,away,89,0,normal,Matheus Cunha
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,home,9,0,normal,Enzo Fernández
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,away,12,0,normal,Brian Brobbey
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,home,29,0,normal,Rayan Cherki
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,away,33,0,normal,Brian Brobbey
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,home,43,0,normal,Antoine Semenyo
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,home,57,0,normal,Antoine Semenyo
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,away,59,0,normal,Brian Brobbey
+E0-ManCity-Sunderla,20/09/2026,Man City,Sunderland,home,81,0,normal,Erling Haaland
+E0-Brentfor-Liverpoo,17/10/2026,Brentford,Liverpool,home,44,0,normal,Keane Lewis-Potter
+E0-Brentfor-Liverpoo,17/10/2026,Brentford,Liverpool,away,62,0,normal,Víctor Muñoz
+E0-Brentfor-Liverpoo,17/10/2026,Brentford,Liverpool,away,70,0,normal,Alexander Isak
+E0-Everton-Chelsea,17/10/2026,Everton,Chelsea,away,46,0,normal,Pedro Neto
+E0-Everton-Chelsea,17/10/2026,Everton,Chelsea,away,90,0,normal,Pedro Neto
+E0-Fulham-Hull,17/10/2026,Fulham,Hull,home,33,0,normal,Alex Iwobi
+E0-ManCity-Ipswich,17/10/2026,Man City,Ipswich,home,19,0,normal,Phil Foden
+E0-ManCity-Ipswich,17/10/2026,Man City,Ipswich,away,21,0,normal,Daizen Maeda
+E0-ManCity-Ipswich,17/10/2026,Man City,Ipswich,home,34,0,normal,Erling Haaland
+E0-ManCity-Ipswich,17/10/2026,Man City,Ipswich,home,69,0,normal,Erling Haaland
+E0-ManCity-Ipswich,17/10/2026,Man City,Ipswich,away,90,0,penalty,Zian Flemming
+E0-Newcastl-AstonVil,17/10/2026,Newcastle,Aston Villa,away,36,0,normal,Johan Manzambi
+E0-Bournemo-Sunderla,18/10/2026,Bournemouth,Sunderland,home,5,0,normal,Marcus Tavernier
+E0-Bournemo-Sunderla,18/10/2026,Bournemouth,Sunderland,home,48,0,normal,Evanilson
+E0-Brighton-CrystalP,18/10/2026,Brighton,Crystal Palace,home,4,0,own goal,Jaydee Canvot
+E0-Brighton-CrystalP,18/10/2026,Brighton,Crystal Palace,home,7,0,normal,Diego Gómez
+E0-Brighton-CrystalP,18/10/2026,Brighton,Crystal Palace,home,10,0,normal,Yasin Ayari
+E0-Brighton-CrystalP,18/10/2026,Brighton,Crystal Palace,home,49,0,normal,Charalampos Kostoulas
+E0-Brighton-CrystalP,18/10/2026,Brighton,Crystal Palace,home,84,0,normal,Jack Hinshelwood
+E0-Leeds-ManUtd,18/10/2026,Leeds,Man Utd,away,35,0,normal,Bryan Mbeumo
+E0-Leeds-ManUtd,18/10/2026,Leeds,Man Utd,home,51,0,normal,Dominic Calvert-Lewin
+E0-NottmFor-Arsenal,18/10/2026,Nott'm Forest,Arsenal,away,80,0,normal,Noni Madueke
+E0-Tottenha-Coventry,19/10/2026,Tottenham,Coventry,home,14,0,normal,James Maddison
+E0-Tottenha-Coventry,19/10/2026,Tottenham,Coventry,away,49,0,normal,Jack Rudoni
+E0-Tottenha-Coventry,19/10/2026,Tottenham,Coventry,home,58,0,normal,Omar Marmoush
+E0-Tottenha-Coventry,19/10/2026,Tottenham,Coventry,home,90,6,normal,Ben Davies
+E0-Ipswich-NottmFor,23/10/2026,Ipswich,Nott'm Forest,away,13,0,normal,Neco Williams
+E0-Ipswich-NottmFor,23/10/2026,Ipswich,Nott'm Forest,home,41,0,normal,Julio Enciso
+E0-Arsenal-Everton,24/10/2026,Arsenal,Everton,home,7,0,normal,Ezri Konsa
+E0-Arsenal-Everton,24/10/2026,Arsenal,Everton,home,68,0,normal,Gabriel Magalhães
+E0-AstonVil-ManCity,24/10/2026,Aston Villa,Man City,home,6,0,normal,Nicolas Jackson
+E0-AstonVil-ManCity,24/10/2026,Aston Villa,Man City,away,52,0,normal,Erling Haaland
+E0-AstonVil-ManCity,24/10/2026,Aston Villa,Man City,home,60,0,normal,Nicolas Jackson
+E0-Coventry-Fulham,24/10/2026,Coventry,Fulham,away,80,0,normal,Oscar Bobb
+E0-CrystalP-Newcastl,25/10/2026,Crystal Palace,Newcastle,away,47,0,normal,William Osula
+E0-CrystalP-Newcastl,25/10/2026,Crystal Palace,Newcastle,away,58,0,normal,Harvey Barnes
+E0-Hull-Brentfor,25/10/2026,Hull,Brentford,home,24,0,penalty,Oliver McBurnie
+E0-Hull-Brentfor,25/10/2026,Hull,Brentford,away,63,0,normal,Dango Ouattara
+E0-Liverpoo-Brighton,25/10/2026,Liverpool,Brighton,home,17,0,own goal,Pascal Groß
+E0-Liverpoo-Brighton,25/10/2026,Liverpool,Brighton,home,21,0,normal,Alexander Isak
+E0-ManUtd-Bournemo,25/10/2026,Man Utd,Bournemouth,away,38,0,normal,Rayan
+E0-ManUtd-Bournemo,25/10/2026,Man Utd,Bournemouth,away,43,0,normal,Marcus Tavernier
+E0-ManUtd-Bournemo,25/10/2026,Man Utd,Bournemouth,away,71,0,normal,Evanilson
+E0-AstonVil-Fulham,31/10/2026,Aston Villa,Fulham,home,39,0,normal,Nicolas Jackson
+E0-AstonVil-Fulham,31/10/2026,Aston Villa,Fulham,away,64,0,own goal,Zion Suzuki
+E0-Bournemo-Leeds,31/10/2026,Bournemouth,Leeds,home,31,0,normal,Evanilson
+E0-Bournemo-Leeds,31/10/2026,Bournemouth,Leeds,home,90,4,normal,Amine Adli
+E0-Brentfor-NottmFor,31/10/2026,Brentford,Nott'm Forest,home,30,0,own goal,Nikola Milenković
+E0-Brentfor-NottmFor,31/10/2026,Brentford,Nott'm Forest,home,76,0,normal,Igor Thiago
+E0-Chelsea-ManUtd,31/10/2026,Chelsea,Man Utd,home,50,0,normal,Morgan Rogers
+E0-Chelsea-ManUtd,31/10/2026,Chelsea,Man Utd,home,64,0,penalty,Cole Palmer
+E0-Coventry-Sunderla,31/10/2026,Coventry,Sunderland,home,17,0,normal,Tatsuhiro Sakamoto
+E0-Coventry-Sunderla,31/10/2026,Coventry,Sunderland,home,37,0,normal,Taiwo Awoniyi
+E0-Coventry-Sunderla,31/10/2026,Coventry,Sunderland,home,52,0,normal,Jack Rudoni
+E0-Coventry-Sunderla,31/10/2026,Coventry,Sunderland,away,67,0,penalty,Enzo Le Fée
+E0-Hull-Ipswich,31/10/2026,Hull,Ipswich,away,22,0,normal,Florentino Luís
+E0-Hull-Ipswich,31/10/2026,Hull,Ipswich,home,58,0,normal,Tim Iroegbunam
+E0-Hull-Ipswich,31/10/2026,Hull,Ipswich,home,68,0,normal,Oliver McBurnie
+E0-Hull-Ipswich,31/10/2026,Hull,Ipswich,away,74,0,normal,Julio Enciso
+E0-ManCity-Brighton,31/10/2026,Man City,Brighton,away,11,0,normal,Yasin Ayari
+E0-Tottenha-CrystalP,31/10/2026,Tottenham,Crystal Palace,home,25,0,normal,Archie Gray
+E0-Tottenha-CrystalP,31/10/2026,Tottenham,Crystal Palace,home,73,0,normal,Jan Paul van Hecke
+E0-Liverpoo-Arsenal,01/11/2026,Liverpool,Arsenal,away,16,0,normal,Kai Havertz
+E0-Newcastl-Everton,02/11/2026,Newcastle,Everton,away,49,0,normal,Thierno Barry
+E0-Everton-Coventry,06/11/2026,Everton,Coventry,away,52,0,normal,Yann Gboho
+E0-Everton-Coventry,06/11/2026,Everton,Coventry,home,56,0,normal,Thierno Barry
+E0-Everton-Coventry,06/11/2026,Everton,Coventry,home,61,0,normal,Thierno Barry
+E0-Everton-Coventry,06/11/2026,Everton,Coventry,home,81,0,normal,Kiernan Dewsbury-Hall
+E0-Arsenal-Hull,07/11/2026,Arsenal,Hull,home,72,0,normal,Martin Ødegaard
+E0-Leeds-Tottenha,07/11/2026,Leeds,Tottenham,home,79,0,normal,Noah Okafor

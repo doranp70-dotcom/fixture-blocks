@@ -1,0 +1,377 @@
+match_id,date,home,away,side,minute,stoppage,type,scorer
+E2-Barnsley-Bromley,15/08/2026,Barnsley,Bromley,away,70,0,normal,Victor Adeboyejo
+E2-Blackpoo-Wycombe,15/08/2026,Blackpool,Wycombe,away,7,0,normal,Fred Onyedinma
+E2-Blackpoo-Wycombe,15/08/2026,Blackpool,Wycombe,home,77,0,normal,Finley Munroe
+E2-Bradford-Peterbor,15/08/2026,Bradford,Peterborough,home,54,0,normal,Macauley Gillesphey
+E2-Bradford-Peterbor,15/08/2026,Bradford,Peterborough,home,75,0,normal,Nick Powell
+E2-Burton-Stevenag,15/08/2026,Burton,Stevenage,home,74,0,normal,Jack Armer
+E2-Burton-Stevenag,15/08/2026,Burton,Stevenage,away,90,1,normal,Oliver Sanderson
+E2-Cambridg-Wigan,15/08/2026,Cambridge,Wigan,home,3,0,normal,Kell Watts
+E2-Cambridg-Wigan,15/08/2026,Cambridge,Wigan,home,34,0,normal,Louis Appéré
+E2-Cambridg-Wigan,15/08/2026,Cambridge,Wigan,home,52,0,normal,Isaac Heath
+E2-Cambridg-Wigan,15/08/2026,Cambridge,Wigan,away,69,0,normal,Sonny Perkins
+E2-Cambridg-Wigan,15/08/2026,Cambridge,Wigan,away,73,0,normal,Akeel Higgins
+E2-Huddersf-AFCWimbl,15/08/2026,Huddersfield,AFC Wimbledon,home,4,0,normal,Derensili Sanches Fernandes
+E2-Huddersf-AFCWimbl,15/08/2026,Huddersfield,AFC Wimbledon,home,16,0,normal,Derensili Sanches Fernandes
+E2-Huddersf-AFCWimbl,15/08/2026,Huddersfield,AFC Wimbledon,home,78,0,normal,Bojan Radulović
+E2-LeytonOr-Sheffiel,15/08/2026,Leyton Orient,Sheffield Wed,away,19,0,normal,Callum Slattery
+E2-LeytonOr-Sheffiel,15/08/2026,Leyton Orient,Sheffield Wed,home,26,0,normal,Joseph Olowu
+E2-LeytonOr-Sheffiel,15/08/2026,Leyton Orient,Sheffield Wed,away,66,0,penalty,Jamal Lowe
+E2-Mansfiel-Doncaste,15/08/2026,Mansfield,Doncaster,home,26,0,normal,Rhys Oates
+E2-Mansfiel-Doncaste,15/08/2026,Mansfield,Doncaster,away,49,0,normal,Jack Senior
+E2-Mansfiel-Doncaste,15/08/2026,Mansfield,Doncaster,home,74,0,normal,Louis Reed
+E2-NottsCou-Leiceste,15/08/2026,Notts County,Leicester,away,62,0,normal,Jayden Joseph
+E2-NottsCou-Leiceste,15/08/2026,Notts County,Leicester,home,81,0,normal,Conor Grant
+E2-Oxford-MKDons,15/08/2026,Oxford,MK Dons,home,20,0,normal,Mark Harris
+E2-Oxford-MKDons,15/08/2026,Oxford,MK Dons,away,29,0,normal,Charlie Goode
+E2-Oxford-MKDons,15/08/2026,Oxford,MK Dons,away,34,0,normal,Aaron Collins
+E2-Oxford-MKDons,15/08/2026,Oxford,MK Dons,home,90,5,normal,Ciaron Brown
+E2-Plymouth-Stockpor,15/08/2026,Plymouth,Stockport,away,13,0,normal,Jack Diamond
+E2-Plymouth-Stockpor,15/08/2026,Plymouth,Stockport,away,26,0,normal,Kyle Wootton
+E2-Plymouth-Stockpor,15/08/2026,Plymouth,Stockport,away,49,0,normal,Ryan Glover
+E2-Plymouth-Stockpor,15/08/2026,Plymouth,Stockport,home,79,0,normal,Xavier Amaechi
+E2-Reading-Luton,15/08/2026,Reading,Luton,away,6,0,normal,Jake Richards
+E2-Reading-Luton,15/08/2026,Reading,Luton,home,8,0,normal,Jack Marriott
+E2-Reading-Luton,15/08/2026,Reading,Luton,home,31,0,normal,Jack Marriott
+E2-Reading-Luton,15/08/2026,Reading,Luton,home,38,0,normal,Jack Marriott
+E2-Reading-Luton,15/08/2026,Reading,Luton,away,50,0,normal,Kasey Palmer
+E2-Reading-Luton,15/08/2026,Reading,Luton,away,52,0,normal,Kasey Palmer
+E2-Reading-Luton,15/08/2026,Reading,Luton,away,90,6,normal,Gideon Kodua
+E2-Sheffiel-Bradford,20/08/2026,Sheffield Wed,Bradford,away,47,0,normal,Aden Baldwin
+E2-Bromley-Cambridg,22/08/2026,Bromley,Cambridge,away,67,0,normal,Ben Knight
+E2-Bromley-Cambridg,22/08/2026,Bromley,Cambridge,home,81,0,normal,Victor Adeboyejo
+E2-Leiceste-Burton,22/08/2026,Leicester,Burton,away,5,0,normal,Matthew Dennis
+E2-Leiceste-Burton,22/08/2026,Leicester,Burton,away,25,0,normal,Kgagelo Chauke
+E2-Leiceste-Burton,22/08/2026,Leicester,Burton,home,42,0,normal,Wes Burns
+E2-Luton-NottsCou,22/08/2026,Luton,Notts County,home,42,0,penalty,Nahki Wells
+E2-Luton-NottsCou,22/08/2026,Luton,Notts County,away,45,1,normal,Callum Roberts
+E2-Luton-NottsCou,22/08/2026,Luton,Notts County,away,61,0,normal,Oliver Cooper
+E2-Luton-NottsCou,22/08/2026,Luton,Notts County,home,68,0,normal,Callum Marshall
+E2-MKDons-Huddersf,22/08/2026,MK Dons,Huddersfield,away,9,0,normal,Joe Taylor
+E2-MKDons-Huddersf,22/08/2026,MK Dons,Huddersfield,home,54,0,normal,Aaron Collins
+E2-Peterbor-Mansfiel,22/08/2026,Peterborough,Mansfield,home,50,0,normal,Benjamin Woods
+E2-Peterbor-Mansfiel,22/08/2026,Peterborough,Mansfield,away,60,0,normal,Michael Smith
+E2-Peterbor-Mansfiel,22/08/2026,Peterborough,Mansfield,home,90,3,normal,Harry Leonard
+E2-Stevenag-Oxford,22/08/2026,Stevenage,Oxford,away,67,0,normal,Gatlin O'Donkor
+E2-Stevenag-Oxford,22/08/2026,Stevenage,Oxford,away,87,0,penalty,Cameron Brannagan
+E2-Stevenag-Oxford,22/08/2026,Stevenage,Oxford,home,90,8,normal,Jordan Roberts
+E2-Stockpor-Blackpoo,22/08/2026,Stockport,Blackpool,away,22,0,normal,Tom Bloxham
+E2-Stockpor-Blackpoo,22/08/2026,Stockport,Blackpool,away,40,0,normal,Josh Bowler
+E2-Stockpor-Blackpoo,22/08/2026,Stockport,Blackpool,home,90,5,normal,Mikael Mandron
+E2-Wigan-LeytonOr,22/08/2026,Wigan,Leyton Orient,away,15,0,normal,Tony Springett
+E2-Wigan-LeytonOr,22/08/2026,Wigan,Leyton Orient,away,58,0,normal,Yusuf Akhamrich
+E2-Wycombe-Plymouth,22/08/2026,Wycombe,Plymouth,away,25,0,normal,Will Evans
+E2-Wycombe-Plymouth,22/08/2026,Wycombe,Plymouth,home,76,0,normal,Connor Taylor
+E2-Blackpoo-Peterbor,29/08/2026,Blackpool,Peterborough,home,19,0,normal,Jordan Lee Williams
+E2-Blackpoo-Peterbor,29/08/2026,Blackpool,Peterborough,home,20,0,normal,Dion Charles
+E2-Blackpoo-Peterbor,29/08/2026,Blackpool,Peterborough,home,56,0,normal,Karoy Anderson
+E2-Blackpoo-Peterbor,29/08/2026,Blackpool,Peterborough,home,72,0,normal,Jerry Yates
+E2-Cambridg-Huddersf,29/08/2026,Cambridge,Huddersfield,home,80,0,normal,Zak Bradshaw
+E2-Cambridg-Huddersf,29/08/2026,Cambridge,Huddersfield,away,82,0,normal,Joe Taylor
+E2-Cambridg-Huddersf,29/08/2026,Cambridge,Huddersfield,away,89,0,penalty,Joe Taylor
+E2-LeytonOr-Barnsley,29/08/2026,Leyton Orient,Barnsley,away,15,0,normal,Makenzie Kirk
+E2-LeytonOr-Barnsley,29/08/2026,Leyton Orient,Barnsley,away,64,0,penalty,Cameron McGeehan
+E2-LeytonOr-Barnsley,29/08/2026,Leyton Orient,Barnsley,away,76,0,normal,Reyes Cleary
+E2-LeytonOr-Barnsley,29/08/2026,Leyton Orient,Barnsley,home,85,0,normal,Nicholas Oyekunle
+E2-NottsCou-Burton,29/08/2026,Notts County,Burton,away,22,0,normal,Finn Delap
+E2-NottsCou-Burton,29/08/2026,Notts County,Burton,home,78,0,normal,Luka Smyth
+E2-NottsCou-Burton,29/08/2026,Notts County,Burton,home,84,0,penalty,Luka Smyth
+E2-Plymouth-Bradford,29/08/2026,Plymouth,Bradford,home,44,0,normal,Julio Pleguezuelo
+E2-Plymouth-Bradford,29/08/2026,Plymouth,Bradford,home,50,0,normal,Harvey White
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,home,7,0,normal,Callum Slattery
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,home,31,0,normal,Mason Burstow
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,home,45,0,normal,Jamal Lowe
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,home,46,0,normal,Louie Barry
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,home,49,0,normal,Louie Barry
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,home,73,0,normal,Jamal Lowe
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,home,81,0,normal,Gabriel Otegbayo
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,away,85,0,penalty,Victor Adeboyejo
+E2-Sheffiel-Bromley,29/08/2026,Sheffield Wed,Bromley,away,87,0,own goal,Gabriel Otegbayo
+E2-Stevenag-Doncaste,29/08/2026,Stevenage,Doncaster,home,57,0,normal,Josh Magennis
+E2-Stevenag-Doncaste,29/08/2026,Stevenage,Doncaster,away,70,0,normal,Jack Senior
+E2-Stevenag-Doncaste,29/08/2026,Stevenage,Doncaster,away,80,0,normal,Owen Bailey
+E2-Stevenag-Doncaste,29/08/2026,Stevenage,Doncaster,home,82,0,normal,Oliver Sanderson
+E2-Stockpor-Wycombe,29/08/2026,Stockport,Wycombe,home,16,0,normal,Harry Wood
+E2-Stockpor-Wycombe,29/08/2026,Stockport,Wycombe,home,23,0,normal,Harry Wood
+E2-Stockpor-Wycombe,29/08/2026,Stockport,Wycombe,away,43,0,normal,Cauley Woodrow
+E2-Stockpor-Wycombe,29/08/2026,Stockport,Wycombe,home,56,0,normal,Kyle Wootton
+E2-Stockpor-Wycombe,29/08/2026,Stockport,Wycombe,home,61,0,normal,Jack Diamond
+E2-Stockpor-Wycombe,29/08/2026,Stockport,Wycombe,home,89,0,normal,Mikael Mandron
+E2-AFCWimbl-Wigan,30/08/2026,AFC Wimbledon,Wigan,home,88,0,normal,Myles Hippolyte
+E2-Mansfiel-Luton,30/08/2026,Mansfield,Luton,home,17,0,normal,Nathan Moriah-Welsh
+E2-Mansfiel-Luton,30/08/2026,Mansfield,Luton,home,28,0,normal,Nathan Moriah-Welsh
+E2-Mansfiel-Luton,30/08/2026,Mansfield,Luton,home,45,0,normal,Louis Reed
+E2-Mansfiel-Luton,30/08/2026,Mansfield,Luton,home,47,0,normal,Jon Russell
+E2-Mansfiel-Luton,30/08/2026,Mansfield,Luton,home,56,0,normal,Jon Russell
+E2-Mansfiel-Luton,30/08/2026,Mansfield,Luton,away,78,0,penalty,Nahki Wells
+E2-Mansfiel-Luton,30/08/2026,Mansfield,Luton,away,90,2,normal,Nahki Wells
+E2-Bradford-Cambridg,01/09/2026,Bradford,Cambridge,away,58,0,normal,Sullay Kaikai
+E2-Bradford-Cambridg,01/09/2026,Bradford,Cambridge,home,76,0,normal,Bobby Pointon
+E2-Bradford-Cambridg,01/09/2026,Bradford,Cambridge,away,88,0,normal,Ben Knight
+E2-Bromley-LeytonOr,01/09/2026,Bromley,Leyton Orient,away,36,0,normal,Jaze Kabia
+E2-Bromley-LeytonOr,01/09/2026,Bromley,Leyton Orient,away,46,0,normal,Yusuf Akhamrich
+E2-Bromley-LeytonOr,01/09/2026,Bromley,Leyton Orient,away,51,0,normal,Yusuf Akhamrich
+E2-Bromley-LeytonOr,01/09/2026,Bromley,Leyton Orient,away,66,0,normal,Jaze Kabia
+E2-Bromley-LeytonOr,01/09/2026,Bromley,Leyton Orient,away,90,1,normal,Armando Dobra
+E2-Doncaste-NottsCou,01/09/2026,Doncaster,Notts County,home,36,0,normal,Isaac Hutchinson
+E2-Doncaste-NottsCou,01/09/2026,Doncaster,Notts County,away,64,0,normal,Oliver Cooper
+E2-Huddersf-Oxford,01/09/2026,Huddersfield,Oxford,home,56,0,normal,Bojan Radulović
+E2-Huddersf-Oxford,01/09/2026,Huddersfield,Oxford,away,70,0,normal,Gatlin O'Donkor
+E2-Huddersf-Oxford,01/09/2026,Huddersfield,Oxford,home,74,0,normal,Joe Taylor
+E2-Huddersf-Oxford,01/09/2026,Huddersfield,Oxford,home,77,0,normal,Joe Taylor
+E2-Leiceste-Plymouth,01/09/2026,Leicester,Plymouth,home,45,3,normal,William Alves
+E2-Leiceste-Plymouth,01/09/2026,Leicester,Plymouth,home,45,5,normal,Harry Howell
+E2-Wycombe-Sheffiel,01/09/2026,Wycombe,Sheffield Wed,home,6,0,normal,Cauley Woodrow
+E2-Wycombe-Sheffiel,01/09/2026,Wycombe,Sheffield Wed,away,11,0,normal,Louie Barry
+E2-Wycombe-Sheffiel,01/09/2026,Wycombe,Sheffield Wed,away,45,8,penalty,Jamal Lowe
+E2-Barnsley-Blackpoo,02/09/2026,Barnsley,Blackpool,home,61,0,normal,Cameron McGeehan
+E2-Barnsley-Blackpoo,02/09/2026,Barnsley,Blackpool,away,65,0,normal,Josh Bowler
+E2-Barnsley-Blackpoo,02/09/2026,Barnsley,Blackpool,home,87,0,normal,Amani Richards
+E2-Burton-AFCWimbl,02/09/2026,Burton,AFC Wimbledon,away,18,0,normal,Jayden Stockley
+E2-Burton-AFCWimbl,02/09/2026,Burton,AFC Wimbledon,home,28,0,normal,George Evans
+E2-Burton-AFCWimbl,02/09/2026,Burton,AFC Wimbledon,home,34,0,own goal,Alistair Smith
+E2-Burton-AFCWimbl,02/09/2026,Burton,AFC Wimbledon,home,46,0,normal,Charlie Webster
+E2-Burton-AFCWimbl,02/09/2026,Burton,AFC Wimbledon,home,76,0,normal,Caylan Vickers
+E2-Luton-Stockpor,02/09/2026,Luton,Stockport,home,50,0,normal,Nahki Wells
+E2-Luton-Stockpor,02/09/2026,Luton,Stockport,home,76,0,normal,Callum Marshall
+E2-Reading-Mansfiel,02/09/2026,Reading,Mansfield,home,35,0,normal,Jack Marriott
+E2-Reading-Mansfiel,02/09/2026,Reading,Mansfield,home,40,0,normal,Benn Ward
+E2-Reading-Mansfiel,02/09/2026,Reading,Mansfield,home,44,0,normal,George Earthy
+E2-Reading-Mansfiel,02/09/2026,Reading,Mansfield,home,58,0,normal,Jack Marriott
+E2-Reading-Mansfiel,02/09/2026,Reading,Mansfield,home,80,0,normal,Jacob Brown
+E2-Wigan-MKDons,02/09/2026,Wigan,MK Dons,home,36,0,normal,Jensen Weir
+E2-Wigan-MKDons,02/09/2026,Wigan,MK Dons,home,48,0,normal,Max Power
+E2-Wigan-MKDons,02/09/2026,Wigan,MK Dons,home,74,0,normal,Jensen Weir
+E2-Wigan-MKDons,02/09/2026,Wigan,MK Dons,away,81,0,normal,Aaron Collins
+E2-Peterbor-Sheffiel,05/09/2026,Peterborough,Sheffield Wed,away,38,0,own goal,Josh Feeney
+E2-Peterbor-Sheffiel,05/09/2026,Peterborough,Sheffield Wed,home,47,0,normal,Benjamin Woods
+E2-Peterbor-Sheffiel,05/09/2026,Peterborough,Sheffield Wed,away,79,0,normal,Yan Valery
+E2-Wigan-Stockpor,05/09/2026,Wigan,Stockport,away,10,0,normal,Kyle Wootton
+E2-Wigan-Stockpor,05/09/2026,Wigan,Stockport,away,19,0,normal,Harry Wood
+E2-Wigan-Stockpor,05/09/2026,Wigan,Stockport,away,21,0,normal,Jack Diamond
+E2-Wigan-Stockpor,05/09/2026,Wigan,Stockport,away,90,0,normal,Ryan Glover
+E2-Barnsley-Leiceste,19/09/2026,Barnsley,Leicester,away,7,0,normal,Liam Cullen
+E2-Barnsley-Leiceste,19/09/2026,Barnsley,Leicester,home,61,0,normal,Reyes Cleary
+E2-Blackpoo-Plymouth,19/09/2026,Blackpool,Plymouth,home,30,0,normal,Jordan Brown
+E2-Blackpoo-Plymouth,19/09/2026,Blackpool,Plymouth,away,36,0,normal,Oliver Irow
+E2-Blackpoo-Plymouth,19/09/2026,Blackpool,Plymouth,away,52,0,normal,Oliver Irow
+E2-Blackpoo-Plymouth,19/09/2026,Blackpool,Plymouth,away,57,0,normal,Harvey White
+E2-Blackpoo-Plymouth,19/09/2026,Blackpool,Plymouth,home,70,0,normal,Jerry Yates
+E2-Blackpoo-Plymouth,19/09/2026,Blackpool,Plymouth,away,89,0,normal,Aribim Pepple
+E2-Bromley-Huddersf,19/09/2026,Bromley,Huddersfield,home,9,0,normal,John Joshua Mckiernan
+E2-Bromley-Huddersf,19/09/2026,Bromley,Huddersfield,away,45,3,normal,Ashley Fletcher
+E2-Bromley-Huddersf,19/09/2026,Bromley,Huddersfield,home,71,0,normal,Mickel Miller
+E2-Burton-Mansfiel,19/09/2026,Burton,Mansfield,home,16,0,own goal,Adedeji Oshilaja
+E2-Burton-Mansfiel,19/09/2026,Burton,Mansfield,home,28,0,normal,Jack Armer
+E2-Burton-Mansfiel,19/09/2026,Burton,Mansfield,away,40,0,normal,Michael Smith
+E2-Burton-Mansfiel,19/09/2026,Burton,Mansfield,away,70,0,normal,Lucas Akins
+E2-LeytonOr-Stevenag,19/09/2026,Leyton Orient,Stevenage,home,79,0,normal,Alexander Gilbert
+E2-Luton-Bradford,19/09/2026,Luton,Bradford,away,4,0,normal,Bobby Pointon
+E2-Oxford-Cambridg,19/09/2026,Oxford,Cambridge,home,15,0,normal,Siriki Dembélé
+E2-Oxford-Cambridg,19/09/2026,Oxford,Cambridge,away,57,0,normal,Ben Knight
+E2-Peterbor-Doncaste,19/09/2026,Peterborough,Doncaster,away,15,0,normal,Alfie May
+E2-Peterbor-Doncaste,19/09/2026,Peterborough,Doncaster,away,88,0,normal,Isaac Hutchinson
+E2-Reading-NottsCou,19/09/2026,Reading,Notts County,home,49,0,normal,Jack Marriott
+E2-Reading-NottsCou,19/09/2026,Reading,Notts County,home,72,0,normal,Jack Marriott
+E2-Wigan-Wycombe,19/09/2026,Wigan,Wycombe,away,68,0,normal,Dan Casey
+E2-Cambridg-AFCWimbl,26/09/2026,Cambridge,AFC Wimbledon,away,30,0,normal,Jayden Stockley
+E2-Cambridg-AFCWimbl,26/09/2026,Cambridge,AFC Wimbledon,home,90,1,normal,Zak Bradshaw
+E2-Plymouth-Burton,26/09/2026,Plymouth,Burton,away,70,0,normal,Jack Armer
+E2-Stockpor-Peterbor,26/09/2026,Stockport,Peterborough,home,51,0,normal,Kyle Wootton
+E2-Wycombe-Reading,26/09/2026,Wycombe,Reading,away,47,0,normal,Paudie O’Connor
+E2-Wycombe-Reading,26/09/2026,Wycombe,Reading,home,61,0,normal,Jayden Wareham
+E2-Wycombe-Reading,26/09/2026,Wycombe,Reading,away,80,0,normal,Jacob Brown
+E2-Wycombe-Reading,26/09/2026,Wycombe,Reading,home,90,0,normal,Danny Ings
+E2-Burton-Huddersf,03/10/2026,Burton,Huddersfield,away,22,0,normal,Derensili Sanches Fernandes
+E2-Burton-Huddersf,03/10/2026,Burton,Huddersfield,home,33,0,normal,Finn Delap
+E2-Burton-Huddersf,03/10/2026,Burton,Huddersfield,away,39,0,normal,Bali Mumba
+E2-Burton-Huddersf,03/10/2026,Burton,Huddersfield,away,69,0,normal,Ashley Fletcher
+E2-LeytonOr-Plymouth,03/10/2026,Leyton Orient,Plymouth,away,52,0,normal,Aribim Pepple
+E2-LeytonOr-Plymouth,03/10/2026,Leyton Orient,Plymouth,away,56,0,normal,Will Evans
+E2-Reading-Bradford,03/10/2026,Reading,Bradford,away,4,0,normal,Jake Beesley
+E2-Reading-Bradford,03/10/2026,Reading,Bradford,home,66,0,normal,Udoka Godwin-Malife
+E2-Cambridg-Blackpoo,10/10/2026,Cambridge,Blackpool,home,82,0,normal,Gassan Ahadme
+E2-Doncaste-Burton,10/10/2026,Doncaster,Burton,home,45,2,normal,Leon Ayinde
+E2-Huddersf-Sheffiel,10/10/2026,Huddersfield,Sheffield Wed,home,46,0,normal,Joe Taylor
+E2-Huddersf-Sheffiel,10/10/2026,Huddersfield,Sheffield Wed,home,68,0,normal,Derensili Sanches Fernandes
+E2-Huddersf-Sheffiel,10/10/2026,Huddersfield,Sheffield Wed,away,88,0,own goal,Ibane Bowat
+E2-Huddersf-Sheffiel,10/10/2026,Huddersfield,Sheffield Wed,away,90,8,penalty,Jamal Lowe
+E2-Leiceste-Peterbor,10/10/2026,Leicester,Peterborough,away,12,0,normal,Owura Edwards
+E2-Leiceste-Peterbor,10/10/2026,Leicester,Peterborough,away,36,0,normal,Harry Leonard
+E2-Leiceste-Peterbor,10/10/2026,Leicester,Peterborough,away,44,0,own goal,Warren O'Hora
+E2-Leiceste-Peterbor,10/10/2026,Leicester,Peterborough,home,68,0,normal,Emil Riis Jacobsen
+E2-MKDons-Reading,10/10/2026,MK Dons,Reading,away,38,0,normal,Paddy Lane
+E2-MKDons-Reading,10/10/2026,MK Dons,Reading,away,47,0,own goal,Cohen Bramall
+E2-MKDons-Reading,10/10/2026,MK Dons,Reading,away,64,0,normal,Kyreece Lisbie
+E2-MKDons-Reading,10/10/2026,MK Dons,Reading,away,80,0,normal,Kyreece Lisbie
+E2-MKDons-Reading,10/10/2026,MK Dons,Reading,home,85,0,normal,Aaron Collins
+E2-MKDons-Reading,10/10/2026,MK Dons,Reading,away,87,0,normal,Jacob Brown
+E2-Mansfiel-Bromley,10/10/2026,Mansfield,Bromley,home,22,0,normal,Stephen McLaughlin
+E2-Mansfiel-Bromley,10/10/2026,Mansfield,Bromley,away,30,0,normal,John Joshua Mckiernan
+E2-Mansfiel-Bromley,10/10/2026,Mansfield,Bromley,home,49,0,normal,Nathan Moriah-Welsh
+E2-NottsCou-Oxford,10/10/2026,Notts County,Oxford,away,18,0,normal,Mark Harris
+E2-NottsCou-Oxford,10/10/2026,Notts County,Oxford,away,88,0,normal,Cameron Brannagan
+E2-NottsCou-Oxford,10/10/2026,Notts County,Oxford,home,90,1,normal,Rory Finneran
+E2-Plymouth-AFCWimbl,10/10/2026,Plymouth,AFC Wimbledon,away,16,0,normal,Jayden Stockley
+E2-Plymouth-AFCWimbl,10/10/2026,Plymouth,AFC Wimbledon,home,25,0,normal,Caleb Watts
+E2-Plymouth-AFCWimbl,10/10/2026,Plymouth,AFC Wimbledon,home,90,5,normal,Xavier Amaechi
+E2-Stevenag-Wigan,10/10/2026,Stevenage,Wigan,home,60,0,normal,Wanya Marcal Madivadua
+E2-Stockpor-Barnsley,10/10/2026,Stockport,Barnsley,away,13,0,normal,Patrick Kelly
+E2-Stockpor-Barnsley,10/10/2026,Stockport,Barnsley,home,61,0,normal,Kyle Wootton
+E2-Stockpor-Barnsley,10/10/2026,Stockport,Barnsley,home,73,0,normal,Kyle Wootton
+E2-Stockpor-Barnsley,10/10/2026,Stockport,Barnsley,home,90,0,normal,Mikael Mandron
+E2-Wycombe-Luton,10/10/2026,Wycombe,Luton,away,16,0,normal,Kasey Palmer
+E2-Wycombe-Luton,10/10/2026,Wycombe,Luton,away,27,0,normal,Jamie Donley
+E2-Wycombe-Luton,10/10/2026,Wycombe,Luton,away,46,0,normal,Nahki Wells
+E2-Wycombe-Luton,10/10/2026,Wycombe,Luton,away,84,0,normal,Devante Cole
+E2-Wycombe-Luton,10/10/2026,Wycombe,Luton,home,90,5,normal,Jack Grimmer
+E2-Mansfiel-Oxford,15/10/2026,Mansfield,Oxford,away,34,0,normal,Luka Lynch
+E2-Mansfiel-Oxford,15/10/2026,Mansfield,Oxford,home,82,0,normal,Michael Smith
+E2-Barnsley-Cambridg,17/10/2026,Barnsley,Cambridge,home,41,0,normal,Vimal Yoganathan
+E2-Barnsley-Cambridg,17/10/2026,Barnsley,Cambridge,away,52,0,normal,Ben Knight
+E2-Barnsley-Cambridg,17/10/2026,Barnsley,Cambridge,away,90,1,normal,Shayne Lavery
+E2-Bradford-Stevenag,17/10/2026,Bradford,Stevenage,home,79,0,penalty,Antoni Sarcevic
+E2-Bradford-Stevenag,17/10/2026,Bradford,Stevenage,home,87,0,normal,Will Swan
+E2-Leiceste-Doncaste,17/10/2026,Leicester,Doncaster,home,45,1,normal,John Lundstram
+E2-Leiceste-Doncaste,17/10/2026,Leicester,Doncaster,home,61,0,normal,Kamari Doyle
+E2-Leiceste-Doncaste,17/10/2026,Leicester,Doncaster,away,84,0,own goal,Warren O'Hora
+E2-LeytonOr-Blackpoo,17/10/2026,Leyton Orient,Blackpool,home,31,0,normal,William Forrester
+E2-LeytonOr-Blackpoo,17/10/2026,Leyton Orient,Blackpool,home,76,0,penalty,Dane Scarlett
+E2-MKDons-Luton,17/10/2026,MK Dons,Luton,home,25,0,normal,Alex Gilbey
+E2-MKDons-Luton,17/10/2026,MK Dons,Luton,away,70,0,normal,Jordan Clark
+E2-MKDons-Luton,17/10/2026,MK Dons,Luton,home,79,0,penalty,Aaron Collins
+E2-Peterbor-Burton,17/10/2026,Peterborough,Burton,home,2,0,normal,Owura Edwards
+E2-Peterbor-Burton,17/10/2026,Peterborough,Burton,away,30,0,normal,Charlie Webster
+E2-Peterbor-Burton,17/10/2026,Peterborough,Burton,away,89,0,normal,Gbemi Arubi
+E2-Peterbor-Burton,17/10/2026,Peterborough,Burton,home,90,6,normal,Matthew Garbett
+E2-Plymouth-Huddersf,17/10/2026,Plymouth,Huddersfield,away,6,0,normal,Derensili Sanches Fernandes
+E2-Plymouth-Huddersf,17/10/2026,Plymouth,Huddersfield,away,55,0,normal,Bojan Radulović
+E2-Sheffiel-AFCWimbl,17/10/2026,Sheffield Wed,AFC Wimbledon,home,38,0,normal,Barry Bannan
+E2-Sheffiel-AFCWimbl,17/10/2026,Sheffield Wed,AFC Wimbledon,home,39,0,normal,Davis Keillor-Dunn
+E2-Sheffiel-AFCWimbl,17/10/2026,Sheffield Wed,AFC Wimbledon,home,45,0,normal,Harry Gray
+E2-Sheffiel-AFCWimbl,17/10/2026,Sheffield Wed,AFC Wimbledon,home,56,0,normal,Callum Slattery
+E2-Sheffiel-AFCWimbl,17/10/2026,Sheffield Wed,AFC Wimbledon,home,85,0,normal,Davis Keillor-Dunn
+E2-Stockpor-Bromley,17/10/2026,Stockport,Bromley,home,19,0,normal,Kyle Wootton
+E2-Wigan-Reading,17/10/2026,Wigan,Reading,home,71,0,normal,Scott Hogan
+E2-Wycombe-NottsCou,17/10/2026,Wycombe,Notts County,home,44,0,own goal,Max Sanders
+E2-Wycombe-NottsCou,17/10/2026,Wycombe,Notts County,home,86,0,normal,Fred Onyedinma
+E2-AFCWimbl-Mansfiel,20/10/2026,AFC Wimbledon,Mansfield,away,22,0,normal,Michael Smith
+E2-AFCWimbl-Mansfiel,20/10/2026,AFC Wimbledon,Mansfield,away,27,0,normal,Michael Smith
+E2-AFCWimbl-Mansfiel,20/10/2026,AFC Wimbledon,Mansfield,away,73,0,normal,Jon Russell
+E2-Blackpoo-MKDons,20/10/2026,Blackpool,MK Dons,home,69,0,normal,Karoy Anderson
+E2-Blackpoo-MKDons,20/10/2026,Blackpool,MK Dons,home,77,0,normal,Dale Taylor
+E2-Bromley-Leiceste,20/10/2026,Bromley,Leicester,away,4,0,normal,William Alves
+E2-Bromley-Leiceste,20/10/2026,Bromley,Leicester,away,16,0,normal,John Lundstram
+E2-Bromley-Leiceste,20/10/2026,Bromley,Leicester,away,45,2,normal,Luke Thomas
+E2-Bromley-Leiceste,20/10/2026,Bromley,Leicester,away,67,0,normal,Emil Riis Jacobsen
+E2-Cambridg-Wycombe,20/10/2026,Cambridge,Wycombe,away,44,0,normal,Jayden Wareham
+E2-Cambridg-Wycombe,20/10/2026,Cambridge,Wycombe,away,61,0,normal,Jayden Wareham
+E2-Cambridg-Wycombe,20/10/2026,Cambridge,Wycombe,home,78,0,normal,Shayne Lavery
+E2-Cambridg-Wycombe,20/10/2026,Cambridge,Wycombe,home,90,2,own goal,Connor Taylor
+E2-Doncaste-Stockpor,20/10/2026,Doncaster,Stockport,away,53,0,normal,Mamadou Jobe
+E2-Doncaste-Stockpor,20/10/2026,Doncaster,Stockport,away,59,0,normal,Kyle Wootton
+E2-Huddersf-Peterbor,20/10/2026,Huddersfield,Peterborough,home,3,0,normal,Ilias Bronkhorst
+E2-Huddersf-Peterbor,20/10/2026,Huddersfield,Peterborough,home,66,0,normal,Joe Taylor
+E2-Huddersf-Peterbor,20/10/2026,Huddersfield,Peterborough,away,68,0,normal,Harry Leonard
+E2-Huddersf-Peterbor,20/10/2026,Huddersfield,Peterborough,home,70,0,normal,Joe Taylor
+E2-Huddersf-Peterbor,20/10/2026,Huddersfield,Peterborough,home,79,0,normal,Bali Mumba
+E2-Luton-Barnsley,20/10/2026,Luton,Barnsley,home,2,0,normal,Mads Andersen
+E2-Luton-Barnsley,20/10/2026,Luton,Barnsley,home,41,0,normal,Nahki Wells
+E2-Luton-Barnsley,20/10/2026,Luton,Barnsley,away,58,0,normal,Makenzie Kirk
+E2-NottsCou-Sheffiel,20/10/2026,Notts County,Sheffield Wed,home,38,0,penalty,Daniel Kanu
+E2-NottsCou-Sheffiel,20/10/2026,Notts County,Sheffield Wed,home,81,0,normal,Darius Lipsiuc
+E2-Oxford-Wigan,20/10/2026,Oxford,Wigan,home,44,0,normal,Michał Helik
+E2-Oxford-Wigan,20/10/2026,Oxford,Wigan,away,69,0,normal,Christian Saydee
+E2-Oxford-Wigan,20/10/2026,Oxford,Wigan,home,76,0,normal,Kai Andrews
+E2-Stevenag-Plymouth,20/10/2026,Stevenage,Plymouth,home,19,0,normal,Michael Mellon
+E2-Stevenag-Plymouth,20/10/2026,Stevenage,Plymouth,home,27,0,normal,Josh Magennis
+E2-Stevenag-Plymouth,20/10/2026,Stevenage,Plymouth,home,83,0,normal,Phoenix Patterson
+E2-Reading-LeytonOr,21/10/2026,Reading,Leyton Orient,home,52,0,normal,Paddy Lane
+E2-AFCWimbl-Wycombe,24/10/2026,AFC Wimbledon,Wycombe,home,29,0,normal,Jayden Stockley
+E2-AFCWimbl-Wycombe,24/10/2026,AFC Wimbledon,Wycombe,away,60,0,normal,Fred Onyedinma
+E2-Blackpoo-Mansfiel,24/10/2026,Blackpool,Mansfield,away,17,0,normal,Michael Smith
+E2-Blackpoo-Mansfiel,24/10/2026,Blackpool,Mansfield,home,42,0,normal,Dion Charles
+E2-Blackpoo-Mansfiel,24/10/2026,Blackpool,Mansfield,away,55,0,normal,Rhys Oates
+E2-Blackpoo-Mansfiel,24/10/2026,Blackpool,Mansfield,away,64,0,own goal,Ilmari Niskanen
+E2-Blackpoo-Mansfiel,24/10/2026,Blackpool,Mansfield,away,78,0,normal,Tyler Roberts
+E2-Bromley-Peterbor,24/10/2026,Bromley,Peterborough,home,10,0,normal,Michael Cheek
+E2-Bromley-Peterbor,24/10/2026,Bromley,Peterborough,away,90,3,normal,Vernon Masara
+E2-Burton-LeytonOr,24/10/2026,Burton,Leyton Orient,away,33,0,normal,Alexander Gilbert
+E2-Burton-LeytonOr,24/10/2026,Burton,Leyton Orient,home,56,0,normal,Kgagelo Chauke
+E2-Burton-LeytonOr,24/10/2026,Burton,Leyton Orient,home,86,0,normal,Will Collar
+E2-Cambridg-Plymouth,24/10/2026,Cambridge,Plymouth,away,41,0,own goal,Louis Appéré
+E2-Cambridg-Plymouth,24/10/2026,Cambridge,Plymouth,away,50,0,normal,Xavier Amaechi
+E2-Cambridg-Plymouth,24/10/2026,Cambridge,Plymouth,home,57,0,normal,Sullay Kaikai
+E2-Cambridg-Plymouth,24/10/2026,Cambridge,Plymouth,away,74,0,penalty,Aribim Pepple
+E2-Cambridg-Plymouth,24/10/2026,Cambridge,Plymouth,home,86,0,normal,Shayne Lavery
+E2-Doncaste-Sheffiel,24/10/2026,Doncaster,Sheffield Wed,home,6,0,normal,Owen Bailey
+E2-Doncaste-Sheffiel,24/10/2026,Doncaster,Sheffield Wed,home,16,0,normal,Owen Bailey
+E2-Huddersf-Wigan,24/10/2026,Huddersfield,Wigan,home,34,0,normal,Ilias Bronkhorst
+E2-Huddersf-Wigan,24/10/2026,Huddersfield,Wigan,home,80,0,normal,Derensili Sanches Fernandes
+E2-Huddersf-Wigan,24/10/2026,Huddersfield,Wigan,away,90,2,normal,Christian Saydee
+E2-Luton-Leiceste,24/10/2026,Luton,Leicester,home,39,0,normal,Nahki Wells
+E2-Luton-Leiceste,24/10/2026,Luton,Leicester,away,90,0,normal,Liam Cullen
+E2-Luton-Leiceste,24/10/2026,Luton,Leicester,home,90,4,normal,Callum Marshall
+E2-NottsCou-Stockpor,24/10/2026,Notts County,Stockport,home,11,0,normal,Scott Robertson
+E2-NottsCou-Stockpor,24/10/2026,Notts County,Stockport,away,81,0,normal,Adama Sidibeh
+E2-Reading-Barnsley,24/10/2026,Reading,Barnsley,away,7,0,normal,Vimal Yoganathan
+E2-Reading-Barnsley,24/10/2026,Reading,Barnsley,home,54,0,normal,Kyreece Lisbie
+E2-Reading-Barnsley,24/10/2026,Reading,Barnsley,home,68,0,normal,Kyreece Lisbie
+E2-Stevenag-MKDons,24/10/2026,Stevenage,MK Dons,away,81,0,normal,Sam Nombe
+E2-Leiceste-Wigan,27/10/2026,Leicester,Wigan,home,17,0,normal,Emil Riis Jacobsen
+E2-Leiceste-Wigan,27/10/2026,Leicester,Wigan,home,67,0,normal,Emil Riis Jacobsen
+E2-Leiceste-Wigan,27/10/2026,Leicester,Wigan,home,90,2,penalty,Bobby De Cordova-Reid
+E2-Luton-Doncaste,27/10/2026,Luton,Doncaster,home,44,0,penalty,Callum Marshall
+E2-Luton-Doncaste,27/10/2026,Luton,Doncaster,home,51,0,normal,Jamie Donley
+E2-Luton-Doncaste,27/10/2026,Luton,Doncaster,home,72,0,normal,Jamie Donley
+E2-Luton-Doncaste,27/10/2026,Luton,Doncaster,away,84,0,normal,Bayley McCann
+E2-MKDons-Bromley,27/10/2026,MK Dons,Bromley,home,40,0,normal,Aaron Collins
+E2-MKDons-Bromley,27/10/2026,MK Dons,Bromley,away,45,2,normal,Mitch Pinnock
+E2-MKDons-Bromley,27/10/2026,MK Dons,Bromley,home,62,0,normal,Aaron Collins
+E2-MKDons-Bromley,27/10/2026,MK Dons,Bromley,home,71,0,normal,Alex Gilbey
+E2-MKDons-Bromley,27/10/2026,MK Dons,Bromley,home,79,0,normal,Charlie Goode
+E2-Oxford-Stockpor,27/10/2026,Oxford,Stockport,home,35,0,normal,Mark Harris
+E2-Sheffiel-Cambridg,27/10/2026,Sheffield Wed,Cambridge,home,50,0,normal,Mason Burstow
+E2-Sheffiel-Cambridg,27/10/2026,Sheffield Wed,Cambridge,away,67,0,normal,Sullay Kaikai
+E2-Barnsley-Oxford,31/10/2026,Barnsley,Oxford,home,32,0,normal,Vimal Yoganathan
+E2-Barnsley-Oxford,31/10/2026,Barnsley,Oxford,away,60,0,normal,Mark Harris
+E2-Bradford-Huddersf,31/10/2026,Bradford,Huddersfield,away,4,0,normal,Joe Low
+E2-Bradford-Huddersf,31/10/2026,Bradford,Huddersfield,away,48,0,normal,Derensili Sanches Fernandes
+E2-Bradford-Huddersf,31/10/2026,Bradford,Huddersfield,away,51,0,normal,Joe Taylor
+E2-Leiceste-Stevenag,31/10/2026,Leicester,Stevenage,home,2,0,normal,Sammy Braybrooke
+E2-Leiceste-Stevenag,31/10/2026,Leicester,Stevenage,away,22,0,normal,Ben Broggio
+E2-Leiceste-Stevenag,31/10/2026,Leicester,Stevenage,home,66,0,normal,Kamari Doyle
+E2-Leiceste-Stevenag,31/10/2026,Leicester,Stevenage,away,78,0,normal,Tugra Turhan
+E2-LeytonOr-Cambridg,31/10/2026,Leyton Orient,Cambridge,home,32,0,normal,Rarmani Edmonds-Green
+E2-LeytonOr-Cambridg,31/10/2026,Leyton Orient,Cambridge,home,50,0,normal,Jaze Kabia
+E2-LeytonOr-Cambridg,31/10/2026,Leyton Orient,Cambridge,home,62,0,normal,Aaron Connolly
+E2-MKDons-Doncaste,31/10/2026,MK Dons,Doncaster,home,2,0,normal,Aaron Collins
+E2-MKDons-Doncaste,31/10/2026,MK Dons,Doncaster,home,21,0,normal,Aaron Collins
+E2-MKDons-Doncaste,31/10/2026,MK Dons,Doncaster,away,64,0,normal,Jordan Thomas
+E2-MKDons-Doncaste,31/10/2026,MK Dons,Doncaster,home,69,0,normal,Aaron Collins
+E2-MKDons-Doncaste,31/10/2026,MK Dons,Doncaster,home,76,0,normal,Aaron Collins
+E2-MKDons-Doncaste,31/10/2026,MK Dons,Doncaster,home,81,0,normal,Callum Paterson
+E2-MKDons-Doncaste,31/10/2026,MK Dons,Doncaster,home,89,0,normal,Marvin Ekpiteta
+E2-Mansfiel-NottsCou,31/10/2026,Mansfield,Notts County,away,29,0,normal,Callum Roberts
+E2-Mansfiel-NottsCou,31/10/2026,Mansfield,Notts County,away,65,0,normal,Daniel Kanu
+E2-Peterbor-Luton,31/10/2026,Peterborough,Luton,away,3,0,normal,Jordan Clark
+E2-Peterbor-Luton,31/10/2026,Peterborough,Luton,away,46,0,own goal,Liam Kelly
+E2-Stockpor-AFCWimbl,31/10/2026,Stockport,AFC Wimbledon,away,47,0,normal,Jayden Stockley
+E2-Stockpor-AFCWimbl,31/10/2026,Stockport,AFC Wimbledon,home,64,0,normal,Jack Diamond
+E2-Stockpor-AFCWimbl,31/10/2026,Stockport,AFC Wimbledon,home,74,0,normal,Ethan Ennis
+E2-Wigan-Bromley,31/10/2026,Wigan,Bromley,away,6,0,normal,Kamarl Grant
+E2-Wigan-Bromley,31/10/2026,Wigan,Bromley,home,18,0,normal,Christian Saydee
+E2-Wigan-Bromley,31/10/2026,Wigan,Bromley,home,23,0,normal,K'Marni Miller
+E2-Wigan-Bromley,31/10/2026,Wigan,Bromley,away,45,2,normal,George Saville
+E2-Wigan-Bromley,31/10/2026,Wigan,Bromley,home,58,0,normal,Bradley Burrowes
+E2-Huddersf-Luton,03/11/2026,Huddersfield,Luton,away,40,0,normal,Jordan Clark
+E2-Huddersf-Luton,03/11/2026,Huddersfield,Luton,home,49,0,normal,Joe Taylor
+E2-Oxford-Reading,04/11/2026,Oxford,Reading,home,71,0,normal,Gatlin O'Donkor
+E2-Oxford-Reading,04/11/2026,Oxford,Reading,home,78,0,normal,Mo Missanga
+E2-Blackpoo-Leiceste,24/11/2026,Blackpool,Leicester,away,66,0,normal,William Alves
+E2-Blackpoo-Leiceste,24/11/2026,Blackpool,Leicester,home,84,0,normal,Niall Ennis
+E2-Bradford-Barnsley,24/11/2026,Bradford,Barnsley,home,7,0,normal,Stephen Humphrys
+E2-Bradford-Barnsley,24/11/2026,Bradford,Barnsley,home,67,0,normal,Stephen Humphrys
+E2-Bradford-Barnsley,24/11/2026,Bradford,Barnsley,home,90,6,penalty,Jake Beesley
+E2-Bromley-Wycombe,24/11/2026,Bromley,Wycombe,home,58,0,normal,Kamarl Grant
+E2-Bromley-Wycombe,24/11/2026,Bromley,Wycombe,away,70,0,normal,Jayden Wareham

@@ -25,12 +25,17 @@ raw text verbatim — never a reformatted table (the summariser drops rows when 
 | `inbox/matchodds_upcoming.txt` | https://www.football-data.co.uk/fixtures.csv | same |
 | `inbox/odds_live_E0.txt` … `E3.txt` | https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league · /championship · /league-one · /league-two | "List every outright (season-long) market on this page. For EACH team-based market, output the market name as a heading line, then every team and its fractional odds in page order as 'Team odds, Team odds, ...'. Include all rows (20 teams for the PL, 24 for the EFL). Do not summarise or omit teams." |
 | `inbox/manual.json` | the artifact database, collection `manual` (Artifact tool, `read_db` / `list`) | save the documents as a JSON list of `{id, hg, ag, hxg, axg}` (id = the document id) |
+| `inbox/goals/<div>_r<nn>.json` | StatsHub MCP (see 1b) | goal minutes per match for the goal-times tables |
 
 Fallbacks if a source is down: Squawka (`/en/features/premier-league-xg-table/`, Opta, PL only — keep it in
 `xg_E0.csv`, never mixed into the OddAlerts file); statz.ai `/competitions/<league>/xg` for aggregate cross-checks;
 Oddspedia Insights / justbookies for outright prices (see `data/odds_live_notes.md`).
 
-Known quirks (Sep 2026):
+Known quirks (Sep–Nov 2026):
+- Nov 2026: in the scheduled (cloud) session the fetch tool returns `client_error` for oddalerts.com, the bet365 hub pages
+  and oddspedia.com (all three, repeatedly, Thu 26 and Sat 28 Nov) — xG and live outright prices have not refreshed since
+  late October. StatsHub (`getMatchDetails` with `teamStats`) carries per-match team xG and could replace OddAlerts
+  if Paul agrees (different model — keep it in its own file/column rather than mixing).
 - The bet365 hub pages are intermittent for the EFL divisions — some fetches return no outright markets. If a
   page comes back without them, fetch it again with a slightly different prompt (WebFetch caches 15 min per
   URL and prompt), and if still empty use Oddspedia
@@ -68,6 +73,28 @@ Known quirks (Sep 2026):
   authorized repository set"). Push with a Basic header instead:
   `B=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0); git -c http.https://github.com/.extraheader="Authorization: Basic $B" push`
   (set the remote to the plain https://github.com/... URL first).
+
+
+## 1b. Goal minutes from StatsHub (for the Match preview panel's goal-times tables)
+The dashboard's **Match preview** view (results grid, latest home/away, points & form, goal times) builds everything
+from `data/fixtures_*.csv` except goal times, which need goal minutes. Those come from the StatsHub MCP server
+(`mcp__Starshub__*` tools, connected to the Claude session — not a web page). Stage ids: Premier League
+`premier-league.1ni8uu8`, Championship `championship.0asgfjm`, League One `league-one.0ga5az7`, League Two `league-two.0qzs5dw`.
+
+After the fixtures have been ingested (step 2 below, first pass):
+1. `python goals_todo.py` lists every played match that has no events yet, with its StatsHub match id where known.
+   A match "not seen by StatsHub yet" is found with `getCompetitionRound(stageId, round)` (round number is printed).
+2. For each listed match call `getMatchDetails(matchId, include=["events"])` and write the rounds as
+   `inbox/goals/<div>_r<nn>.json` in the format documented at the top of `ingest.py` (one file per division+round;
+   a match whose events could not be fetched goes in with `"goals": null`). Delegate this to subagents (one per
+   division, ~50 matches each) — the responses are ~1k tokens a match.
+3. `python ingest.py` again (only the goals files are in the inbox now), then `python build.py`.
+
+Known limits: StatsHub allows **about 200 distinct lookups per account per day (resets 00:00 UTC)** — a normal week
+(45–50 games) fits; a backlog does not, so fetch the newest games first and leave the rest for the next run
+(`ingest.py` never overwrites events it already holds, and `goals_todo.py` shrinks each run). Individual calls
+sometimes fail upstream (HTTP 429 / "failed on StatsHub's side"): retry up to 3 times after a short wait.
+Coverage so far is shown on each goal-times column ("goal times from n of m games").
 
 ## 2. Ingest, build, check
 ```

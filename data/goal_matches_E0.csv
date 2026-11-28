@@ -1,0 +1,112 @@
+match_id,statshub_id,date,home,away,ft,ht,has_events
+E0-Arsenal-Coventry,arsenal-v-coventry-city.0zkrqw7,21/08/2026,Arsenal,Coventry,3-0,2-0,1
+E0-Brentfor-Tottenha,brentford-v-tottenham-hotspur.0gnun86,22/08/2026,Brentford,Tottenham,3-0,2-0,1
+E0-Everton-CrystalP,everton-v-crystal-palace.0vhlnfv,22/08/2026,Everton,Crystal Palace,2-0,1-0,1
+E0-Hull-ManUtd,hull-city-v-manchester-united.0er9l3i,22/08/2026,Hull,Man Utd,2-0,2-0,1
+E0-Ipswich-Sunderla,ipswich-town-v-sunderland.1s8411k,22/08/2026,Ipswich,Sunderland,2-1,1-1,1
+E0-NottmFor-Leeds,nottingham-forest-v-leeds-united.12f14en,22/08/2026,Nott'm Forest,Leeds,0-1,0-0,1
+E0-Brighton-AstonVil,brighton-hove-albion-v-aston-villa.0yeqdhd,23/08/2026,Brighton,Aston Villa,4-0,4-0,1
+E0-ManCity-Bournemo,manchester-city-v-bournemouth.1xy7ejn,23/08/2026,Man City,Bournemouth,2-1,0-1,1
+E0-Newcastl-Liverpoo,newcastle-united-v-liverpool.0rynacd,23/08/2026,Newcastle,Liverpool,2-2,1-0,1
+E0-Fulham-Chelsea,fulham-v-chelsea.18wsvxz,24/08/2026,Fulham,Chelsea,2-3,1-2,1
+E0-CrystalP-ManCity,crystal-palace-v-manchester-city.186e3lj,28/08/2026,Crystal Palace,Man City,1-4,0-1,1
+E0-Bournemo-Everton,bournemouth-v-everton.0cqs0t9,29/08/2026,Bournemouth,Everton,1-1,1-0,1
+E0-Coventry-Hull,coventry-city-v-hull-city.1qg51c1,29/08/2026,Coventry,Hull,0-1,0-0,1
+E0-Liverpoo-NottmFor,liverpool-v-nottingham-forest.10j1y4s,29/08/2026,Liverpool,Nott'm Forest,2-2,0-1,1
+E0-Tottenha-Newcastl,tottenham-hotspur-v-newcastle-united.1e4lmja,29/08/2026,Tottenham,Newcastle,0-2,0-0,1
+E0-Chelsea-Brighton,chelsea-v-brighton-hove-albion.0w070od,30/08/2026,Chelsea,Brighton,4-3,3-1,1
+E0-Leeds-Brentfor,leeds-united-v-brentford.03iwz3s,30/08/2026,Leeds,Brentford,1-1,0-1,1
+E0-ManUtd-Ipswich,manchester-united-v-ipswich-town.1dsatm1,30/08/2026,Man Utd,Ipswich,5-2,1-1,1
+E0-Sunderla-Fulham,sunderland-v-fulham.00p72ax,30/08/2026,Sunderland,Fulham,1-0,0-0,1
+E0-AstonVil-Arsenal,aston-villa-v-arsenal.0iu026z,31/08/2026,Aston Villa,Arsenal,0-1,0-0,1
+E0-Ipswich-Liverpoo,ipswich-town-v-liverpool.1q9ssxx,04/09/2026,Ipswich,Liverpool,0-2,0-2,1
+E0-Brentfor-Sunderla,brentford-v-sunderland.1pclvbc,05/09/2026,Brentford,Sunderland,1-1,0-0,1
+E0-Brighton-Leeds,brighton-hove-albion-v-leeds-united.0wgpaqb,05/09/2026,Brighton,Leeds,1-1,0-1,1
+E0-Fulham-CrystalP,fulham-v-crystal-palace.0y1d44y,05/09/2026,Fulham,Crystal Palace,2-3,2-1,1
+E0-Hull-AstonVil,hull-city-v-aston-villa.1th2t2a,05/09/2026,Hull,Aston Villa,0-0,0-0,1
+E0-ManCity-Coventry,manchester-city-v-coventry-city.120ebda,05/09/2026,Man City,Coventry,1-0,1-0,1
+E0-Newcastl-Bournemo,newcastle-united-v-bournemouth.1kl2f6t,05/09/2026,Newcastle,Bournemouth,2-2,1-2,1
+E0-NottmFor-Tottenha,nottingham-forest-v-tottenham-hotspur.1n8idbx,05/09/2026,Nott'm Forest,Tottenham,0-0,0-0,1
+E0-Arsenal-Chelsea,arsenal-v-chelsea.14v1tae,06/09/2026,Arsenal,Chelsea,2-1,1-1,1
+E0-Everton-ManUtd,everton-v-manchester-united.17vqmse,06/09/2026,Everton,Man Utd,2-2,0-0,1
+E0-AstonVil-NottmFor,aston-villa-v-nottingham-forest.0ydknde,12/09/2026,Aston Villa,Nott'm Forest,1-2,0-0,1
+E0-Bournemo-Brentfor,bournemouth-v-brentford.0h3uifd,12/09/2026,Bournemouth,Brentford,2-2,1-1,1
+E0-Chelsea-Hull,chelsea-v-hull-city.1ht120k,12/09/2026,Chelsea,Hull,2-2,1-2,1
+E0-CrystalP-Ipswich,crystal-palace-v-ipswich-town.06rfoer,12/09/2026,Crystal Palace,Ipswich,2-3,1-2,1
+E0-Liverpoo-Fulham,liverpool-v-fulham.0api0rh,12/09/2026,Liverpool,Fulham,0-0,0-0,1
+E0-Sunderla-Arsenal,sunderland-v-arsenal.1l121im,12/09/2026,Sunderland,Arsenal,0-2,0-0,1
+E0-Tottenha-Everton,tottenham-hotspur-v-everton.0q5oc7q,12/09/2026,Tottenham,Everton,0-0,0-0,1
+E0-Coventry-Brighton,coventry-city-v-brighton-hove-albion.177b6vn,13/09/2026,Coventry,Brighton,0-5,0-1,1
+E0-ManUtd-ManCity,manchester-united-v-manchester-city.0xzlksb,13/09/2026,Man Utd,Man City,0-1,0-0,1
+E0-Leeds-Newcastl,leeds-united-v-newcastle-united.160c2ao,14/09/2026,Leeds,Newcastle,4-1,3-0,1
+E0-Brentfor-Chelsea,brentford-v-chelsea.1nczts1,18/09/2026,Brentford,Chelsea,3-0,0-0,1
+E0-Brighton-Arsenal,brighton-hove-albion-v-arsenal.0tyh1pu,19/09/2026,Brighton,Arsenal,3-0,2-0,1
+E0-Everton-Ipswich,everton-v-ipswich-town.0vnvfu0,19/09/2026,Everton,Ipswich,1-0,1-0,1
+E0-Newcastl-Hull,newcastle-united-v-hull-city.10izzb6,19/09/2026,Newcastle,Hull,2-1,2-0,1
+E0-NottmFor-Coventry,nottingham-forest-v-coventry-city.1bcoy1m,19/09/2026,Nott'm Forest,Coventry,0-1,0-0,1
+E0-Tottenha-AstonVil,tottenham-hotspur-v-aston-villa.15984mk,19/09/2026,Tottenham,Aston Villa,2-3,0-1,1
+E0-Bournemo-Liverpoo,bournemouth-v-liverpool.0e9ctbp,20/09/2026,Bournemouth,Liverpool,0-1,0-0,1
+E0-Fulham-ManUtd,fulham-v-manchester-united.078u9od,20/09/2026,Fulham,Man Utd,1-1,0-0,1
+E0-Leeds-CrystalP,leeds-united-v-crystal-palace.0tg77eg,20/09/2026,Leeds,Crystal Palace,0-0,0-0,1
+E0-ManCity-Sunderla,manchester-city-v-sunderland.0lft85g,20/09/2026,Man City,Sunderland,5-3,3-2,1
+E0-Arsenal-Leeds,arsenal-v-leeds-united.0b9hitj,10/10/2026,Arsenal,Leeds,2-1,,0
+E0-AstonVil-Brentfor,aston-villa-v-brentford.1xk5203,10/10/2026,Aston Villa,Brentford,2-2,,0
+E0-Chelsea-Bournemo,chelsea-v-bournemouth.05k15vv,10/10/2026,Chelsea,Bournemouth,5-1,,0
+E0-Ipswich-Fulham,ipswich-town-v-fulham.0ebjf4h,10/10/2026,Ipswich,Fulham,2-1,,0
+E0-ManUtd-Tottenha,manchester-united-v-tottenham-hotspur.1m3jein,10/10/2026,Man Utd,Tottenham,1-1,,0
+E0-Sunderla-Brighton,sunderland-v-brighton-hove-albion.0wn6jio,10/10/2026,Sunderland,Brighton,0-2,,0
+E0-CrystalP-NottmFor,crystal-palace-v-nottingham-forest.0xw3ku8,11/10/2026,Crystal Palace,Nott'm Forest,3-1,,0
+E0-Hull-Everton,hull-city-v-everton.1tiys5e,11/10/2026,Hull,Everton,2-2,,0
+E0-Liverpoo-ManCity,liverpool-v-manchester-city.0ujcjg0,11/10/2026,Liverpool,Man City,0-3,,0
+E0-Coventry-Newcastl,coventry-city-v-newcastle-united.0wjw2aw,12/10/2026,Coventry,Newcastle,4-1,,0
+E0-Brentfor-Liverpoo,brentford-v-liverpool.1roa59d,17/10/2026,Brentford,Liverpool,1-2,1-0,1
+E0-Everton-Chelsea,everton-v-chelsea.16o7ebc,17/10/2026,Everton,Chelsea,0-2,0-0,1
+E0-Fulham-Hull,fulham-v-hull-city.1exq46k,17/10/2026,Fulham,Hull,1-0,1-0,1
+E0-ManCity-Ipswich,manchester-city-v-ipswich-town.0n8xs3q,17/10/2026,Man City,Ipswich,3-2,2-1,1
+E0-Newcastl-AstonVil,newcastle-united-v-aston-villa.0olpvl3,17/10/2026,Newcastle,Aston Villa,0-1,0-1,1
+E0-Bournemo-Sunderla,bournemouth-v-sunderland.0vmh0hk,18/10/2026,Bournemouth,Sunderland,2-0,1-0,1
+E0-Brighton-CrystalP,brighton-hove-albion-v-crystal-palace.1u8sv5w,18/10/2026,Brighton,Crystal Palace,5-0,3-0,1
+E0-Leeds-ManUtd,leeds-united-v-manchester-united.1ucmqws,18/10/2026,Leeds,Man Utd,1-1,0-1,1
+E0-NottmFor-Arsenal,nottingham-forest-v-arsenal.02eimdz,18/10/2026,Nott'm Forest,Arsenal,0-1,0-0,1
+E0-Tottenha-Coventry,tottenham-hotspur-v-coventry-city.128r85o,19/10/2026,Tottenham,Coventry,3-1,1-0,1
+E0-Ipswich-NottmFor,ipswich-town-v-nottingham-forest.02tidua,23/10/2026,Ipswich,Nott'm Forest,1-1,1-1,1
+E0-Arsenal-Everton,arsenal-v-everton.1ajobmk,24/10/2026,Arsenal,Everton,2-0,1-0,1
+E0-AstonVil-ManCity,aston-villa-v-manchester-city.1e12qi2,24/10/2026,Aston Villa,Man City,2-1,1-0,1
+E0-Chelsea-Tottenha,chelsea-v-tottenham-hotspur.1m25cpn,24/10/2026,Chelsea,Tottenham,0-2,,0
+E0-Coventry-Fulham,coventry-city-v-fulham.18ez1jt,24/10/2026,Coventry,Fulham,0-1,0-0,1
+E0-CrystalP-Newcastl,crystal-palace-v-newcastle-united.0fok22m,25/10/2026,Crystal Palace,Newcastle,0-2,0-0,1
+E0-Hull-Brentfor,hull-city-v-brentford.0sn8s73,25/10/2026,Hull,Brentford,1-1,1-0,1
+E0-Liverpoo-Brighton,liverpool-v-brighton-hove-albion.1ggyee7,25/10/2026,Liverpool,Brighton,2-0,2-0,1
+E0-ManUtd-Bournemo,manchester-united-v-bournemouth.09fwtpt,25/10/2026,Man Utd,Bournemouth,0-3,0-2,1
+E0-Sunderla-Leeds,sunderland-v-leeds-united.19ifp8c,25/10/2026,Sunderland,Leeds,0-0,0-0,1
+E0-AstonVil-Fulham,aston-villa-v-fulham.1i6wloe,31/10/2026,Aston Villa,Fulham,1-1,1-0,1
+E0-Bournemo-Leeds,bournemouth-v-leeds-united.0rad0ik,31/10/2026,Bournemouth,Leeds,2-0,1-0,1
+E0-Brentfor-NottmFor,brentford-v-nottingham-forest.02scxuo,31/10/2026,Brentford,Nott'm Forest,2-0,1-0,1
+E0-Chelsea-ManUtd,chelsea-v-manchester-united.0dves9q,31/10/2026,Chelsea,Man Utd,2-0,0-0,1
+E0-Coventry-Sunderla,coventry-city-v-sunderland.1lc3c1h,31/10/2026,Coventry,Sunderland,3-1,2-0,1
+E0-Hull-Ipswich,hull-city-v-ipswich-town.0gwic62,31/10/2026,Hull,Ipswich,2-2,0-1,1
+E0-ManCity-Brighton,manchester-city-v-brighton-hove-albion.0idgxot,31/10/2026,Man City,Brighton,0-1,0-1,1
+E0-Tottenha-CrystalP,tottenham-hotspur-v-crystal-palace.0w8hngq,31/10/2026,Tottenham,Crystal Palace,2-0,1-0,1
+E0-Liverpoo-Arsenal,liverpool-v-arsenal.0vh6vv8,01/11/2026,Liverpool,Arsenal,0-1,0-1,1
+E0-Newcastl-Everton,newcastle-united-v-everton.0a4ji1j,02/11/2026,Newcastle,Everton,0-1,0-0,1
+E0-Everton-Coventry,everton-v-coventry-city.1xmcnge,06/11/2026,Everton,Coventry,3-1,0-0,1
+E0-Arsenal-Hull,arsenal-v-hull-city.0abenxr,07/11/2026,Arsenal,Hull,1-0,0-0,1
+E0-Fulham-Newcastl,fulham-v-newcastle-united.15qh1pk,07/11/2026,Fulham,Newcastle,1-1,,0
+E0-Leeds-Tottenha,leeds-united-v-tottenham-hotspur.13cbyp4,07/11/2026,Leeds,Tottenham,1-0,0-0,1
+E0-NottmFor-ManCity,nottingham-forest-v-manchester-city.17ktu3v,07/11/2026,Nott'm Forest,Man City,3-1,,0
+E0-Brighton-Brentfor,brighton-hove-albion-v-brentford.01r9zls,08/11/2026,Brighton,Brentford,2-0,,0
+E0-CrystalP-Liverpoo,crystal-palace-v-liverpool.1a1vzis,08/11/2026,Crystal Palace,Liverpool,1-3,,0
+E0-Ipswich-Bournemo,ipswich-town-v-bournemouth.1jp7hba,08/11/2026,Ipswich,Bournemouth,1-2,,0
+E0-ManUtd-AstonVil,manchester-united-v-aston-villa.0uj80au,08/11/2026,Man Utd,Aston Villa,4-4,,0
+E0-Sunderla-Chelsea,sunderland-v-chelsea.15dzgau,08/11/2026,Sunderland,Chelsea,1-0,,0
+E0-AstonVil-Sunderla,aston-villa-v-sunderland.0kbwn5n,21/11/2026,Aston Villa,Sunderland,0-0,,0
+E0-Bournemo-NottmFor,bournemouth-v-nottingham-forest.0owu9hk,21/11/2026,Bournemouth,Nott'm Forest,2-0,,0
+E0-Chelsea-Leeds,chelsea-v-leeds-united.0mslo6c,21/11/2026,Chelsea,Leeds,1-4,,0
+E0-Coventry-CrystalP,coventry-city-v-crystal-palace.1944tk7,21/11/2026,Coventry,Crystal Palace,3-2,,0
+E0-ManCity-Fulham,manchester-city-v-fulham.0td7e63,21/11/2026,Man City,Fulham,1-1,,0
+E0-Newcastl-Arsenal,newcastle-united-v-arsenal.1i7auiy,21/11/2026,Newcastle,Arsenal,2-2,,0
+E0-Tottenha-Ipswich,tottenham-hotspur-v-ipswich-town.0e2103y,21/11/2026,Tottenham,Ipswich,2-0,,0
+E0-Hull-Brighton,hull-city-v-brighton-hove-albion.08nhpp7,22/11/2026,Hull,Brighton,2-0,,0
+E0-Liverpoo-ManUtd,liverpool-v-manchester-united.1yy0h2c,22/11/2026,Liverpool,Man Utd,4-0,,0
+E0-Brentfor-Everton,brentford-v-everton.0sg1wri,23/11/2026,Brentford,Everton,4-0,,0
+E0-NottmFor-Chelsea,nottingham-forest-v-chelsea.1f5zhne,27/11/2026,Nott'm Forest,Chelsea,3-2,,0

@@ -14,6 +14,9 @@ inbox/odds_live_E0.txt .. E3.txt   bet365 hub page: a market heading line ("To W
                                    "To Be Promoted", "Top 4 Finish", "To Finish Top 6", "Top 7 Finish") followed by
                                    "Team 5/6, Team 3/1, ..." on the next line(s)
 inbox/manual.json                  entries typed into the dashboard (list of {id, hg, ag, hxg, axg})
+inbox/goals/<div>_r<nn>.json       StatsHub match events (goal minutes) per round, written by the refresh session:
+                                   {"div":"E0","round":3,"matches":[{"matchId","kickoff","home","away","ft","ht",
+                                   "goals":[{"minute":"45+2'","team","side":"home"|"away","type","scorer"}, ...] | null}]}
 Files are optional; whatever is present is merged. Times for EFL divisions are converted from UTC to UK time.
 """
 from __future__ import annotations
@@ -310,6 +313,105 @@ def ingest_manual():
         say(f"{div}: {n} results applied from dashboard entries")
 
 
+# ------------------------------------------------------------------ goal times (StatsHub match events)
+GOAL_COLS = ["match_id", "date", "home", "away", "side", "minute", "stoppage", "type", "scorer"]
+GOAL_MATCH_COLS = ["match_id", "statshub_id", "date", "home", "away", "ft", "ht", "has_events"]
+
+
+def fix_id(div, home, away):
+    slug = lambda t: "".join(ch for ch in canon(t) if ch.isalnum())[:8]
+    return f"{div}-{slug(home)}-{slug(away)}"
+
+
+def _kick_date(s):
+    """'Sat 14 Nov 2026, 15:00 UTC' -> '14/11/2026' (kick-off date in UK time, as the fixtures file uses)."""
+    m = re.search(r"(\d{1,2})\s+(\w{3})\w*\s+(\d{4})(?:,\s*(\d{1,2}):(\d{2}))?", s or "")
+    if not m:
+        return None
+    ts = datetime(int(m.group(3)), MON[m.group(2).title()], int(m.group(1)), int(m.group(4) or 0), int(m.group(5) or 0))
+    if "UTC" in (s or "") and is_bst(ts):
+        ts += timedelta(hours=1)
+    return ts.strftime("%d/%m/%Y")
+
+
+def _minute(s):
+    m = re.match(r"^\s*(\d+)\s*(?:\+\s*(\d+))?", str(s or ""))
+    if not m:
+        return None, None
+    return int(m.group(1)), int(m.group(2) or 0)
+
+
+def ingest_goals():
+    """inbox/goals/<div>_r<nn>.json (StatsHub match events, see WEEKLY.md) -> data/goals_<div>.csv + data/goal_matches_<div>.csv.
+    A match that arrives with events replaces any earlier rows for it; one that arrives with "goals": null never
+    overwrites events already held."""
+    files = sorted((INBOX / "goals").glob("*.json")) if (INBOX / "goals").exists() else []
+    if not files:
+        return
+    new_ev, new_m = {d: {} for d in DIVS}, {d: {} for d in DIVS}
+    for f in files:
+        try:
+            d = json.loads(f.read_text())
+        except json.JSONDecodeError as e:
+            say(f"goals: {f.name} is not valid JSON ({e}) - skipped")
+            continue
+        div = d.get("div")
+        if div not in DIVS:
+            continue
+        for m in d.get("matches", []):
+            try:
+                h, a = canon(m["home"]), canon(m["away"])
+            except KeyError as e:
+                say(f"goals: unknown team {e} in {f.name} - skipped")
+                continue
+            fid = fix_id(div, h, a)
+            has = m.get("goals") is not None
+            if fid in new_m[div] and new_m[div][fid]["has_events"] and not has:
+                continue
+            new_m[div][fid] = dict(match_id=fid, statshub_id=m.get("matchId"), date=_kick_date(m.get("kickoff")), home=h, away=a, ft=m.get("ft"), ht=m.get("ht") if has else None, has_events=int(has))
+            if has:
+                rows = []
+                for g in m["goals"]:
+                    mn, st = _minute(g.get("minute"))
+                    if mn is None:
+                        say(f"goals: unreadable minute {g.get('minute')!r} in {fid} - skipped")
+                        continue
+                    rows.append(dict(match_id=fid, date=new_m[div][fid]["date"], home=h, away=a, side=g.get("side"), minute=mn, stoppage=st, type=g.get("type") or "normal", scorer=g.get("scorer") or ""))
+                new_ev[div][fid] = rows
+    for div in DIVS:
+        if not new_m[div]:
+            continue
+        mf, ef = DATA / f"goal_matches_{div}.csv", DATA / f"goals_{div}.csv"
+        cur_m = pd.read_csv(mf) if mf.exists() else pd.DataFrame(columns=GOAL_MATCH_COLS)
+        cur_e = pd.read_csv(ef) if ef.exists() else pd.DataFrame(columns=GOAL_COLS)
+        have = {r.match_id: bool(r.has_events) for r in cur_m.itertuples()}
+        added_m, added_e, upgraded = 0, 0, 0
+        keep_m = cur_m.to_dict("records")
+        for fid, rec in new_m[div].items():
+            if fid in have and have[fid] and not rec["has_events"]:
+                continue   # never downgrade a match that already has events
+            if fid in have:
+                keep_m = [r for r in keep_m if r["match_id"] != fid]
+                if rec["has_events"]:
+                    upgraded += 1
+            else:
+                added_m += 1
+            keep_m.append(rec)
+            if rec["has_events"]:
+                cur_e = cur_e[cur_e["match_id"] != fid]
+                added_e += len(new_ev[div][fid])
+                cur_e = pd.concat([cur_e, pd.DataFrame(new_ev[div][fid], columns=GOAL_COLS)], ignore_index=True)
+        out_m = pd.DataFrame(keep_m, columns=GOAL_MATCH_COLS)
+        out_m["_d"] = pd.to_datetime(out_m["date"], dayfirst=True, errors="coerce")
+        out_m = out_m.sort_values(["_d", "home"]).drop(columns="_d")
+        out_m.to_csv(mf, index=False)
+        cur_e["_d"] = pd.to_datetime(cur_e["date"], dayfirst=True, errors="coerce")
+        cur_e = cur_e.sort_values(["_d", "match_id", "minute", "stoppage"]).drop(columns="_d")
+        cur_e.to_csv(ef, index=False)
+        n_ev = int(out_m["has_events"].sum())
+        say(f"{div}: goal times - {added_m} matches added, {upgraded} filled in, {added_e} goal rows added ({n_ev} of {len(out_m)} matches have events)")
+
+
 def main():
     INBOX.mkdir(exist_ok=True)
     as_of = datetime.now().strftime("%Y-%m-%d")
@@ -321,14 +423,16 @@ def main():
     ingest_matchodds()
     for div in DIVS:
         ingest_odds_live(div, as_of)
+    ingest_goals()
     (ROOT / "inbox" / "last_ingest.log").write_text("\n".join(log))
     # Park the processed inbox files so a later run can't silently re-apply stale ones
     # (match odds and live prices are *replaced* by whatever is in the inbox, not merged).
     done = INBOX / "processed" / as_of
     moved = 0
-    for p in list(INBOX.glob("*.txt")) + list(INBOX.glob("*.json")):
-        done.mkdir(parents=True, exist_ok=True)
-        p.rename(done / p.name)
+    for p in list(INBOX.glob("*.txt")) + list(INBOX.glob("*.json")) + list(INBOX.glob("goals/*.json")):
+        sub = done / "goals" if p.parent.name == "goals" else done
+        sub.mkdir(parents=True, exist_ok=True)
+        p.rename(sub / p.name)
         moved += 1
     if moved:
         say(f"moved {moved} inbox file(s) to inbox/processed/{as_of}/")

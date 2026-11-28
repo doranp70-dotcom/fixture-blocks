@@ -1,0 +1,382 @@
+match_id,date,home,away,side,minute,stoppage,type,scorer
+E3-Accringt-Colchest,15/08/2026,Accrington,Colchester,away,24,0,normal,Ellis Iandolo
+E3-Accringt-Colchest,15/08/2026,Accrington,Colchester,home,29,0,normal,Charlie Caton
+E3-Accringt-Colchest,15/08/2026,Accrington,Colchester,home,45,1,normal,Charlie Caton
+E3-Accringt-Colchest,15/08/2026,Accrington,Colchester,away,60,0,normal,Rob Hunt
+E3-Barnet-Salford,15/08/2026,Barnet,Salford,home,24,0,normal,Oisin Gallagher
+E3-Barnet-Salford,15/08/2026,Barnet,Salford,home,42,0,normal,Charlie Lakin
+E3-Barnet-Salford,15/08/2026,Barnet,Salford,home,87,0,normal,Kabongo Tshimanga
+E3-Barnet-Salford,15/08/2026,Barnet,Salford,away,90,0,normal,Adebola Oluwo
+E3-Cheltenh-Rotherha,15/08/2026,Cheltenham,Rotherham,home,30,0,normal,Charlie McCann
+E3-Cheltenh-Rotherha,15/08/2026,Cheltenham,Rotherham,away,62,0,normal,Jili Buyabu
+E3-Cheltenh-Rotherha,15/08/2026,Cheltenham,Rotherham,home,71,0,normal,Jake Evans
+E3-Chesterf-Fleetwoo,15/08/2026,Chesterfield,Fleetwood,away,35,0,normal,Ched Evans
+E3-Crawley-Crewe,15/08/2026,Crawley,Crewe,away,90,5,normal,Josh March
+E3-Gillingh-Walsall,15/08/2026,Gillingham,Walsall,away,81,0,normal,Isaac Moore
+E3-Gillingh-Walsall,15/08/2026,Gillingham,Walsall,away,89,0,normal,James Connolly
+E3-Gillingh-Walsall,15/08/2026,Gillingham,Walsall,away,90,6,normal,Aaron Pressley
+E3-Grimsby-Exeter,15/08/2026,Grimsby,Exeter,home,35,0,normal,Harvey Rodgers
+E3-Newport-Rochdale,15/08/2026,Newport,Rochdale,home,18,0,normal,Kyle Cameron
+E3-Newport-Rochdale,15/08/2026,Newport,Rochdale,home,38,0,normal,Shaquille Gwengwe
+E3-Newport-Rochdale,15/08/2026,Newport,Rochdale,home,90,1,normal,Yahya Bamba
+E3-Oldham-PortVale,15/08/2026,Oldham,Port Vale,home,60,0,normal,Calum Kavanagh
+E3-Oldham-PortVale,15/08/2026,Oldham,Port Vale,home,75,0,normal,Calum Kavanagh
+E3-Tranmere-Shrewsbu,15/08/2026,Tranmere,Shrewsbury,home,35,0,normal,Jordan Davies
+E3-Tranmere-Shrewsbu,15/08/2026,Tranmere,Shrewsbury,home,63,0,normal,Charlie Whitaker
+E3-York-BristolR,15/08/2026,York,Bristol Rovers,away,30,0,normal,Clinton Mola
+E3-York-BristolR,15/08/2026,York,Bristol Rovers,home,60,0,normal,Alex Newby
+E3-York-BristolR,15/08/2026,York,Bristol Rovers,home,63,0,normal,Harry Boyes
+E3-York-BristolR,15/08/2026,York,Bristol Rovers,away,78,0,penalty,Tommy Leigh
+E3-York-BristolR,15/08/2026,York,Bristol Rovers,home,80,0,normal,Harry Boyes
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,away,1,0,normal,Harrison Biggins
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,home,45,1,normal,Ben Purrington
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,home,53,0,normal,Fabrizio Cavegn
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,home,57,0,own goal,Lee Jenkins
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,away,61,0,normal,Shaquille Gwengwe
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,home,74,0,normal,Bobby Kamwa
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,away,90,1,normal,Cole Jarvis
+E3-BristolR-Newport,22/08/2026,Bristol Rovers,Newport,home,90,9,normal,Fabrizio Cavegn
+E3-Colchest-Oldham,22/08/2026,Colchester,Oldham,away,20,0,normal,Keenan Appiah-Forson
+E3-Colchest-Oldham,22/08/2026,Colchester,Oldham,home,63,0,normal,Harry Anderson
+E3-Colchest-Oldham,22/08/2026,Colchester,Oldham,home,90,4,own goal,Lewis Temple
+E3-Crewe-Northamp,22/08/2026,Crewe,Northampton,home,53,0,normal,Josh March
+E3-Exeter-Accringt,22/08/2026,Exeter,Accrington,home,2,0,normal,Jack Fitzwater
+E3-Exeter-Accringt,22/08/2026,Exeter,Accrington,home,13,0,own goal,Seamus Conneely
+E3-PortVale-Tranmere,22/08/2026,Port Vale,Tranmere,home,18,0,penalty,George Byers
+E3-PortVale-Tranmere,22/08/2026,Port Vale,Tranmere,away,72,0,normal,Tom Ince
+E3-Rochdale-Crawley,22/08/2026,Rochdale,Crawley,away,8,0,normal,Pemi Aderoju
+E3-Rochdale-Crawley,22/08/2026,Rochdale,Crawley,home,54,0,normal,Ethan Ebanks-Landell
+E3-Rochdale-Crawley,22/08/2026,Rochdale,Crawley,away,72,0,penalty,Louie Watson
+E3-Rotherha-York,22/08/2026,Rotherham,York,home,20,0,normal,Ewan Otoo
+E3-Rotherha-York,22/08/2026,Rotherham,York,away,40,0,normal,Alex Newby
+E3-Salford-Chesterf,22/08/2026,Salford,Chesterfield,away,2,0,normal,Lee Bonis
+E3-Shrewsbu-Barnet,22/08/2026,Shrewsbury,Barnet,away,13,0,normal,Jake Reeves
+E3-Shrewsbu-Barnet,22/08/2026,Shrewsbury,Barnet,home,41,0,normal,Josh Davison
+E3-Shrewsbu-Barnet,22/08/2026,Shrewsbury,Barnet,away,83,0,normal,Charlie Lakin
+E3-Shrewsbu-Barnet,22/08/2026,Shrewsbury,Barnet,away,90,0,normal,Tom Knowles
+E3-Swindon-Cheltenh,22/08/2026,Swindon,Cheltenham,home,17,0,normal,Aaron Drinan
+E3-Swindon-Cheltenh,22/08/2026,Swindon,Cheltenham,home,55,0,normal,Ollie Clarke
+E3-Swindon-Cheltenh,22/08/2026,Swindon,Cheltenham,away,85,0,normal,Ryan Broom
+E3-Barnet-Cheltenh,29/08/2026,Barnet,Cheltenham,home,11,0,normal,Charlie Lakin
+E3-Barnet-Cheltenh,29/08/2026,Barnet,Cheltenham,away,60,0,normal,Ryan Broom
+E3-Barnet-Cheltenh,29/08/2026,Barnet,Cheltenham,away,64,0,normal,Charlie McCann
+E3-Barnet-Cheltenh,29/08/2026,Barnet,Cheltenham,home,78,0,penalty,Kabongo Tshimanga
+E3-Grimsby-Fleetwoo,29/08/2026,Grimsby,Fleetwood,away,6,0,normal,Will Davies
+E3-Grimsby-Fleetwoo,29/08/2026,Grimsby,Fleetwood,home,37,0,normal,Cian Doyle
+E3-Grimsby-Fleetwoo,29/08/2026,Grimsby,Fleetwood,home,64,0,normal,Andy Cook
+E3-Grimsby-Fleetwoo,29/08/2026,Grimsby,Fleetwood,away,69,0,normal,Finley Potter
+E3-Rotherha-Chesterf,29/08/2026,Rotherham,Chesterfield,home,12,0,normal,Fábio Tavares
+E3-Rotherha-Chesterf,29/08/2026,Rotherham,Chesterfield,away,88,0,penalty,Liam Mandeville
+E3-Rotherha-Chesterf,29/08/2026,Rotherham,Chesterfield,home,90,0,normal,Paul Mullin
+E3-Barnet-Fleetwoo,19/09/2026,Barnet,Fleetwood,home,10,0,penalty,Kabongo Tshimanga
+E3-Barnet-Fleetwoo,19/09/2026,Barnet,Fleetwood,away,36,0,normal,Will Davies
+E3-Barnet-Fleetwoo,19/09/2026,Barnet,Fleetwood,home,60,0,normal,Charlie Lakin
+E3-Barnet-Fleetwoo,19/09/2026,Barnet,Fleetwood,home,62,0,normal,Idris Kanu
+E3-Chesterf-York,19/09/2026,Chesterfield,York,home,57,0,normal,Lee Bonis
+E3-Chesterf-York,19/09/2026,Chesterfield,York,home,90,7,normal,Dilan Markanday
+E3-Colchest-Cheltenh,19/09/2026,Colchester,Cheltenham,home,66,0,normal,Moses Sesay
+E3-Colchest-Cheltenh,19/09/2026,Colchester,Cheltenham,away,78,0,penalty,Andreas Weimann
+E3-Crewe-Shrewsbu,19/09/2026,Crewe,Shrewsbury,home,24,0,normal,Jordan Gibson
+E3-Crewe-Shrewsbu,19/09/2026,Crewe,Shrewsbury,away,39,0,normal,George Lloyd
+E3-Gillingh-BristolR,19/09/2026,Gillingham,Bristol Rovers,home,55,0,normal,James Brophy
+E3-Gillingh-BristolR,19/09/2026,Gillingham,Bristol Rovers,home,85,0,normal,Sheldon Kendall
+E3-Gillingh-BristolR,19/09/2026,Gillingham,Bristol Rovers,home,89,0,normal,Sheldon Kendall
+E3-Grimsby-Crawley,19/09/2026,Grimsby,Crawley,home,30,0,penalty,Iwan Morgan
+E3-Grimsby-Crawley,19/09/2026,Grimsby,Crawley,home,42,0,normal,Kieran Green
+E3-Northamp-Rotherha,19/09/2026,Northampton,Rotherham,away,73,0,penalty,Paul Mullin
+E3-Rochdale-Oldham,19/09/2026,Rochdale,Oldham,home,7,0,normal,Daniel Moss
+E3-Rochdale-Oldham,19/09/2026,Rochdale,Oldham,home,63,0,normal,Dajaune Brown
+E3-Salford-Swindon,19/09/2026,Salford,Swindon,home,77,0,normal,Joe Powell
+E3-Walsall-PortVale,19/09/2026,Walsall,Port Vale,home,45,5,normal,James Connolly
+E3-Walsall-PortVale,19/09/2026,Walsall,Port Vale,home,89,0,normal,Andy Dallas
+E3-BristolR-Exeter,26/09/2026,Bristol Rovers,Exeter,home,66,0,normal,Fabrizio Cavegn
+E3-Cheltenh-Chesterf,26/09/2026,Cheltenham,Chesterfield,home,17,0,normal,Charlie McCann
+E3-Cheltenh-Chesterf,26/09/2026,Cheltenham,Chesterfield,home,37,0,normal,Andreas Weimann
+E3-Cheltenh-Chesterf,26/09/2026,Cheltenham,Chesterfield,away,49,0,normal,Louie Marsh
+E3-Fleetwoo-Rochdale,26/09/2026,Fleetwood,Rochdale,away,8,0,normal,Dajaune Brown
+E3-Fleetwoo-Rochdale,26/09/2026,Fleetwood,Rochdale,away,14,0,normal,Aden Flint
+E3-Fleetwoo-Rochdale,26/09/2026,Fleetwood,Rochdale,home,30,0,normal,Mark Helm
+E3-Newport-Grimsby,26/09/2026,Newport,Grimsby,home,57,0,normal,Christian Doidge
+E3-Newport-Grimsby,26/09/2026,Newport,Grimsby,home,69,0,normal,Shaquille Gwengwe
+E3-Newport-Grimsby,26/09/2026,Newport,Grimsby,away,83,0,own goal,Jordan Wright
+E3-Oldham-Salford,26/09/2026,Oldham,Salford,away,5,0,normal,Luke Molyneux
+E3-Oldham-Salford,26/09/2026,Oldham,Salford,away,19,0,normal,Kelly N'Mai
+E3-Oldham-Salford,26/09/2026,Oldham,Salford,home,21,0,normal,Calum Kavanagh
+E3-Oldham-Salford,26/09/2026,Oldham,Salford,away,57,0,normal,Brendan Sarpong-Wiredu
+E3-Oldham-Salford,26/09/2026,Oldham,Salford,away,81,0,normal,Adebola Oluwo
+E3-Rotherha-Crewe,26/09/2026,Rotherham,Crewe,away,21,0,own goal,Dominic Iorfa
+E3-Rotherha-Crewe,26/09/2026,Rotherham,Crewe,home,44,0,normal,Paul Mullin
+E3-Shrewsbu-Colchest,26/09/2026,Shrewsbury,Colchester,away,19,0,normal,Moses Sesay
+E3-Shrewsbu-Colchest,26/09/2026,Shrewsbury,Colchester,home,29,0,normal,Luca Hoole
+E3-Shrewsbu-Colchest,26/09/2026,Shrewsbury,Colchester,home,90,2,normal,Isaac Fletcher
+E3-Shrewsbu-Colchest,26/09/2026,Shrewsbury,Colchester,away,90,5,normal,Moses Sesay
+E3-Swindon-Accringt,26/09/2026,Swindon,Accrington,away,1,0,normal,Josh Woods
+E3-Swindon-Accringt,26/09/2026,Swindon,Accrington,home,31,0,normal,Joseph Hungbo
+E3-Tranmere-Walsall,26/09/2026,Tranmere,Walsall,home,73,0,normal,Bobby Faulkner
+E3-Tranmere-Walsall,26/09/2026,Tranmere,Walsall,away,90,1,normal,Reece Smith
+E3-York-Gillingh,26/09/2026,York,Gillingham,home,2,0,normal,Joe Grey
+E3-York-Gillingh,26/09/2026,York,Gillingham,home,75,0,normal,Jovan Malcolm
+E3-York-Gillingh,26/09/2026,York,Gillingham,home,79,0,normal,Ollie Pearce
+E3-Accringt-Cheltenh,03/10/2026,Accrington,Cheltenham,home,78,0,normal,Charlie Warren
+E3-Accringt-Cheltenh,03/10/2026,Accrington,Cheltenham,home,87,0,normal,Charlie Warren
+E3-Chesterf-Tranmere,03/10/2026,Chesterfield,Tranmere,home,15,0,normal,Dilan Markanday
+E3-Chesterf-Tranmere,03/10/2026,Chesterfield,Tranmere,away,59,0,normal,Dylan Jones
+E3-Chesterf-Tranmere,03/10/2026,Chesterfield,Tranmere,home,83,0,normal,Louie Marsh
+E3-Chesterf-Tranmere,03/10/2026,Chesterfield,Tranmere,home,85,0,normal,Josh Koroma
+E3-Chesterf-Tranmere,03/10/2026,Chesterfield,Tranmere,home,90,1,normal,Josh Koroma
+E3-Chesterf-Tranmere,03/10/2026,Chesterfield,Tranmere,away,90,4,normal,Jacob Slater
+E3-Crewe-BristolR,03/10/2026,Crewe,Bristol Rovers,home,1,0,normal,Jack Lankester
+E3-Crewe-BristolR,03/10/2026,Crewe,Bristol Rovers,home,21,0,penalty,Jack Lankester
+E3-Crewe-BristolR,03/10/2026,Crewe,Bristol Rovers,home,66,0,normal,Jordan Gibson
+E3-Crewe-BristolR,03/10/2026,Crewe,Bristol Rovers,away,90,2,normal,Bobby Kamwa
+E3-Exeter-Rotherha,03/10/2026,Exeter,Rotherham,home,51,0,normal,Anthony Scully
+E3-Grimsby-Shrewsbu,03/10/2026,Grimsby,Shrewsbury,away,19,0,normal,George Lloyd
+E3-Grimsby-Shrewsbu,03/10/2026,Grimsby,Shrewsbury,away,60,0,normal,Kian McMahon-Brown
+E3-Grimsby-Shrewsbu,03/10/2026,Grimsby,Shrewsbury,home,75,0,normal,Finlay Cartwright
+E3-Rochdale-Swindon,03/10/2026,Rochdale,Swindon,home,88,0,normal,Cian Hayes
+E3-Salford-Fleetwoo,03/10/2026,Salford,Fleetwood,home,65,0,normal,Macaulay Langstaff
+E3-BristolR-Barnet,10/10/2026,Bristol Rovers,Barnet,home,4,0,normal,Ellis Harrison
+E3-BristolR-Barnet,10/10/2026,Bristol Rovers,Barnet,away,79,0,normal,Adam Senior
+E3-BristolR-Barnet,10/10/2026,Bristol Rovers,Barnet,away,86,0,normal,Zac Williams
+E3-BristolR-Barnet,10/10/2026,Bristol Rovers,Barnet,away,90,5,normal,Kabongo Tshimanga
+E3-Cheltenh-Salford,10/10/2026,Cheltenham,Salford,away,84,0,normal,Jorge Grant
+E3-Cheltenh-Salford,10/10/2026,Cheltenham,Salford,away,90,3,normal,Jorge Grant
+E3-Crawley-Chesterf,10/10/2026,Crawley,Chesterfield,away,23,0,normal,Lee Bonis
+E3-Crawley-Chesterf,10/10/2026,Crawley,Chesterfield,away,56,0,normal,Louie Marsh
+E3-Crawley-Chesterf,10/10/2026,Crawley,Chesterfield,home,61,0,penalty,Gianmarco Di Biase
+E3-Crawley-Chesterf,10/10/2026,Crawley,Chesterfield,home,66,0,normal,Gianmarco Di Biase
+E3-Fleetwoo-Walsall,10/10/2026,Fleetwood,Walsall,home,61,0,normal,Ronan Coughlan
+E3-Fleetwoo-Walsall,10/10/2026,Fleetwood,Walsall,away,82,0,normal,Aaron Pressley
+E3-Newport-Colchest,10/10/2026,Newport,Colchester,home,79,0,normal,Tanatswa Nyakuhwa
+E3-PortVale-Grimsby,10/10/2026,Port Vale,Grimsby,home,45,0,normal,Kyle Dempsey
+E3-Rotherha-Gillingh,10/10/2026,Rotherham,Gillingham,home,17,0,normal,Paul Mullin
+E3-Rotherha-Gillingh,10/10/2026,Rotherham,Gillingham,away,34,0,normal,Ronan Hale
+E3-Rotherha-Gillingh,10/10/2026,Rotherham,Gillingham,away,60,0,normal,Lamin Sillah
+E3-Rotherha-Gillingh,10/10/2026,Rotherham,Gillingham,away,67,0,penalty,Ronan Hale
+E3-Rotherha-Gillingh,10/10/2026,Rotherham,Gillingham,away,89,0,penalty,Tom Eaves
+E3-Shrewsbu-Exeter,10/10/2026,Shrewsbury,Exeter,away,86,0,normal,Sonny Cox
+E3-Swindon-Crewe,10/10/2026,Swindon,Crewe,away,60,0,normal,Jordan Gibson
+E3-Tranmere-Rochdale,10/10/2026,Tranmere,Rochdale,home,15,0,normal,Tom Conlon
+E3-Tranmere-Rochdale,10/10/2026,Tranmere,Rochdale,away,57,0,normal,Dajaune Brown
+E3-York-Northamp,10/10/2026,York,Northampton,away,10,0,normal,Joe O'Brien Whitmarsh
+E3-York-Northamp,10/10/2026,York,Northampton,home,85,0,normal,Ollie Pearce
+E3-Accringt-Gillingh,17/10/2026,Accrington,Gillingham,home,11,0,normal,Stefan Mols
+E3-Accringt-Gillingh,17/10/2026,Accrington,Gillingham,home,28,0,normal,Josh Woods
+E3-Accringt-Gillingh,17/10/2026,Accrington,Gillingham,away,31,0,own goal,Devon Matthews
+E3-Accringt-Gillingh,17/10/2026,Accrington,Gillingham,home,66,0,normal,Josh Woods
+E3-Crewe-Rochdale,17/10/2026,Crewe,Rochdale,home,39,0,normal,Matúš Holíček
+E3-Crewe-Rochdale,17/10/2026,Crewe,Rochdale,home,45,0,normal,Jordan Gibson
+E3-Crewe-Rochdale,17/10/2026,Crewe,Rochdale,home,55,0,normal,Jordan Gibson
+E3-Crewe-Rochdale,17/10/2026,Crewe,Rochdale,away,65,0,own goal,Joel Tabiner
+E3-Crewe-Rochdale,17/10/2026,Crewe,Rochdale,away,90,0,normal,Aden Flint
+E3-Fleetwoo-Rotherha,17/10/2026,Fleetwood,Rotherham,home,46,0,normal,Shaun Rooney
+E3-Fleetwoo-Rotherha,17/10/2026,Fleetwood,Rotherham,home,80,0,normal,Ronan Coughlan
+E3-Grimsby-Northamp,17/10/2026,Grimsby,Northampton,away,34,0,normal,Matty Warhurst
+E3-Grimsby-Northamp,17/10/2026,Grimsby,Northampton,away,58,0,normal,Jon Guthrie
+E3-Newport-York,17/10/2026,Newport,York,away,4,0,normal,Ollie Pearce
+E3-Newport-York,17/10/2026,Newport,York,home,54,0,normal,Kion Etete
+E3-Oldham-Cheltenh,17/10/2026,Oldham,Cheltenham,home,19,0,normal,Calum Kavanagh
+E3-Oldham-Cheltenh,17/10/2026,Oldham,Cheltenham,home,25,0,normal,Jamie Robson
+E3-Oldham-Cheltenh,17/10/2026,Oldham,Cheltenham,home,41,0,normal,Favour Fawunmi
+E3-Oldham-Cheltenh,17/10/2026,Oldham,Cheltenham,away,45,1,normal,Freddie Willcox
+E3-Oldham-Cheltenh,17/10/2026,Oldham,Cheltenham,home,81,0,normal,Jamie Robson
+E3-PortVale-Chesterf,17/10/2026,Port Vale,Chesterfield,home,45,0,normal,Onel Hernández
+E3-Salford-Crawley,17/10/2026,Salford,Crawley,home,17,0,normal,Macaulay Langstaff
+E3-Salford-Crawley,17/10/2026,Salford,Crawley,home,50,0,normal,Macaulay Langstaff
+E3-Salford-Crawley,17/10/2026,Salford,Crawley,away,59,0,normal,Dylan Morgan
+E3-Shrewsbu-BristolR,17/10/2026,Shrewsbury,Bristol Rovers,home,77,0,penalty,George Lloyd
+E3-Swindon-Walsall,17/10/2026,Swindon,Walsall,home,5,0,normal,Aaron Drinan
+E3-Swindon-Walsall,17/10/2026,Swindon,Walsall,away,55,0,normal,Tai Sodje
+E3-Tranmere-Barnet,17/10/2026,Tranmere,Barnet,home,22,0,normal,Will Vaulks
+E3-Tranmere-Barnet,17/10/2026,Tranmere,Barnet,away,55,0,normal,Kabongo Tshimanga
+E3-Tranmere-Barnet,17/10/2026,Tranmere,Barnet,away,87,0,penalty,Kabongo Tshimanga
+E3-Barnet-Swindon,20/10/2026,Barnet,Swindon,away,8,0,normal,Mitchell Clark
+E3-Barnet-Swindon,20/10/2026,Barnet,Swindon,away,35,0,normal,Aaron Drinan
+E3-Barnet-Swindon,20/10/2026,Barnet,Swindon,away,37,0,normal,Aaron Drinan
+E3-Barnet-Swindon,20/10/2026,Barnet,Swindon,home,90,0,normal,Kabongo Tshimanga
+E3-BristolR-Salford,20/10/2026,Bristol Rovers,Salford,away,6,0,normal,Brendan Sarpong-Wiredu
+E3-BristolR-Salford,20/10/2026,Bristol Rovers,Salford,away,20,0,normal,Daniel Udoh
+E3-BristolR-Salford,20/10/2026,Bristol Rovers,Salford,home,57,0,normal,Jack Sparkes
+E3-Cheltenh-Fleetwoo,20/10/2026,Cheltenham,Fleetwood,home,17,0,own goal,Jay Lynch
+E3-Cheltenh-Fleetwoo,20/10/2026,Cheltenham,Fleetwood,home,25,0,normal,Kirsten Otchere
+E3-Cheltenh-Fleetwoo,20/10/2026,Cheltenham,Fleetwood,home,39,0,normal,Jake Evans
+E3-Cheltenh-Fleetwoo,20/10/2026,Cheltenham,Fleetwood,away,50,0,normal,Ched Evans
+E3-Cheltenh-Fleetwoo,20/10/2026,Cheltenham,Fleetwood,away,65,0,penalty,Ched Evans
+E3-Cheltenh-Fleetwoo,20/10/2026,Cheltenham,Fleetwood,home,80,0,normal,Freddie Willcox
+E3-Chesterf-Colchest,20/10/2026,Chesterfield,Colchester,home,29,0,normal,Dilan Markanday
+E3-Chesterf-Colchest,20/10/2026,Chesterfield,Colchester,away,82,0,normal,Ben Perry
+E3-Crawley-Shrewsbu,20/10/2026,Crawley,Shrewsbury,home,4,0,normal,Ade Adeyemo
+E3-Crawley-Shrewsbu,20/10/2026,Crawley,Shrewsbury,away,62,0,normal,Josh Davison
+E3-Crawley-Shrewsbu,20/10/2026,Crawley,Shrewsbury,away,82,0,normal,George Lloyd
+E3-Crawley-Shrewsbu,20/10/2026,Crawley,Shrewsbury,home,85,0,normal,Dylan Morgan
+E3-Crawley-Shrewsbu,20/10/2026,Crawley,Shrewsbury,away,90,4,normal,Josh Davison
+E3-Exeter-Crewe,20/10/2026,Exeter,Crewe,home,21,0,penalty,Anthony Scully
+E3-Exeter-Crewe,20/10/2026,Exeter,Crewe,home,90,4,normal,Reece Cole
+E3-Gillingh-PortVale,20/10/2026,Gillingham,Port Vale,home,42,0,penalty,Ronan Hale
+E3-Gillingh-PortVale,20/10/2026,Gillingham,Port Vale,away,66,0,normal,Keyrol Figueroa
+E3-Northamp-Tranmere,20/10/2026,Northampton,Tranmere,away,37,0,normal,Bobby Faulkner
+E3-Rochdale-Grimsby,20/10/2026,Rochdale,Grimsby,home,38,0,normal,Dajaune Brown
+E3-Rochdale-Grimsby,20/10/2026,Rochdale,Grimsby,away,57,0,normal,Kieran Green
+E3-Rochdale-Grimsby,20/10/2026,Rochdale,Grimsby,away,72,0,normal,Jamie Walker
+E3-Rochdale-Grimsby,20/10/2026,Rochdale,Grimsby,home,88,0,normal,Ian Henderson
+E3-Rotherha-Newport,20/10/2026,Rotherham,Newport,home,4,0,penalty,Paul Mullin
+E3-Rotherha-Newport,20/10/2026,Rotherham,Newport,home,12,0,normal,Aaron Nemane
+E3-Rotherha-Newport,20/10/2026,Rotherham,Newport,away,28,0,penalty,Harrison Biggins
+E3-Rotherha-Newport,20/10/2026,Rotherham,Newport,away,54,0,normal,Gerard Garner
+E3-Walsall-Oldham,20/10/2026,Walsall,Oldham,home,21,0,normal,Tai Sodje
+E3-Walsall-Oldham,20/10/2026,Walsall,Oldham,home,26,0,normal,Aaron Pressley
+E3-Walsall-Oldham,20/10/2026,Walsall,Oldham,home,58,0,penalty,Aaron Pressley
+E3-York-Accringt,20/10/2026,York,Accrington,away,61,0,normal,Josh Woods
+E3-York-Accringt,20/10/2026,York,Accrington,home,90,0,normal,Ollie Pearce
+E3-Barnet-Oldham,24/10/2026,Barnet,Oldham,home,20,0,normal,Kabongo Tshimanga
+E3-Barnet-Oldham,24/10/2026,Barnet,Oldham,away,90,4,normal,Mike Fondop
+E3-Cheltenh-Newport,24/10/2026,Cheltenham,Newport,home,5,0,normal,Charlie McCann
+E3-Chesterf-Crewe,24/10/2026,Chesterfield,Crewe,home,3,0,normal,Josh Koroma
+E3-Chesterf-Crewe,24/10/2026,Chesterfield,Crewe,home,6,0,normal,Tom Naylor
+E3-Chesterf-Crewe,24/10/2026,Chesterfield,Crewe,home,19,0,normal,Fraser Bryden
+E3-Chesterf-Crewe,24/10/2026,Chesterfield,Crewe,home,35,0,own goal,Joshua Stephenson
+E3-Chesterf-Crewe,24/10/2026,Chesterfield,Crewe,home,45,1,normal,Liam Mandeville
+E3-Chesterf-Crewe,24/10/2026,Chesterfield,Crewe,away,57,0,normal,Charlie McNeill
+E3-Crawley-Tranmere,24/10/2026,Crawley,Tranmere,home,52,0,normal,Dylan Morgan
+E3-Crawley-Tranmere,24/10/2026,Crawley,Tranmere,away,60,0,normal,Will Vaulks
+E3-Exeter-Fleetwoo,24/10/2026,Exeter,Fleetwood,home,58,0,normal,Charlie Cummins
+E3-Exeter-Fleetwoo,24/10/2026,Exeter,Fleetwood,away,61,0,normal,Ronan Coughlan
+E3-Exeter-Fleetwoo,24/10/2026,Exeter,Fleetwood,home,64,0,normal,Luca Woodhouse
+E3-Gillingh-Grimsby,24/10/2026,Gillingham,Grimsby,away,7,0,normal,Harvey Rodgers
+E3-Gillingh-Grimsby,24/10/2026,Gillingham,Grimsby,home,37,0,normal,Ronan Hale
+E3-Gillingh-Grimsby,24/10/2026,Gillingham,Grimsby,away,54,0,penalty,Iwan Morgan
+E3-Gillingh-Grimsby,24/10/2026,Gillingham,Grimsby,away,63,0,normal,Géza Dávid Turi
+E3-Gillingh-Grimsby,24/10/2026,Gillingham,Grimsby,away,70,0,normal,Sonny Finch
+E3-Northamp-Colchest,24/10/2026,Northampton,Colchester,home,9,0,normal,Matty Warhurst
+E3-Northamp-Colchest,24/10/2026,Northampton,Colchester,home,50,0,normal,Sam Hoskins
+E3-Rochdale-Accringt,24/10/2026,Rochdale,Accrington,away,14,0,normal,Josh Woods
+E3-Rochdale-Accringt,24/10/2026,Rochdale,Accrington,away,38,0,normal,Charlie Warren
+E3-Rochdale-Accringt,24/10/2026,Rochdale,Accrington,away,45,1,normal,Tyler Walton
+E3-Rochdale-Accringt,24/10/2026,Rochdale,Accrington,away,51,0,normal,Tyler Walton
+E3-Rochdale-Accringt,24/10/2026,Rochdale,Accrington,away,66,0,normal,Alex Henderson
+E3-Rotherha-Shrewsbu,24/10/2026,Rotherham,Shrewsbury,home,15,0,normal,Paul Mullin
+E3-Rotherha-Shrewsbu,24/10/2026,Rotherham,Shrewsbury,home,18,0,normal,Paul Mullin
+E3-Rotherha-Shrewsbu,24/10/2026,Rotherham,Shrewsbury,away,24,0,normal,Josh Davison
+E3-Rotherha-Shrewsbu,24/10/2026,Rotherham,Shrewsbury,away,59,0,normal,Josh Ruffels
+E3-Rotherha-Shrewsbu,24/10/2026,Rotherham,Shrewsbury,away,67,0,normal,William Boyle
+E3-Rotherha-Shrewsbu,24/10/2026,Rotherham,Shrewsbury,home,76,0,normal,Tom Bradshaw
+E3-York-PortVale,24/10/2026,York,Port Vale,home,54,0,normal,Zak Johnson
+E3-York-PortVale,24/10/2026,York,Port Vale,home,61,0,normal,Alex Hunt
+E3-Walsall-Salford,26/10/2026,Walsall,Salford,away,45,0,normal,Macaulay Langstaff
+E3-Walsall-Salford,26/10/2026,Walsall,Salford,away,54,0,normal,Jorge Grant
+E3-Walsall-Salford,26/10/2026,Walsall,Salford,home,58,0,normal,Aaron Pressley
+E3-Walsall-Salford,26/10/2026,Walsall,Salford,home,66,0,normal,Lewis Simper
+E3-Walsall-Salford,26/10/2026,Walsall,Salford,away,67,0,normal,Kallum Cesay
+E3-Walsall-Salford,26/10/2026,Walsall,Salford,away,82,0,normal,Adebola Oluwo
+E3-Barnet-York,27/10/2026,Barnet,York,away,37,0,normal,Arthur Read
+E3-Barnet-York,27/10/2026,Barnet,York,home,39,0,normal,Kabongo Tshimanga
+E3-Barnet-York,27/10/2026,Barnet,York,home,80,0,normal,Jake Reeves
+E3-Barnet-York,27/10/2026,Barnet,York,home,87,0,own goal,Alfie McNally
+E3-Newport-Chesterf,30/10/2026,Newport,Chesterfield,home,14,0,normal,Cameron Norman
+E3-Newport-Chesterf,30/10/2026,Newport,Chesterfield,home,18,0,normal,Thomas Davies
+E3-Newport-Chesterf,30/10/2026,Newport,Chesterfield,home,29,0,normal,Harrison Biggins
+E3-Newport-Chesterf,30/10/2026,Newport,Chesterfield,home,45,2,normal,Yahya Bamba
+E3-Newport-Chesterf,30/10/2026,Newport,Chesterfield,away,58,0,normal,Liam Mandeville
+E3-Accringt-Northamp,31/10/2026,Accrington,Northampton,home,5,0,normal,Charlie Warren
+E3-Accringt-Northamp,31/10/2026,Accrington,Northampton,away,90,2,normal,Elliot List
+E3-Colchest-Walsall,31/10/2026,Colchester,Walsall,away,3,0,normal,Declan Skura
+E3-Colchest-Walsall,31/10/2026,Colchester,Walsall,home,35,0,penalty,Jack Payne
+E3-Colchest-Walsall,31/10/2026,Colchester,Walsall,away,79,0,normal,Aaron Pressley
+E3-Colchest-Walsall,31/10/2026,Colchester,Walsall,away,90,6,normal,Courtney Clarke
+E3-Crewe-Barnet,31/10/2026,Crewe,Barnet,away,34,0,normal,Tom Knowles
+E3-Crewe-Barnet,31/10/2026,Crewe,Barnet,home,85,0,own goal,Zac Williams
+E3-Fleetwoo-BristolR,31/10/2026,Fleetwood,Bristol Rovers,home,37,0,normal,Aaron Loupalo-Bi
+E3-Fleetwoo-BristolR,31/10/2026,Fleetwood,Bristol Rovers,home,59,0,normal,Rhys Bennett
+E3-Fleetwoo-BristolR,31/10/2026,Fleetwood,Bristol Rovers,away,84,0,normal,Reiss-Alexander Russell-Denny
+E3-Fleetwoo-BristolR,31/10/2026,Fleetwood,Bristol Rovers,home,90,0,normal,Josh Robertson
+E3-Grimsby-York,31/10/2026,Grimsby,York,home,13,0,normal,Andy Cook
+E3-Grimsby-York,31/10/2026,Grimsby,York,away,18,0,normal,Alex Hunt
+E3-Grimsby-York,31/10/2026,Grimsby,York,away,28,0,normal,Jack Hunt
+E3-Grimsby-York,31/10/2026,Grimsby,York,home,31,0,normal,Iwan Morgan
+E3-Grimsby-York,31/10/2026,Grimsby,York,home,75,0,normal,Cameron McJannet
+E3-Grimsby-York,31/10/2026,Grimsby,York,home,78,0,normal,Josh Andrews
+E3-Grimsby-York,31/10/2026,Grimsby,York,home,86,0,normal,Géza Dávid Turi
+E3-Oldham-Crawley,31/10/2026,Oldham,Crawley,away,52,0,normal,Danilo Orsi-Dadomo
+E3-PortVale-Rochdale,31/10/2026,Port Vale,Rochdale,home,2,0,normal,Onel Hernández
+E3-PortVale-Rochdale,31/10/2026,Port Vale,Rochdale,home,11,0,penalty,George Byers
+E3-PortVale-Rochdale,31/10/2026,Port Vale,Rochdale,home,22,0,normal,Jordan Lawrence-Gabriel
+E3-PortVale-Rochdale,31/10/2026,Port Vale,Rochdale,away,82,0,normal,Ian Henderson
+E3-PortVale-Rochdale,31/10/2026,Port Vale,Rochdale,home,86,0,normal,Keyrol Figueroa
+E3-PortVale-Rochdale,31/10/2026,Port Vale,Rochdale,away,90,4,normal,Charlie Tasker
+E3-Salford-Exeter,31/10/2026,Salford,Exeter,away,34,0,normal,Sonny Cox
+E3-Salford-Exeter,31/10/2026,Salford,Exeter,home,66,0,normal,Luke Garbutt
+E3-Salford-Exeter,31/10/2026,Salford,Exeter,home,88,0,normal,Will Aimson
+E3-Shrewsbu-Gillingh,31/10/2026,Shrewsbury,Gillingham,away,3,0,normal,Harry Waldock
+E3-Shrewsbu-Gillingh,31/10/2026,Shrewsbury,Gillingham,home,59,0,penalty,George Lloyd
+E3-Shrewsbu-Gillingh,31/10/2026,Shrewsbury,Gillingham,away,80,0,normal,Andy Smith
+E3-Swindon-Rotherha,31/10/2026,Swindon,Rotherham,home,45,3,normal,Jack Thomson
+E3-Swindon-Rotherha,31/10/2026,Swindon,Rotherham,home,81,0,normal,Joseph Hungbo
+E3-Swindon-Rotherha,31/10/2026,Swindon,Rotherham,away,87,0,normal,Denzel Hall
+E3-Tranmere-Cheltenh,31/10/2026,Tranmere,Cheltenham,away,1,0,normal,Charlie McCann
+E3-Tranmere-Cheltenh,31/10/2026,Tranmere,Cheltenham,home,23,0,normal,Dylan Jones
+E3-Tranmere-Cheltenh,31/10/2026,Tranmere,Cheltenham,home,39,0,normal,Dylan Jones
+E3-Tranmere-Cheltenh,31/10/2026,Tranmere,Cheltenham,home,45,3,normal,Charlie Whitaker
+E3-Northamp-Oldham,03/11/2026,Northampton,Oldham,away,70,0,normal,Ollie Norburn
+E3-BristolR-Chesterf,14/11/2026,Bristol Rovers,Chesterfield,away,24,0,normal,Louie Marsh
+E3-BristolR-Chesterf,14/11/2026,Bristol Rovers,Chesterfield,away,77,0,normal,Lee Bonis
+E3-Colchest-Gillingh,14/11/2026,Colchester,Gillingham,home,61,0,penalty,Jack Payne
+E3-Colchest-Gillingh,14/11/2026,Colchester,Gillingham,home,72,0,normal,Harry Anderson
+E3-Crewe-Newport,14/11/2026,Crewe,Newport,away,3,0,own goal,Luke Offord
+E3-Crewe-Newport,14/11/2026,Crewe,Newport,away,34,0,normal,Dan Sassi
+E3-Crewe-Newport,14/11/2026,Crewe,Newport,home,77,0,normal,Charlie McNeill
+E3-Crewe-Newport,14/11/2026,Crewe,Newport,home,90,0,normal,Joshua Stephenson
+E3-Exeter-Cheltenh,14/11/2026,Exeter,Cheltenham,home,51,0,normal,Lakyle Samuel
+E3-Fleetwoo-Tranmere,14/11/2026,Fleetwood,Tranmere,home,82,0,normal,Shaun Rooney
+E3-PortVale-Accringt,14/11/2026,Port Vale,Accrington,home,8,0,normal,Jaheim Headley
+E3-PortVale-Accringt,14/11/2026,Port Vale,Accrington,home,27,0,normal,Kyle Dempsey
+E3-PortVale-Accringt,14/11/2026,Port Vale,Accrington,away,58,0,normal,Alex Henderson
+E3-PortVale-Accringt,14/11/2026,Port Vale,Accrington,home,61,0,normal,Jaheim Headley
+E3-PortVale-Accringt,14/11/2026,Port Vale,Accrington,away,85,0,normal,Tyler Walton
+E3-PortVale-Accringt,14/11/2026,Port Vale,Accrington,home,90,0,own goal,Tom Moore
+E3-Rochdale-York,14/11/2026,Rochdale,York,away,56,0,normal,Ollie Pearce
+E3-Salford-Northamp,14/11/2026,Salford,Northampton,away,2,0,normal,Elliott Moore
+E3-Salford-Northamp,14/11/2026,Salford,Northampton,home,64,0,normal,Kallum Cesay
+E3-Shrewsbu-Oldham,14/11/2026,Shrewsbury,Oldham,home,73,0,normal,Kevin Berkoe
+E3-Shrewsbu-Oldham,14/11/2026,Shrewsbury,Oldham,home,77,0,normal,Josh Davison
+E3-Shrewsbu-Oldham,14/11/2026,Shrewsbury,Oldham,away,90,3,normal,Favour Fawunmi
+E3-Swindon-Grimsby,14/11/2026,Swindon,Grimsby,away,21,0,normal,Andy Cook
+E3-Swindon-Grimsby,14/11/2026,Swindon,Grimsby,away,43,0,normal,Iwan Morgan
+E3-Swindon-Grimsby,14/11/2026,Swindon,Grimsby,away,58,0,penalty,Iwan Morgan
+E3-Swindon-Grimsby,14/11/2026,Swindon,Grimsby,away,82,0,normal,Josh Andrews
+E3-Swindon-Grimsby,14/11/2026,Swindon,Grimsby,home,85,0,normal,Aaron Drinan
+E3-Accringt-Salford,21/11/2026,Accrington,Salford,away,60,0,normal,Elliot Bonds
+E3-Accringt-Salford,21/11/2026,Accrington,Salford,home,69,0,normal,Donald Love
+E3-Barnet-PortVale,21/11/2026,Barnet,Port Vale,away,11,0,normal,Onel Hernández
+E3-Barnet-PortVale,21/11/2026,Barnet,Port Vale,home,18,0,own goal,Jasper Moon
+E3-Barnet-PortVale,21/11/2026,Barnet,Port Vale,home,49,0,normal,Tom Knowles
+E3-Cheltenh-BristolR,21/11/2026,Cheltenham,Bristol Rovers,away,3,0,normal,Shaqai Forde
+E3-Cheltenh-BristolR,21/11/2026,Cheltenham,Bristol Rovers,away,43,0,normal,Ellis Harrison
+E3-Cheltenh-BristolR,21/11/2026,Cheltenham,Bristol Rovers,away,47,0,normal,Tom James
+E3-Chesterf-Shrewsbu,21/11/2026,Chesterfield,Shrewsbury,home,11,0,normal,Dylan Duffy
+E3-Chesterf-Shrewsbu,21/11/2026,Chesterfield,Shrewsbury,home,18,0,normal,Joel Randall
+E3-Chesterf-Shrewsbu,21/11/2026,Chesterfield,Shrewsbury,away,33,0,normal,Kian McMahon-Brown
+E3-Chesterf-Shrewsbu,21/11/2026,Chesterfield,Shrewsbury,home,37,0,normal,Dylan Duffy
+E3-Chesterf-Shrewsbu,21/11/2026,Chesterfield,Shrewsbury,home,66,0,normal,Dilan Markanday
+E3-Crawley-Fleetwoo,21/11/2026,Crawley,Fleetwood,home,5,0,normal,Kai Jennings
+E3-Crawley-Fleetwoo,21/11/2026,Crawley,Fleetwood,home,46,0,normal,Pemi Aderoju
+E3-Crawley-Fleetwoo,21/11/2026,Crawley,Fleetwood,away,79,0,normal,Will Davies
+E3-Gillingh-Crewe,21/11/2026,Gillingham,Crewe,away,4,0,own goal,Conor McManus
+E3-Gillingh-Crewe,21/11/2026,Gillingham,Crewe,home,22,0,penalty,Ronan Hale
+E3-Gillingh-Crewe,21/11/2026,Gillingham,Crewe,home,40,0,penalty,Ronan Hale
+E3-Gillingh-Crewe,21/11/2026,Gillingham,Crewe,away,61,0,penalty,Charlie McNeill
+E3-Gillingh-Crewe,21/11/2026,Gillingham,Crewe,away,74,0,normal,Calum Agius
+E3-Gillingh-Crewe,21/11/2026,Gillingham,Crewe,home,90,6,normal,Garath McCleary
+E3-Newport-Swindon,21/11/2026,Newport,Swindon,home,6,0,normal,Aaron Lewis
+E3-Newport-Swindon,21/11/2026,Newport,Swindon,home,18,0,normal,Aaron Lewis
+E3-Northamp-Rochdale,21/11/2026,Northampton,Rochdale,home,11,0,normal,Owen Dale
+E3-Northamp-Rochdale,21/11/2026,Northampton,Rochdale,away,51,0,normal,Edward Francis
+E3-Northamp-Rochdale,21/11/2026,Northampton,Rochdale,away,53,0,normal,Cian Hayes
+E3-Northamp-Rochdale,21/11/2026,Northampton,Rochdale,home,65,0,normal,Elliot List
+E3-Northamp-Rochdale,21/11/2026,Northampton,Rochdale,home,74,0,penalty,Lee Evans
+E3-Oldham-Exeter,21/11/2026,Oldham,Exeter,home,38,0,normal,Keenan Appiah-Forson
+E3-Oldham-Exeter,21/11/2026,Oldham,Exeter,away,72,0,own goal,Donervon Daniels
+E3-Tranmere-Colchest,21/11/2026,Tranmere,Colchester,home,27,0,normal,Tom Ince
+E3-Tranmere-Colchest,21/11/2026,Tranmere,Colchester,away,42,0,normal,Sean Raggett
+E3-Tranmere-Colchest,21/11/2026,Tranmere,Colchester,home,90,0,normal,Dylan Jones
+E3-PortVale-Northamp,24/11/2026,Port Vale,Northampton,away,50,0,normal,Jon Guthrie
+E3-PortVale-Northamp,24/11/2026,Port Vale,Northampton,home,54,0,normal,Max Watters

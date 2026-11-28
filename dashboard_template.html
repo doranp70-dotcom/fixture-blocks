@@ -10,6 +10,7 @@
   --pos:#2a78d6; --pos-soft:#cde2fb; --neg:#e34948; --neg-soft:#f9d3d0; --mid:#f0efec;
   --seq-1:#fff1dc; --seq-2:#fcd9a8; --seq-3:#f4b56a; --seq-4:#d9862c; --seq-5:#a85e12;
   --pts:#16212d; --mkt:#2a78d6; --xg:#eb6834; --star:#c98500;
+  --w-soft:#dff3e4; --w-ink:#1f6b3a; --d-soft:#fff3bf; --d-ink:#8a6d00; --l-soft:#fadcdc; --l-ink:#b3261e; --home-band:#4d8fe6; --away-band:#4db57f;
   --shadow:0 1px 2px rgba(22,33,45,.06),0 6px 20px rgba(22,33,45,.06);
 }
 @media (prefers-color-scheme:dark){
@@ -21,6 +22,7 @@
     --pos:#3987e5; --pos-soft:#1c3a5f; --neg:#e66767; --neg-soft:#5a2626; --mid:#2a333d;
     --seq-1:#2b2419; --seq-2:#4a3618; --seq-3:#7a5218; --seq-4:#b8781f; --seq-5:#e9a14a;
     --pts:#f1f4f7; --mkt:#3987e5; --xg:#d95926; --star:#eda100;
+    --w-soft:#1e3b2a; --w-ink:#7fd49c; --d-soft:#3d3416; --d-ink:#e6c35a; --l-soft:#4a2424; --l-ink:#f08a8a; --home-band:#2f6fc4; --away-band:#2f8f5f;
     --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
   }
 }
@@ -32,6 +34,7 @@
   --pos:#3987e5; --pos-soft:#1c3a5f; --neg:#e66767; --neg-soft:#5a2626; --mid:#2a333d;
   --seq-1:#2b2419; --seq-2:#4a3618; --seq-3:#7a5218; --seq-4:#b8781f; --seq-5:#e9a14a;
   --pts:#f1f4f7; --mkt:#3987e5; --xg:#d95926; --star:#eda100;
+    --w-soft:#1e3b2a; --w-ink:#7fd49c; --d-soft:#3d3416; --d-ink:#e6c35a; --l-soft:#4a2424; --l-ink:#f08a8a; --home-band:#2f6fc4; --away-band:#2f8f5f;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
 }
 *{box-sizing:border-box}
@@ -169,6 +172,57 @@ table{border-collapse:separate;border-spacing:0;width:100%}
 .cmp .kvs span:nth-child(odd){color:var(--ink-3)}
 .cmp .kvs span:nth-child(even){text-align:right;font-weight:600}
 .hidden{display:none !important}
+/* match preview */
+.pv{padding:14px 18px 6px}
+.pv .hdr{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:12px;padding:4px 0 12px}
+.pv .hdr h2{font-family:"Barlow Condensed",Arial,sans-serif;font-size:26px;font-weight:700;line-height:1.1;margin:0}
+.pv .hdr .r{text-align:right}
+.pv .hdr .ko{font-size:12px;color:var(--ink-3);text-align:center;padding-bottom:4px}
+.pv .hdr .tl{font-size:12px;color:var(--ink-3);font-weight:500}
+.pv h3{font-family:"Barlow Condensed",Arial,sans-serif;font-size:18px;font-weight:600;margin:0;padding:12px 0 6px;color:var(--ink)}
+.pv .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;align-items:start}
+.pv table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
+.pv th{font-family:"Barlow Condensed",Arial,sans-serif;font-size:13px;font-weight:500;color:var(--ink-3);padding:5px 6px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+.pv th.b{font-weight:700;color:var(--ink)}
+.pv td{padding:5px 6px;border-bottom:1px solid var(--line-2);text-align:center;white-space:nowrap}
+.pv td.opp{font-weight:500;color:var(--ink)}
+.pv td.sc{font-variant-numeric:tabular-nums;width:64px}
+.pv td.sc.b{font-weight:700}
+.pv td.rW{background:var(--w-soft);color:var(--w-ink)} .pv td.rD{background:var(--d-soft);color:var(--d-ink)} .pv td.rL{background:var(--l-soft);color:var(--l-ink)}
+.pv tr.me td{font-weight:700;color:#fff}
+.pv tr.me td.hb{background:var(--home-band)} .pv tr.me td.ab{background:var(--away-band)}
+.pv .latest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pv .latest .col h4{font-family:"Barlow Condensed",Arial,sans-serif;font-size:15px;font-weight:600;margin:0 0 6px;color:var(--ink-2)}
+.pv .latest .col h4 span{color:var(--ink-3);font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.06em;margin-left:6px}
+.pv .lrow{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:3px;margin-bottom:4px;font-size:13px}
+.pv .lrow .d{color:var(--ink-3);font-size:11px;min-width:44px}
+.pv .lrow .t{flex:1}
+.pv .lrow b.me{font-weight:700}
+.pv .lrow .s{font-weight:700;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:1px 6px;font-variant-numeric:tabular-nums}
+.pv .lrow.rW{background:var(--w-soft)} .pv .lrow.rD{background:var(--d-soft)} .pv .lrow.rL{background:var(--l-soft)}
+.pv .tbl td.l{text-align:left} .pv .tbl th.l{text-align:left}
+.pv .tbl tr.hl-h td{background:var(--pos-soft)} .pv .tbl tr.hl-a td{background:var(--accent-soft)}
+.pv .gt4{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.pv .seg-t{font-family:"Barlow Condensed",Arial,sans-serif;font-size:15px;font-weight:600;color:var(--ink-2);margin:8px 0 2px;text-align:center}
+.pv .seg-t span{display:block;font-size:12px;color:var(--ink-3);font-weight:500}
+.pv .segrow{display:grid;grid-template-columns:52px 24px 26px 1fr;column-gap:8px;row-gap:2px;align-items:center;padding:6px 10px;border-radius:3px;margin-bottom:4px;background:var(--surface-2);font-size:12.5px}
+.pv .segrow .lab{grid-row:span 2;color:var(--ink-2);font-weight:500}
+.pv .segrow .k{color:var(--ink-3);font-size:11px}
+.pv .segrow .n{font-weight:700;text-align:right}
+.pv .segrow .bar{height:9px;border-radius:2px}
+.pv .segrow .bar.f{background:var(--w-ink)} .pv .segrow .bar.a{background:var(--l-ink)}
+.pv .segrow.G{background:var(--w-soft)} .pv .segrow.B{background:var(--l-soft)}
+.pv .segrow .pc{font-size:11px;color:var(--ink-3);text-align:right}
+.pv .segrow.half{grid-template-columns:52px 24px 26px 1fr 40px}
+.pv .kv{display:flex;justify-content:space-between;padding:4px 10px;font-size:12.5px;border-bottom:1px solid var(--line-2)}
+.pv .kv b{font-variant-numeric:tabular-nums}
+.pv .cov{font-size:11px;color:var(--ink-3);text-align:center;padding:4px 0 8px}
+.pv .pvbtn{font:inherit;font-size:11px;font-weight:600;padding:2px 7px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink-2);cursor:pointer;margin-left:6px}
+.dt .pvbtn{font:inherit;font-size:11px;font-weight:600;padding:1px 7px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink-2);cursor:pointer;margin-left:6px}
+.dt .pvbtn:hover,.pv .pvbtn:hover{color:var(--ink);border-color:var(--ink-3)}
+#pvSel{max-width:min(100%,460px)}
+@media (max-width:640px){.pv .latest{grid-template-columns:1fr}.pv .hdr h2{font-size:20px}.pv{padding:10px 12px 4px}}
+
 /* plain-English layer */
 .simple .adv{display:none !important}
 .help{display:inline-block;width:15px;height:15px;line-height:15px;border-radius:50%;background:var(--line);color:var(--ink-2);font-size:10px;font-weight:700;text-align:center;margin-left:4px;cursor:help;vertical-align:1px;font-family:"Barlow",Arial,sans-serif}
@@ -245,6 +299,7 @@ table{border-collapse:separate;border-spacing:0;width:100%}
     <button role="tab" data-view="blocks" aria-selected="false">Blocks</button>
     <button role="tab" data-view="week" aria-selected="false">This week</button>
     <button role="tab" data-view="markets" aria-selected="false">Match markets</button>
+    <button role="tab" data-view="preview" aria-selected="false">Match preview</button>
     <button role="tab" data-view="table" aria-selected="false">Season table</button>
     <button role="tab" data-view="scanner" aria-selected="false">Value scanner<span class="n" id="nflag"></span></button>
     <button role="tab" data-view="movers" aria-selected="false">Movers</button>
@@ -305,6 +360,18 @@ table{border-collapse:separate;border-spacing:0;width:100%}
       </div>
       <div class="scroll dt"><table id="mktable"></table></div>
       <div class="note" id="mknote"><b>Data only — no odds involved.</b> Every number is the model's chance of that outcome, built from the current xG-rerated strengths (goals, handicaps and first goal come straight from the scoreline grid — for the first goal, each side's share of the goals in a given final score is its chance of having scored first, so 0-0 is the only "no goal" case and game state plays no part), the season's split of goals between halves (half-time markets), and each team's corner rates for and against, shrunk toward the league average while samples are small (corners). Click a column to sort — the strongest edges are usually the extremes of a column. Click a fixture for both teams' season tendencies. Season-to-date columns (marked <i>ssn</i>) are raw frequencies, not model numbers, and mean little before 8–10 games.</div>
+    </section>
+  </div>
+
+  <!-- MATCH PREVIEW -->
+  <div id="v-preview" class="hidden">
+    <section class="panel">
+      <div class="filters">
+        <label>Fixture <select id="pvSel"></select></label>
+        <span class="tsub" id="pvnote"></span>
+      </div>
+      <div id="pvBody"></div>
+      <div class="note"><b>How to read it.</b> Results are coloured from each team's point of view (green win, yellow draw, red defeat) and shown as the match scoreline, home side first. In the results grid the bold columns are the ones that matter for this fixture: the home team's home games and the away team's away games; opponents are listed in current league order. Form counts the last 8 league games. Goal times come from StatsHub match events, binned by minute (stoppage time counts in the 31–45 and 76–90 bins); a segment row is green when the team has scored more than it conceded there and red when the reverse. The coverage line says how many of the team's games have minute data yet.</div>
     </section>
   </div>
 
@@ -656,7 +723,7 @@ function renderTabs(){
     b.onclick=()=>{ S.div=k; if(k!=='ALL') S.team=null; if(k==='ALL' && S.view==='blocks') S.view='table'; renderAll(); }; t.appendChild(b); }
   $('#updated').innerHTML=`Data to <b style="margin-left:4px;color:var(--ink)">${DATA.updated}</b>`;
   $$('#views button').forEach(b=>{ b.setAttribute('aria-selected', b.dataset.view===S.view); b.onclick=()=>{ S.view=b.dataset.view; if(S.view==='blocks' && S.div==='ALL') S.div='E0'; renderAll(); }; });
-  for(const v of ['start','blocks','week','markets','table','scanner','movers','compare','entry','watch']) $('#v-'+v).classList.toggle('hidden', v!==S.view);
+  for(const v of ['start','blocks','week','markets','preview','table','scanner','movers','compare','entry','watch']) $('#v-'+v).classList.toggle('hidden', v!==S.view);
   $('#teamPanel').classList.toggle('hidden', !(S.view==='blocks'||S.view==='table'||S.view==='watch'||S.view==='scanner'||S.view==='movers'||S.view==='week'||S.view==='start'||S.view==='markets'));
   const nf=ALLDIVS.reduce((a,d)=>a+DATA.divs[d].scanner.filter(x=>x.flag).length,0); $('#nflag').textContent=nf;
 }
@@ -747,11 +814,11 @@ function renderWeek(){
   rows.sort((a,b)=>Math.abs(b.tilt)-Math.abs(a.tilt));
   const bar=v=>{ const w=Math.abs(v)/5*40; return `<span style="display:inline-block;width:84px;height:10px;position:relative;background:var(--line-2);border-radius:2px;vertical-align:middle"><span style="position:absolute;top:0;height:10px;${v>=0?'left:42px':'right:42px'};width:${w}px;background:${v>=0?'var(--pos)':'var(--neg)'};border-radius:2px"></span></span>`; };
   let h=`<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Home luck','luck')}</th><th>${H('Home playing','perf')}</th><th>${H('Away luck','luck')}</th><th>${H('Away playing','perf')}</th><th class="adv">${H('Home win % (Aug)','pwaug')}</th><th>${H('Home win % (bookie)','pwmkt')}</th><th>${H('Home win % (model)','pwmodel')}</th><th>${H('Lean','lean')}</th><th>${H('Tilt','tilt')}</th></tr></thead><tbody>`;
-  for(const w of rows){ h+=`<tr><td class="l">${dfull(w.kickoff)} <span class="tsub">${DATA.divs[w.div].short}</span></td><td class="l"><b class="clk" data-team="${esc(w.home)}">${esc(w.home)}</b> <span class="tsub">(${w.home_pos})</span> v <b class="clk" data-team="${esc(w.away)}">${esc(w.away)}</b> <span class="tsub">(${w.away_pos})</span>${w.home_eu?' <span class="chip eu">EU (H)</span>':''}${w.away_eu?' <span class="chip eu">EU (A)</span>':''}</td>
+  for(const w of rows){ h+=`<tr><td class="l">${dfull(w.kickoff)} <span class="tsub">${DATA.divs[w.div].short}</span></td><td class="l"><b class="clk" data-team="${esc(w.home)}">${esc(w.home)}</b> <span class="tsub">(${w.home_pos})</span> v <b class="clk" data-team="${esc(w.away)}">${esc(w.away)}</b> <span class="tsub">(${w.away_pos})</span>${w.home_eu?' <span class="chip eu">EU (H)</span>':''}${w.away_eu?' <span class="chip eu">EU (A)</span>':''}<button class="pvbtn" data-pv="${esc(w.match_id)}" data-div="${w.div}">Preview</button></td>
     <td class="${cls(w.home_luck)}">${pm(w.home_luck,1)}</td><td class="${cls(w.home_perf)}">${pm(w.home_perf,1)}</td><td class="${cls(w.away_luck)}">${pm(w.away_luck,1)}</td><td class="${cls(w.away_perf)}">${pm(w.away_perf,1)}</td>
     <td class="adv">${pct(w.aug_pH)}</td><td title="${esc(w.mkt_source)}">${pct(w.mkt_pH)}<span class="tsub"> ${w.mkt_source==='Aug model'?'':'★'}</span></td><td>${pct(w.now_pH)}</td><td><b class="${w.lean==='Home'?'pos':w.lean==='Away'?'neg':''}">${w.lean}</b></td><td>${bar(w.tilt)} <span class="tsub">${pm(w.tilt,1)}</span></td></tr>`; }
   $('#wktable').innerHTML=h+'</tbody>'; bindHelp($('#wktable')); $('#wnote').textContent=`${rows.length} fixtures in the next 8 days across all four divisions, biggest tilt first · ★ = published pre-match price`;
-  $$('#wktable .clk[data-team]').forEach(b=>b.onclick=()=>selectTeam(b.dataset.team));
+  $$('#wktable .clk[data-team]').forEach(b=>b.onclick=()=>selectTeam(b.dataset.team)); bindPreviewButtons($('#wktable'));
 }
 
 // ---------- match markets (data-only)
@@ -772,7 +839,7 @@ function renderMarkets(){
   if(S.mksort.key) rows.sort((a,b)=>((a[S.mksort.key]??-1)-(b[S.mksort.key]??-1))*S.mksort.dir);
   let h='<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th>xG</th>'+grp.map(([k,l,t])=>`<th data-key="${k}" class="${S.mksort.key===k?'sorted':''}">${l}</th>`).join('')+'</tr></thead><tbody>';
   for(const m of rows){
-    h+=`<tr class="clk" data-id="${m.match_id}"><td class="l">${dfull(m.kickoff)} <span class="tsub">${DATA.divs[m.div].short}</span></td><td class="l"><b>${esc(m.home)}</b> v <b>${esc(m.away)}</b></td><td>${fmt(m.exp_home_goals,1)}–${fmt(m.exp_away_goals,1)}</td>`;
+    h+=`<tr class="clk" data-id="${m.match_id}"><td class="l">${dfull(m.kickoff)} <span class="tsub">${DATA.divs[m.div].short}</span></td><td class="l"><b>${esc(m.home)}</b> v <b>${esc(m.away)}</b><button class="pvbtn" data-pv="${esc(m.match_id)}" data-div="${m.div}">Preview</button></td><td>${fmt(m.exp_home_goals,1)}–${fmt(m.exp_away_goals,1)}</td>`;
     for(const [k,l,t] of grp){ const v=m[k]; if(t===2){ h+=`<td>${v??''}</td>`; continue; } if(t===1){ h+=`<td>${fmt(v,1)}</td>`; continue; } if(t===3){ h+=`<td class="tsub">${pct(v,0)}</td>`; continue; }
       const hi=v!=null&&v>=minv; h+=`<td style="${hi?'background:var(--pos-soft);font-weight:600':''}">${pct(v,0)}</td>`; }
     h+='</tr>';
@@ -782,10 +849,91 @@ function renderMarkets(){
   }
   const tbl=$('#mktable'); tbl.innerHTML=h+'</tbody>'; $('#mkcount').textContent=`${rows.length} fixtures in the next 10 days`;
   $$('th[data-key]',tbl).forEach(th=>th.onclick=()=>{ const k=th.dataset.key; if(S.mksort.key===k) S.mksort.dir*=-1; else {S.mksort.key=k; S.mksort.dir=-1;} renderMarkets(); });
-  $$('tr.clk',tbl).forEach(tr=>tr.onclick=()=>{ S.mkOpen = S.mkOpen===tr.dataset.id ? null : tr.dataset.id; renderMarkets(); });
+  $$('tr.clk',tbl).forEach(tr=>tr.onclick=()=>{ S.mkOpen = S.mkOpen===tr.dataset.id ? null : tr.dataset.id; renderMarkets(); }); bindPreviewButtons(tbl);
 }
 $$('#mkGroup button').forEach(b=>b.onclick=()=>{ S.mkGroup=b.dataset.g; S.mksort={key:null,dir:-1}; $$('#mkGroup button').forEach(x=>x.setAttribute('aria-pressed',x===b)); renderMarkets(); });
 $('#mkMin').addEventListener('input',renderMarkets);
+
+// ---------- match preview (SoccerSTATS-style two-team tables)
+S.fix=null;
+function pvFind(id){ for(const d of ALLDIVS){ const f=DATA.divs[d].fixtures.find(x=>x.id===id); if(f) return [d,f]; } return [null,null]; }
+function pvUpcoming(divs){ const out=[]; const now=Date.now()-6*3600e3; for(const d of divs){ for(const f of DATA.divs[d].fixtures){ if(f.hg==null && new Date(f.date).getTime()>now) out.push({...f, div:d}); } } out.sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0); return out.slice(0,80); }
+function pvRes(f, team){ const gf=f.home===team?f.hg:f.ag, ga=f.home===team?f.ag:f.hg; return gf>ga?'W':gf<ga?'L':'D'; }
+function pvPts(r){ return r==='W'?3:r==='D'?1:0; }
+function pvPlayed(div){ return DATA.divs[div].fixtures.filter(f=>f.hg!=null).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0); }
+function pvScore(f){ return `${f.hg}:${f.ag}`; }
+function pvGrid(div, H, A){
+  const D=DATA.divs[div]; const played=pvPlayed(div); const order=[...D.teams].sort((a,b)=>a.pos-b.pos).map(t=>t.team);
+  const find=(h,a)=>played.find(f=>f.home===h&&f.away===a);
+  const cell=(f,team,bold)=>{ if(!f) return `<td class="sc ${bold?'b':''}"></td>`; const r=pvRes(f,team); return `<td class="sc r${r} ${bold?'b':''}" title="${esc(f.home)} ${f.hg}–${f.ag} ${esc(f.away)}, ${dfmt(f.date)}">${pvScore(f)}</td>`; };
+  let h=`<table><thead><tr><th class="b">Home</th><th>Away</th><th class="b" style="min-width:140px">Opponent</th><th>Home</th><th class="b">Away</th></tr></thead><tbody>`;
+  for(const O of order){
+    if(O===H){ h+=`<tr class="me"><td colspan="3" class="hb">${esc(H)}</td>${cell(find(A,H),A,false)}${cell(find(H,A),A,true)}</tr>`; continue; }
+    if(O===A){ h+=`<tr class="me">${cell(find(H,A),H,true)}${cell(find(A,H),H,false)}<td colspan="3" class="ab">${esc(A)}</td></tr>`; continue; }
+    h+=`<tr>${cell(find(H,O),H,true)}${cell(find(O,H),H,false)}<td class="opp">${esc(O)}</td>${cell(find(A,O),A,false)}${cell(find(O,A),A,true)}</tr>`;
+  }
+  return h+'</tbody></table>';
+}
+function pvLatest(div, team, venue, n=5){
+  const rows=pvPlayed(div).filter(f=>venue==='H'?f.home===team:f.away===team).slice(-n).reverse();
+  if(!rows.length) return `<div class="tsub" style="padding:6px 0">No ${venue==='H'?'home':'away'} games yet.</div>`;
+  return rows.map(f=>{ const r=pvRes(f,team); const me=f.home===team; return `<div class="lrow r${r}"><span class="d">${dfmt(f.date)}</span><span class="t">${me?`<b class="me">${esc(f.home)}</b>`:esc(f.home)} v ${me?esc(f.away):`<b class="me">${esc(f.away)}</b>`}</span><span class="s">${pvScore(f)}</span></div>`; }).join('');
+}
+function pvTables(div, H, A){
+  const D=DATA.divs[div]; const played=pvPlayed(div);
+  const form={}; for(const t of D.teams){ const g=played.filter(f=>f.home===t.team||f.away===t.team).slice(-8); form[t.team]={gp:g.length, pts:g.reduce((s,f)=>s+pvPts(pvRes(f,t.team)),0)}; }
+  const season=[...D.teams].sort((a,b)=>a.pos-b.pos);
+  const formRows=[...D.teams].sort((a,b)=>form[b.team].pts-form[a.team].pts||a.pos-b.pos);
+  const tbl=(title, rows, gp, pts)=>`<div><h3>${title}</h3><table class="tbl"><thead><tr><th class="l">Team</th><th>GP</th><th>Pts</th></tr></thead><tbody>${rows.map(t=>`<tr class="${t.team===H?'hl-h':t.team===A?'hl-a':''}"><td class="l">${esc(t.team)}${t.deduction?` <span class="tsub">(${t.deduction})</span>`:''}</td><td>${gp(t)}</td><td><b>${pts(t)}</b></td></tr>`).join('')}</tbody></table></div>`;
+  return `<div class="row2">${tbl('Points', season, t=>t.played, t=>t.pts)}${tbl('Form (last 8)', formRows, t=>form[t.team].gp, t=>form[t.team].pts)}</div>`;
+}
+const PV_SEG=['0-15','16-30','31-45','46-60','61-75','76-90'];
+function pvGoalStats(div, team, scope){
+  const D=DATA.divs[div]; const G=D.goals||{cov:{},ev:[]}; const byId={}; for(const f of D.fixtures) byId[f.id]=f;
+  const mine=D.fixtures.filter(f=>f.hg!=null && (scope==='all' ? (f.home===team||f.away===team) : scope==='home' ? f.home===team : f.away===team));
+  const covered=mine.filter(f=>G.cov[f.id]&&G.cov[f.id][1]===1); const ids=new Set(covered.map(f=>f.id));
+  const gf=[0,0,0,0,0,0], ga=[0,0,0,0,0,0]; let sumF=0,nF=0,sumA=0,nA=0;
+  for(const [id,side,min,stop] of G.ev){ if(!ids.has(id)) continue; const f=byId[id]; const meHome=f.home===team; const forMe=(side===0)===meHome; const b=min<=15?0:min<=30?1:min<=45?2:min<=60?3:min<=75?4:5; if(forMe){gf[b]++; sumF+=min+stop; nF++;} else {ga[b]++; sumA+=min+stop; nA++;} }
+  return {games:mine.length, covered:covered.length, gf, ga, avgF:nF?sumF/nF:null, avgA:nA?sumA/nA:null, totF:nF, totA:nA};
+}
+function pvGoalCol(div, team, scope){
+  const s=pvGoalStats(div, team, scope); const mx=Math.max(1,...s.gf,...s.ga); const bar=(n,c)=>`<span class="bar ${c}" style="width:${(n/mx*100).toFixed(0)}%"></span>`;
+  const label={all:'Total',home:'Home',away:'Away'}[scope];
+  let h=`<div><div class="seg-t">${esc(team)}<span>${label}</span></div><div class="cov">goal times from ${s.covered} of ${s.games} ${scope==='all'?'':scope+' '}games</div>`;
+  if(!s.covered){ return h+`<div class="tsub" style="text-align:center;padding:10px 0 16px">No minute data yet.</div></div>`; }
+  for(let i=0;i<6;i++){ const c=s.gf[i]>s.ga[i]?'G':s.gf[i]<s.ga[i]?'B':''; h+=`<div class="segrow ${c}"><span class="lab">${PV_SEG[i]}</span><span class="k">GF</span><span class="n">${s.gf[i]}</span>${bar(s.gf[i],'f')}<span class="k">GA</span><span class="n">${s.ga[i]}</span>${bar(s.ga[i],'a')}</div>`; }
+  const fh=[s.gf[0]+s.gf[1]+s.gf[2], s.ga[0]+s.ga[1]+s.ga[2]], sh=[s.gf[3]+s.gf[4]+s.gf[5], s.ga[3]+s.ga[4]+s.ga[5]]; const mx2=Math.max(1,...fh,...sh);
+  const half=(lab,v)=>{ const c=v[0]>v[1]?'G':v[0]<v[1]?'B':''; return `<div class="segrow half ${c}" style="margin-top:${lab==='1st half'?'10px':'0'}"><span class="lab">${lab}</span><span class="k">GF</span><span class="n">${v[0]}</span><span class="bar f" style="width:${(v[0]/mx2*100).toFixed(0)}%"></span><span class="pc">${s.totF?Math.round(v[0]/s.totF*100)+'%':''}</span><span class="k">GA</span><span class="n">${v[1]}</span><span class="bar a" style="width:${(v[1]/mx2*100).toFixed(0)}%"></span><span class="pc">${s.totA?Math.round(v[1]/s.totA*100)+'%':''}</span></div>`; };
+  h+=half('1st half',fh)+half('2nd half',sh);
+  h+=`<div class="kv"><span>Avg. minute goals scored</span><b style="color:var(--pos)">${s.avgF!=null?Math.round(s.avgF):'–'}</b></div><div class="kv"><span>Avg. minute goals conceded</span><b style="color:var(--neg)">${s.avgA!=null?Math.round(s.avgA):'–'}</b></div></div>`;
+  return h;
+}
+function renderPreview(){
+  const divs=curDivs(); const ups=pvUpcoming(divs); const sel=$('#pvSel');
+  let [fd,fx]=S.fix?pvFind(S.fix):[null,null];
+  if(!fx || (S.div!=='ALL' && fd!==S.div)){ const first=ups[0]; if(first){ S.fix=first.id; [fd,fx]=[first.div, first]; } else { S.fix=null; fd=null; fx=null; } }
+  sel.innerHTML=ups.map(f=>`<option value="${f.id}" ${f.id===S.fix?'selected':''}>${dfull(f.date)} · ${esc(f.home)} v ${esc(f.away)}${divs.length>1?' · '+DATA.divs[f.div].short:''}</option>`).join('') || '<option>No upcoming fixtures</option>';
+  sel.onchange=()=>{ S.fix=sel.value; renderPreview(); };
+  if(!fx){ $('#pvBody').innerHTML='<div class="tsub" style="padding:16px 18px">No upcoming fixtures in this division.</div>'; $('#pvnote').textContent=''; return; }
+  const D=DATA.divs[fd]; const H=fx.home, A=fx.away; const th=D.teams.find(t=>t.team===H), ta=D.teams.find(t=>t.team===A);
+  $('#pvnote').textContent=`${D.name} · ${ups.length} upcoming fixtures listed · click a team in This week or Match markets and press Preview to jump here`;
+  const fmtRec=t=>`P${t.played} · ${t.pts} pts · ${t.pos}${t.pos===1?'st':t.pos===2?'nd':t.pos===3?'rd':'th'}`;
+  let h=`<div class="pv">
+    <div class="hdr"><div><h2>${esc(H)}</h2><div class="tl">${fmtRec(th)}</div></div><div class="ko">${dfull(fx.date)}<br>${esc(D.name)} · round ${fx.round}</div><div class="r"><h2>${esc(A)}</h2><div class="tl">${fmtRec(ta)}</div></div></div>
+    <div class="row2">
+      <div><h3>Results grid</h3>${pvGrid(fd,H,A)}</div>
+      <div>
+        <h3>Latest</h3>
+        <div class="latest"><div class="col"><h4>${esc(H)}<span>latest at home</span></h4>${pvLatest(fd,H,'H')}</div><div class="col"><h4>${esc(A)}<span>latest away</span></h4>${pvLatest(fd,A,'A')}</div></div>
+        ${pvTables(fd,H,A)}
+      </div>
+    </div>
+    <h3>Goal times</h3>
+    <div class="gt4">${pvGoalCol(fd,H,'all')}${pvGoalCol(fd,A,'all')}${pvGoalCol(fd,H,'home')}${pvGoalCol(fd,A,'away')}</div>
+  </div>`;
+  $('#pvBody').innerHTML=h;
+}
+function bindPreviewButtons(root){ $$('.pvbtn[data-pv]',root).forEach(b=>b.onclick=e=>{ e.stopPropagation(); S.fix=b.dataset.pv; if(S.div!=='ALL') S.div=b.dataset.div; S.view='preview'; renderAll(); window.scrollTo({top:0,behavior:'smooth'}); }); }
 
 // ---------- season table (all divisions capable)
 const TCOLS=[
@@ -991,7 +1139,7 @@ function renderWatch(){
   $$('#wtable tbody tr[data-team]').forEach(tr=>tr.onclick=()=>selectTeam(tr.dataset.team)); bindStars($('#wtable'));
 }
 
-function renderAll(){ renderTabs(); applyMode(); if(S.view==='start') renderStart(); if(S.view==='blocks'){ renderLegend(); renderGrid(); } if(S.view==='week') renderWeek(); if(S.view==='markets') renderMarkets(); if(S.view==='table') renderTable(); if(S.view==='scanner') renderScanner(); if(S.view==='movers') renderMovers(); if(S.view==='compare') renderCompare(); if(S.view==='entry') renderEntry(); if(S.view==='watch') renderWatch(); if(!$('#teamPanel').classList.contains('hidden')) renderTeam(); refreshStars(); }
+function renderAll(){ renderTabs(); applyMode(); if(S.view==='start') renderStart(); if(S.view==='blocks'){ renderLegend(); renderGrid(); } if(S.view==='week') renderWeek(); if(S.view==='markets') renderMarkets(); if(S.view==='preview') renderPreview(); if(S.view==='table') renderTable(); if(S.view==='scanner') renderScanner(); if(S.view==='movers') renderMovers(); if(S.view==='compare') renderCompare(); if(S.view==='entry') renderEntry(); if(S.view==='watch') renderWatch(); if(!$('#teamPanel').classList.contains('hidden')) renderTeam(); refreshStars(); }
 $$('#colorBy button').forEach(b=>b.onclick=()=>{ S.colorBy=b.dataset.mode; $$('#colorBy button').forEach(x=>x.setAttribute('aria-pressed',x===b)); renderLegend(); renderGrid(); });
 
 // restore light state
