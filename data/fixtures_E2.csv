@@ -83,7 +83,7 @@ round,date,home,away,result
 7,19/09/2026 15:00,Reading,Notts County,2 - 0
 7,19/09/2026 15:00,Sheffield Wednesday,Stockport County,0 - 0
 7,19/09/2026 15:00,Wigan Athletic,Wycombe Wanderers,0 - 1
-8,24/11/2026 19:45,Bradford City,Barnsley,-
+8,24/11/2026 19:45,Bradford City,Barnsley,3 - 0
 8,26/09/2026 15:00,Cambridge United,AFC Wimbledon,1 - 1
 8,15/12/2026 19:45,Doncaster Rovers,Oxford United,-
 8,03/11/2026 19:45,Huddersfield Town,Luton Town,1 - 1
@@ -92,13 +92,13 @@ round,date,home,away,result
 8,27/10/2026 19:45,MK Dons,Bromley,4 - 1
 8,12/01/2027 19:45,Notts County,Blackpool,-
 8,26/09/2026 15:00,Plymouth Argyle,Burton Albion,0 - 1
-8,24/11/2026 19:45,Stevenage,Sheffield Wednesday,-
+8,24/11/2026 19:45,Stevenage,Sheffield Wednesday,0 - 0
 8,26/09/2026 15:00,Stockport County,Peterborough United,1 - 0
 8,26/09/2026 15:00,Wycombe Wanderers,Reading,2 - 2
 9,26/01/2027 19:45,AFC Wimbledon,Stevenage,-
 9,15/12/2026 19:45,Barnsley,MK Dons,-
-9,24/11/2026 19:45,Blackpool,Leicester City,-
-9,24/11/2026 19:45,Bromley,Wycombe Wanderers,-
+9,24/11/2026 19:45,Blackpool,Leicester City,1 - 1
+9,24/11/2026 19:45,Bromley,Wycombe Wanderers,1 - 1
 9,03/10/2026 15:00,Burton Albion,Huddersfield Town,1 - 3
 9,03/10/2026 15:00,Leyton Orient,Plymouth Argyle,0 - 2
 9,27/10/2026 19:45,Luton Town,Doncaster Rovers,3 - 1
@@ -173,25 +173,25 @@ round,date,home,away,result
 15,14/11/2026 15:00,Leicester City,Bradford City,-
 15,02/02/2027 19:45,Luton Town,Cambridge United,-
 15,14/11/2026 15:00,MK Dons,Burton Albion,6 - 2
-15,05/12/2026 19:45,Peterborough United,Oxford United,-
+15,05/12/2026 15:00,Peterborough United,Oxford United,-
 15,14/11/2026 15:00,Sheffield Wednesday,Plymouth Argyle,3 - 0
 15,14/11/2026 15:00,Stevenage,Mansfield Town,-
 15,14/11/2026 15:00,Stockport County,Reading,3 - 1
 15,14/11/2026 15:00,Wigan Athletic,Barnsley,2 - 1
 15,14/11/2026 15:00,Wycombe Wanderers,Huddersfield Town,-
-16,20/11/2026 20:00,Barnsley,Sheffield Wednesday,-
-16,21/11/2026 12:30,Blackpool,Wigan Athletic,-
-16,21/11/2026 12:30,Reading,Bromley,-
-16,21/11/2026 15:00,Bradford City,Doncaster Rovers,-
-16,21/11/2026 15:00,Burton Albion,Luton Town,-
-16,21/11/2026 15:00,Cambridge United,Stockport County,-
-16,21/11/2026 15:00,Huddersfield Town,Leicester City,-
-16,21/11/2026 15:00,Leyton Orient,AFC Wimbledon,-
-16,21/11/2026 15:00,Mansfield Town,MK Dons,-
-16,21/11/2026 15:00,Notts County,Stevenage,-
-16,21/11/2026 15:00,Oxford United,Wycombe Wanderers,-
-16,21/11/2026 15:00,Plymouth Argyle,Peterborough United,-
-17,26/11/2026 20:00,Doncaster Rovers,Huddersfield Town,-
+16,20/11/2026 20:00,Barnsley,Sheffield Wednesday,1 - 2
+16,21/11/2026 12:30,Blackpool,Wigan Athletic,1 - 2
+16,21/11/2026 12:30,Reading,Bromley,0 - 1
+16,21/11/2026 15:00,Bradford City,Doncaster Rovers,2 - 2
+16,21/11/2026 15:00,Burton Albion,Luton Town,1 - 2
+16,21/11/2026 15:00,Cambridge United,Stockport County,0 - 3
+16,21/11/2026 15:00,Huddersfield Town,Leicester City,0 - 1
+16,21/11/2026 15:00,Leyton Orient,AFC Wimbledon,4 - 1
+16,21/11/2026 15:00,Mansfield Town,MK Dons,1 - 1
+16,21/11/2026 15:00,Notts County,Stevenage,0 - 1
+16,21/11/2026 15:00,Oxford United,Wycombe Wanderers,4 - 3
+16,21/11/2026 15:00,Plymouth Argyle,Peterborough United,0 - 2
+17,26/11/2026 20:00,Doncaster Rovers,Huddersfield Town,2 - 3
 17,28/11/2026 12:30,MK Dons,Notts County,-
 17,28/11/2026 12:30,Peterborough United,Cambridge United,-
 17,28/11/2026 15:00,AFC Wimbledon,Barnsley,-
