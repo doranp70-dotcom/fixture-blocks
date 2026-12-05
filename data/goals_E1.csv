@@ -350,6 +350,11 @@ E1-QPR-Derby,14/10/2026,QPR,Derby,away,90,10,normal,Lars-Jørgen Salvesen
 E1-Burnley-Wolves,16/10/2026,Burnley,Wolves,home,20,0,normal,Jamie Vardy
 E1-Burnley-Wolves,16/10/2026,Burnley,Wolves,away,39,0,normal,Fer López
 E1-Burnley-Wolves,16/10/2026,Burnley,Wolves,away,72,0,normal,Tawanda Chirewa
+E1-Birmingh-QPR,17/10/2026,Birmingham,QPR,home,27,0,normal,Liam Millar
+E1-Birmingh-QPR,17/10/2026,Birmingham,QPR,home,49,0,normal,Liam Millar
+E1-Birmingh-QPR,17/10/2026,Birmingham,QPR,home,90,1,normal,Demarai Gray
+E1-BristolC-Sheffiel,17/10/2026,Bristol City,Sheffield United,away,5,0,normal,Oliver Arblaster
+E1-Derby-Stoke,17/10/2026,Derby,Stoke,away,49,0,normal,Luke Graham
 E1-Middlesb-Cardiff,17/10/2026,Middlesbrough,Cardiff,away,22,0,normal,Jack Moylan
 E1-Middlesb-Cardiff,17/10/2026,Middlesbrough,Cardiff,away,45,1,normal,Ollie Tanner
 E1-Middlesb-Cardiff,17/10/2026,Middlesbrough,Cardiff,home,58,0,normal,Tommy Conway
@@ -358,10 +363,58 @@ E1-Millwall-Lincoln,17/10/2026,Millwall,Lincoln,away,1,0,normal,Andrei Coubiș
 E1-Millwall-Lincoln,17/10/2026,Millwall,Lincoln,away,33,0,normal,Robert Street
 E1-Millwall-Lincoln,17/10/2026,Millwall,Lincoln,home,63,0,normal,Kyrell Lisbie
 E1-Millwall-Lincoln,17/10/2026,Millwall,Lincoln,home,82,0,normal,Jake Cooper
+E1-Norwich-Portsmou,17/10/2026,Norwich,Portsmouth,away,51,0,penalty,Marko Milovanović
+E1-Swansea-WestHam,17/10/2026,Swansea,West Ham,away,34,0,normal,Divine Mukasa
 E1-Watford-Charlton,17/10/2026,Watford,Charlton,home,58,0,normal,Luca Kjerrumgaard
 E1-Watford-Charlton,17/10/2026,Watford,Charlton,home,90,4,normal,Jordan Zemura
+E1-WestBrom-Blackbur,17/10/2026,West Brom,Blackburn,away,6,0,normal,Andri Guðjohnsen
+E1-WestBrom-Blackbur,17/10/2026,West Brom,Blackburn,away,12,0,normal,Andri Guðjohnsen
+E1-WestBrom-Blackbur,17/10/2026,West Brom,Blackburn,home,19,0,normal,Barney Stewart
+E1-WestBrom-Blackbur,17/10/2026,West Brom,Blackburn,home,72,0,penalty,Isaac Price
+E1-WestBrom-Blackbur,17/10/2026,West Brom,Blackburn,home,89,0,normal,Felix Horn Myhre
+E1-Wrexham-Preston,17/10/2026,Wrexham,Preston,home,31,0,normal,Joe Worrall
+E1-Wrexham-Preston,17/10/2026,Wrexham,Preston,away,36,0,normal,Alfie Devine
+E1-Wrexham-Preston,17/10/2026,Wrexham,Preston,home,42,0,normal,Ben Whiteman
+E1-Wrexham-Preston,17/10/2026,Wrexham,Preston,home,59,0,normal,Sam Smith
+E1-Wrexham-Preston,17/10/2026,Wrexham,Preston,home,63,0,normal,Kieffer Moore
 E1-Wolves-Portsmou,20/10/2026,Wolves,Portsmouth,home,62,0,normal,Jordan James
 E1-Wolves-Portsmou,20/10/2026,Wolves,Portsmouth,away,86,0,normal,Terry Devlin
+E1-Bolton-Middlesb,23/10/2026,Bolton,Middlesbrough,away,13,0,normal,Aidan Morris
+E1-Bolton-Middlesb,23/10/2026,Bolton,Middlesbrough,away,31,0,normal,Will Lankshear
+E1-Bolton-Middlesb,23/10/2026,Bolton,Middlesbrough,away,39,0,own goal,Lewis Brunt
+E1-Bolton-Middlesb,23/10/2026,Bolton,Middlesbrough,home,45,2,normal,Theo Bair
+E1-Bolton-Middlesb,23/10/2026,Bolton,Middlesbrough,away,73,0,normal,Amario Cozier-Duberry
+E1-Bolton-Middlesb,23/10/2026,Bolton,Middlesbrough,away,78,0,normal,Will Lankshear
+E1-Blackbur-Wrexham,24/10/2026,Blackburn,Wrexham,home,44,0,normal,Andri Guðjohnsen
+E1-Blackbur-Wrexham,24/10/2026,Blackburn,Wrexham,home,79,0,normal,Andri Guðjohnsen
+E1-Cardiff-Birmingh,24/10/2026,Cardiff,Birmingham,home,31,0,normal,Yousef Salech
+E1-Charlton-Norwich,24/10/2026,Charlton,Norwich,home,10,0,normal,Charlie Kelman
+E1-Charlton-Norwich,24/10/2026,Charlton,Norwich,away,35,0,normal,Paris Maghoma
+E1-Charlton-Norwich,24/10/2026,Charlton,Norwich,away,50,0,normal,Mathias Kvistgaarden
+E1-Charlton-Norwich,24/10/2026,Charlton,Norwich,away,76,0,own goal,Ivan Mesík
+E1-Lincoln-Burnley,24/10/2026,Lincoln,Burnley,away,39,0,normal,Andreas Hountondji
+E1-Lincoln-Burnley,24/10/2026,Lincoln,Burnley,home,45,3,normal,Ben House
+E1-Lincoln-Burnley,24/10/2026,Lincoln,Burnley,home,49,0,normal,Mikkel Ladefoged
+E1-Lincoln-Burnley,24/10/2026,Lincoln,Burnley,home,57,0,normal,Dom Jefferies
+E1-Lincoln-Burnley,24/10/2026,Lincoln,Burnley,home,67,0,normal,Mikkel Ladefoged
+E1-Portsmou-Millwall,24/10/2026,Portsmouth,Millwall,away,6,0,normal,Jenson Metcalfe
+E1-Portsmou-Millwall,24/10/2026,Portsmouth,Millwall,home,16,0,own goal,Lyndon Dykes
+E1-Portsmou-Millwall,24/10/2026,Portsmouth,Millwall,home,82,0,normal,Thomas Waddingham
+E1-Preston-WestBrom,24/10/2026,Preston,West Brom,home,78,0,normal,Andrew Hughes
+E1-Preston-WestBrom,24/10/2026,Preston,West Brom,away,82,0,normal,Aune Selland Heggebø
+E1-QPR-Swansea,24/10/2026,QPR,Swansea,home,2,0,normal,Richard Kone
+E1-QPR-Swansea,24/10/2026,QPR,Swansea,home,9,0,normal,Richard Kone
+E1-QPR-Swansea,24/10/2026,QPR,Swansea,home,15,0,penalty,Richard Kone
+E1-QPR-Swansea,24/10/2026,QPR,Swansea,home,45,1,normal,Jimmy Dunne
+E1-QPR-Swansea,24/10/2026,QPR,Swansea,home,86,0,normal,Jimmy Dunne
+E1-Sheffiel-Derby,24/10/2026,Sheffield United,Derby,away,37,0,normal,Bobby Clark
+E1-Sheffiel-Derby,24/10/2026,Sheffield United,Derby,home,79,0,normal,Patrick Bamford
+E1-WestHam-Southamp,24/10/2026,West Ham,Southampton,away,2,0,normal,Kuryu Matsuki
+E1-WestHam-Southamp,24/10/2026,West Ham,Southampton,away,11,0,normal,James Bree
+E1-WestHam-Southamp,24/10/2026,West Ham,Southampton,home,24,0,normal,Kyle Walker-Peters
+E1-WestHam-Southamp,24/10/2026,West Ham,Southampton,away,34,0,normal,Lewis Dobbin
+E1-WestHam-Southamp,24/10/2026,West Ham,Southampton,home,90,3,normal,Tomáš Souček
+E1-Wolves-Watford,24/10/2026,Wolves,Watford,home,35,0,normal,Adam Armstrong
 E1-Sheffiel-Wrexham,30/10/2026,Sheffield United,Wrexham,home,30,0,normal,Ben Brereton Díaz
 E1-Bolton-BristolC,31/10/2026,Bolton,Bristol City,away,13,0,normal,Dominic Ballard
 E1-Bolton-BristolC,31/10/2026,Bolton,Bristol City,home,16,0,normal,Josh Sheehan
@@ -540,3 +593,23 @@ E1-Stoke-Millwall,25/11/2026,Stoke,Millwall,away,81,0,normal,Mark Sykes
 E1-Watford-Blackbur,25/11/2026,Watford,Blackburn,away,57,0,penalty,Todd Cantwell
 E1-Southamp-Middlesb,27/11/2026,Southampton,Middlesbrough,home,59,0,normal,Ryan Manning
 E1-Southamp-Middlesb,27/11/2026,Southampton,Middlesbrough,home,79,0,normal,Finn Azaz
+E1-Birmingh-Bolton,28/11/2026,Birmingham,Bolton,home,8,0,normal,Christoph Klarer
+E1-Birmingh-Bolton,28/11/2026,Birmingham,Bolton,away,43,0,normal,Samuel Iling Junior
+E1-Birmingh-Bolton,28/11/2026,Birmingham,Bolton,away,51,0,normal,Rúben Rodrigues
+E1-Birmingh-Bolton,28/11/2026,Birmingham,Bolton,home,56,0,normal,August Priske
+E1-Birmingh-Bolton,28/11/2026,Birmingham,Bolton,away,84,0,normal,Atsuki Ito
+E1-Birmingh-Bolton,28/11/2026,Birmingham,Bolton,away,90,4,own goal,Ethan Laird
+E1-Blackbur-Charlton,28/11/2026,Blackburn,Charlton,home,77,0,normal,Kristi Montgomery
+E1-Millwall-Burnley,28/11/2026,Millwall,Burnley,away,59,0,normal,Jaydon Banel
+E1-Preston-Norwich,28/11/2026,Preston,Norwich,home,74,0,penalty,Delano Burgzorg
+E1-Preston-Norwich,28/11/2026,Preston,Norwich,away,86,0,normal,Sam Field
+E1-QPR-Sheffiel,28/11/2026,QPR,Sheffield United,away,2,0,normal,Patrick Bamford
+E1-QPR-Sheffiel,28/11/2026,QPR,Sheffield United,home,69,0,normal,Rumarn Burrell
+E1-WestBrom-BristolC,28/11/2026,West Brom,Bristol City,home,79,0,normal,Jimmy-Jay Morgan
+E1-WestHam-Stoke,28/11/2026,West Ham,Stoke,home,71,0,normal,Konstantinos Mavropanos
+E1-Wrexham-Portsmou,28/11/2026,Wrexham,Portsmouth,home,8,0,normal,Callum Doyle
+E1-Swansea-Cardiff,29/11/2026,Swansea,Cardiff,home,15,0,normal,Joseph Opoku
+E1-Swansea-Cardiff,29/11/2026,Swansea,Cardiff,home,57,0,normal,Ben Cabango
+E1-Swansea-Cardiff,29/11/2026,Swansea,Cardiff,home,69,0,normal,Žan Vipotnik
+E1-Sheffiel-WestHam,04/12/2026,Sheffield United,West Ham,home,12,0,normal,Patrick Bamford
+E1-Sheffiel-WestHam,04/12/2026,Sheffield United,West Ham,away,55,0,normal,Tomáš Souček

@@ -19,7 +19,7 @@ E1-Millwall-Norwich,millwall-v-norwich-city.1d158f3,22/08/2026,Millwall,Norwich,
 E1-Preston-Wolves,preston-north-end-v-wolverhampton.1e1c1lh,22/08/2026,Preston,Wolves,1-3,0-1,1
 E1-QPR-Bolton,queens-park-rangers-v-bolton-wanderers.0z3m6kw,22/08/2026,QPR,Bolton,0-0,0-0,1
 E1-Southamp-Stoke,southampton-v-stoke-city.17yg5gj,22/08/2026,Southampton,Stoke,3-1,1-1,1
-E1-Swansea-Sheffiel,swansea-city-v-sheffield-united.04ezdqq,22/08/2026,Swansea,Sheffield United,0-0,,0
+E1-Swansea-Sheffiel,swansea-city-v-sheffield-united.04ezdqq,22/08/2026,Swansea,Sheffield United,0-0,0-0,1
 E1-WestHam-Charlton,west-ham-united-v-charlton-athletic.0yevjfi,22/08/2026,West Ham,Charlton,1-2,0-1,1
 E1-Wrexham-Watford,wrexham-v-watford.1gtkopg,22/08/2026,Wrexham,Watford,1-1,1-1,1
 E1-WestBrom-Burnley,west-bromwich-albion-v-burnley.0oajlqx,23/08/2026,West Brom,Burnley,3-1,1-1,1
@@ -119,30 +119,30 @@ E1-Norwich-Southamp,norwich-city-v-southampton.0531kx4,14/10/2026,Norwich,Southa
 E1-Portsmou-Sheffiel,portsmouth-v-sheffield-united.0nmh4ja,14/10/2026,Portsmouth,Sheffield United,3-2,1-0,1
 E1-QPR-Derby,queens-park-rangers-v-derby-county.1n22k7z,14/10/2026,QPR,Derby,4-1,3-0,1
 E1-Burnley-Wolves,burnley-v-wolverhampton.1mpugk2,16/10/2026,Burnley,Wolves,1-2,1-1,1
-E1-Birmingh-QPR,birmingham-city-v-queens-park-rangers.1q0mjng,17/10/2026,Birmingham,QPR,3-0,,0
-E1-BristolC-Sheffiel,bristol-city-v-sheffield-united.1vmryju,17/10/2026,Bristol City,Sheffield United,0-1,,0
-E1-Derby-Stoke,derby-county-v-stoke-city.0jn3dse,17/10/2026,Derby,Stoke,0-1,,0
+E1-Birmingh-QPR,birmingham-city-v-queens-park-rangers.1q0mjng,17/10/2026,Birmingham,QPR,3-0,1-0,1
+E1-BristolC-Sheffiel,bristol-city-v-sheffield-united.1vmryju,17/10/2026,Bristol City,Sheffield United,0-1,0-1,1
+E1-Derby-Stoke,derby-county-v-stoke-city.0jn3dse,17/10/2026,Derby,Stoke,0-1,0-0,1
 E1-Middlesb-Cardiff,middlesbrough-v-cardiff-city.0ay1d9n,17/10/2026,Middlesbrough,Cardiff,2-2,0-2,1
 E1-Millwall-Lincoln,millwall-v-lincoln-city.0v56nls,17/10/2026,Millwall,Lincoln,2-2,0-2,1
-E1-Norwich-Portsmou,norwich-city-v-portsmouth.1ik3air,17/10/2026,Norwich,Portsmouth,0-1,,0
-E1-Southamp-Bolton,southampton-v-bolton-wanderers.1tayb0t,17/10/2026,Southampton,Bolton,0-0,,0
-E1-Swansea-WestHam,swansea-city-v-west-ham-united.1lv0lpq,17/10/2026,Swansea,West Ham,0-1,,0
+E1-Norwich-Portsmou,norwich-city-v-portsmouth.1ik3air,17/10/2026,Norwich,Portsmouth,0-1,0-0,1
+E1-Southamp-Bolton,southampton-v-bolton-wanderers.1tayb0t,17/10/2026,Southampton,Bolton,0-0,0-0,1
+E1-Swansea-WestHam,swansea-city-v-west-ham-united.1lv0lpq,17/10/2026,Swansea,West Ham,0-1,0-1,1
 E1-Watford-Charlton,watford-v-charlton-athletic.1ajve7d,17/10/2026,Watford,Charlton,2-0,0-0,1
-E1-WestBrom-Blackbur,west-bromwich-albion-v-blackburn-rovers.1c72x43,17/10/2026,West Brom,Blackburn,3-2,,0
-E1-Wrexham-Preston,wrexham-v-preston-north-end.152a3rd,17/10/2026,Wrexham,Preston,4-1,,0
+E1-WestBrom-Blackbur,west-bromwich-albion-v-blackburn-rovers.1c72x43,17/10/2026,West Brom,Blackburn,3-2,1-2,1
+E1-Wrexham-Preston,wrexham-v-preston-north-end.152a3rd,17/10/2026,Wrexham,Preston,4-1,2-1,1
 E1-Wolves-Portsmou,wolverhampton-v-portsmouth.1ntk5io,20/10/2026,Wolves,Portsmouth,1-1,0-0,1
-E1-Bolton-Middlesb,bolton-wanderers-v-middlesbrough.19nl2xp,23/10/2026,Bolton,Middlesbrough,1-5,,0
-E1-Blackbur-Wrexham,blackburn-rovers-v-wrexham.127sqya,24/10/2026,Blackburn,Wrexham,2-0,,0
-E1-Cardiff-Birmingh,cardiff-city-v-birmingham-city.0pdrcjt,24/10/2026,Cardiff,Birmingham,1-0,,0
-E1-Charlton-Norwich,charlton-athletic-v-norwich-city.0jnl9b7,24/10/2026,Charlton,Norwich,1-3,,0
-E1-Lincoln-Burnley,lincoln-city-v-burnley.0a5meyx,24/10/2026,Lincoln,Burnley,4-1,,0
-E1-Portsmou-Millwall,portsmouth-v-millwall.1hoz6l2,24/10/2026,Portsmouth,Millwall,2-1,,0
-E1-Preston-WestBrom,preston-north-end-v-west-bromwich-albion.167p75y,24/10/2026,Preston,West Brom,1-1,,0
-E1-QPR-Swansea,queens-park-rangers-v-swansea-city.0abm948,24/10/2026,QPR,Swansea,5-0,,0
-E1-Sheffiel-Derby,sheffield-united-v-derby-county.1aa2a4l,24/10/2026,Sheffield United,Derby,1-1,,0
-E1-Stoke-BristolC,stoke-city-v-bristol-city.0gdvcn7,24/10/2026,Stoke,Bristol City,0-0,,0
-E1-WestHam-Southamp,west-ham-united-v-southampton.1ntz5te,24/10/2026,West Ham,Southampton,2-3,,0
-E1-Wolves-Watford,wolverhampton-v-watford.0dbm5t8,24/10/2026,Wolves,Watford,1-0,,0
+E1-Bolton-Middlesb,bolton-wanderers-v-middlesbrough.19nl2xp,23/10/2026,Bolton,Middlesbrough,1-5,1-3,1
+E1-Blackbur-Wrexham,blackburn-rovers-v-wrexham.127sqya,24/10/2026,Blackburn,Wrexham,2-0,1-0,1
+E1-Cardiff-Birmingh,cardiff-city-v-birmingham-city.0pdrcjt,24/10/2026,Cardiff,Birmingham,1-0,1-0,1
+E1-Charlton-Norwich,charlton-athletic-v-norwich-city.0jnl9b7,24/10/2026,Charlton,Norwich,1-3,1-1,1
+E1-Lincoln-Burnley,lincoln-city-v-burnley.0a5meyx,24/10/2026,Lincoln,Burnley,4-1,1-1,1
+E1-Portsmou-Millwall,portsmouth-v-millwall.1hoz6l2,24/10/2026,Portsmouth,Millwall,2-1,1-1,1
+E1-Preston-WestBrom,preston-north-end-v-west-bromwich-albion.167p75y,24/10/2026,Preston,West Brom,1-1,0-0,1
+E1-QPR-Swansea,queens-park-rangers-v-swansea-city.0abm948,24/10/2026,QPR,Swansea,5-0,4-0,1
+E1-Sheffiel-Derby,sheffield-united-v-derby-county.1aa2a4l,24/10/2026,Sheffield United,Derby,1-1,0-1,1
+E1-Stoke-BristolC,stoke-city-v-bristol-city.0gdvcn7,24/10/2026,Stoke,Bristol City,0-0,0-0,1
+E1-WestHam-Southamp,west-ham-united-v-southampton.1ntz5te,24/10/2026,West Ham,Southampton,2-3,1-3,1
+E1-Wolves-Watford,wolverhampton-v-watford.0dbm5t8,24/10/2026,Wolves,Watford,1-0,1-0,1
 E1-Sheffiel-Wrexham,sheffield-united-v-wrexham.1awbb9e,30/10/2026,Sheffield United,Wrexham,1-0,1-0,1
 E1-Bolton-BristolC,bolton-wanderers-v-bristol-city.14junlo,31/10/2026,Bolton,Bristol City,2-3,1-1,1
 E1-Burnley-Portsmou,burnley-v-portsmouth.0jrwlrt,31/10/2026,Burnley,Portsmouth,0-0,0-0,1
@@ -204,3 +204,15 @@ E1-Burnley-Birmingh,burnley-v-birmingham-city.0vio51a,25/11/2026,Burnley,Birming
 E1-Stoke-Millwall,stoke-city-v-millwall.0aon8mp,25/11/2026,Stoke,Millwall,2-1,2-0,1
 E1-Watford-Blackbur,watford-v-blackburn-rovers.0pvjoua,25/11/2026,Watford,Blackburn,0-1,0-0,1
 E1-Southamp-Middlesb,southampton-v-middlesbrough.05wdthd,27/11/2026,Southampton,Middlesbrough,2-0,0-0,1
+E1-Birmingh-Bolton,birmingham-city-v-bolton-wanderers.0vt58ww,28/11/2026,Birmingham,Bolton,2-4,1-1,1
+E1-Blackbur-Charlton,blackburn-rovers-v-charlton-athletic.1wwu7ig,28/11/2026,Blackburn,Charlton,1-0,0-0,1
+E1-Derby-Watford,derby-county-v-watford.1y94zd4,28/11/2026,Derby,Watford,0-0,0-0,1
+E1-Lincoln-Wolves,lincoln-city-v-wolverhampton.0jya0sx,28/11/2026,Lincoln,Wolves,0-0,0-0,1
+E1-Millwall-Burnley,millwall-v-burnley.1buqy6q,28/11/2026,Millwall,Burnley,0-1,0-0,1
+E1-Preston-Norwich,preston-north-end-v-norwich-city.19q4xti,28/11/2026,Preston,Norwich,1-1,0-0,1
+E1-QPR-Sheffiel,queens-park-rangers-v-sheffield-united.0rchi9j,28/11/2026,QPR,Sheffield United,1-1,0-1,1
+E1-WestBrom-BristolC,west-bromwich-albion-v-bristol-city.0eshus7,28/11/2026,West Brom,Bristol City,1-0,0-0,1
+E1-WestHam-Stoke,west-ham-united-v-stoke-city.1lxjhmu,28/11/2026,West Ham,Stoke,1-0,0-0,1
+E1-Wrexham-Portsmou,wrexham-v-portsmouth.17repbm,28/11/2026,Wrexham,Portsmouth,1-0,1-0,1
+E1-Swansea-Cardiff,swansea-city-v-cardiff-city.169yw2l,29/11/2026,Swansea,Cardiff,3-0,1-0,1
+E1-Sheffiel-WestHam,sheffield-united-v-west-ham-united.10ap0ze,04/12/2026,Sheffield United,West Ham,1-1,1-0,1
