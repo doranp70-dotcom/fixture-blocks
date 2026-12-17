@@ -69,6 +69,15 @@ Known quirks (Sep–Nov 2026):
   4. If still not, do the other divisions and sources first and come back to League Two last — WebFetch caches a
      URL for 15 minutes, so a retry inside that window re-reads the same HTML. Up to three rounds.
   5. Only then leave `data/odds_live_E3.csv` alone and report the prices as stale, with their date.
+- Dec 2026 (run of Thu 17 Dec): WebFetch's summariser now refuses to reproduce football-data.co.uk CSV rows at all
+  ("can't reproduce verbatim", 125-character quote limit) — even for a small date range, even asked for a code block —
+  so `matchodds_E*.csv` / `matchodds_upcoming.csv` could not be refreshed (E0 last row 24/10/2026, E1–E3 mid-Sep).
+  Tried three prompt wordings; stop after one failed attempt in future and report the columns as stale. OddAlerts and the
+  bet365 hub pages loaded fine the same morning (League One/Two hub pages needed the second-round retry ~20 min later).
+  fixturedownload.com pages sometimes come back without kick-off times — ask for "date with kick-off time (DD/MM/YYYY HH:MM)";
+  rows without a time are dropped by `ingest.py`. Fetching the page by month ("rows dated 01/12/2026–31/12/2026") gets the
+  rows verbatim where a whole-page request is summarised away. StatsHub rate-limits at 30 calls/minute per account on top
+  of the daily cap — four parallel subagents (~140 matches) ran fine with a 50 s wait on each 429.
 - git push: the session's git proxy strips the token from the remote URL and answers 403 ("not in this session's
   authorized repository set"). Push with a Basic header instead:
   `B=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0); git -c http.https://github.com/.extraheader="Authorization: Basic $B" push`

@@ -98,7 +98,7 @@ round,date,home,away,result
 9,03/10/2026 12:30,Chesterfield,Tranmere Rovers,4 - 2
 9,03/10/2026 15:00,Accrington Stanley,Cheltenham Town,2 - 0
 9,27/10/2026 19:45,Barnet,York City,3 - 1
-9,15/12/2026 19:45,Colchester United,Port Vale,-
+9,15/12/2026 19:45,Colchester United,Port Vale,2 - 1
 9,03/10/2026 15:00,Crewe Alexandra,Bristol Rovers,3 - 1
 9,03/10/2026 15:00,Exeter City,Rotherham United,1 - 0
 9,03/10/2026 15:00,Gillingham,Newport County,0 - 0
@@ -106,7 +106,7 @@ round,date,home,away,result
 9,03/11/2026 19:45,Northampton Town,Oldham Athletic,0 - 1
 9,03/10/2026 15:00,Rochdale,Swindon Town,1 - 0
 9,03/10/2026 15:00,Salford City,Fleetwood Town,1 - 0
-9,05/12/2026 15:00,Walsall,Crawley Town,-
+9,05/12/2026 15:00,Walsall,Crawley Town,0 - 2
 10,10/10/2026 12:30,Oldham Athletic,Accrington Stanley,0 - 0
 10,10/10/2026 12:30,Swindon Town,Crewe Alexandra,0 - 1
 10,10/10/2026 15:00,Bristol Rovers,Barnet,1 - 3
@@ -213,20 +213,20 @@ round,date,home,away,result
 18,01/12/2026 19:45,Newport County,Walsall,2 - 2
 18,01/12/2026 19:45,Northampton Town,Fleetwood Town,0 - 1
 18,01/12/2026 19:45,Oldham Athletic,Bristol Rovers,0 - 0
-18,05/12/2026 15:00,Tranmere Rovers,Salford City,-
+18,05/12/2026 15:00,Tranmere Rovers,Salford City,2 - 1
 18,01/12/2026 19:45,York City,Shrewsbury Town,4 - 1
-19,12/12/2026 12:30,Chesterfield,Grimsby Town,-
-19,12/12/2026 12:30,Tranmere Rovers,York City,-
-19,12/12/2026 15:00,Barnet,Northampton Town,-
-19,12/12/2026 15:00,Bristol Rovers,Accrington Stanley,-
-19,12/12/2026 15:00,Cheltenham Town,Crewe Alexandra,-
-19,12/12/2026 15:00,Crawley Town,Newport County,-
-19,12/12/2026 15:00,Exeter City,Rochdale,-
-19,12/12/2026 15:00,Fleetwood Town,Swindon Town,-
-19,12/12/2026 15:00,Oldham Athletic,Gillingham,-
-19,12/12/2026 15:00,Rotherham United,Walsall,-
-19,12/12/2026 15:00,Salford City,Colchester United,-
-19,12/12/2026 15:00,Shrewsbury Town,Port Vale,-
+19,12/12/2026 12:30,Chesterfield,Grimsby Town,1 - 0
+19,12/12/2026 12:30,Tranmere Rovers,York City,3 - 1
+19,12/12/2026 15:00,Barnet,Northampton Town,1 - 0
+19,12/12/2026 15:00,Bristol Rovers,Accrington Stanley,0 - 2
+19,12/12/2026 15:00,Cheltenham Town,Crewe Alexandra,4 - 2
+19,12/12/2026 15:00,Crawley Town,Newport County,2 - 2
+19,12/12/2026 15:00,Exeter City,Rochdale,3 - 2
+19,12/12/2026 15:00,Fleetwood Town,Swindon Town,2 - 0
+19,12/12/2026 15:00,Oldham Athletic,Gillingham,3 - 1
+19,12/12/2026 15:00,Rotherham United,Walsall,0 - 2
+19,12/12/2026 15:00,Salford City,Colchester United,1 - 0
+19,12/12/2026 15:00,Shrewsbury Town,Port Vale,2 - 3
 20,17/12/2026 20:00,Crewe Alexandra,Salford City,-
 20,20/12/2026 13:00,Colchester United,Fleetwood Town,-
 20,19/12/2026 12:30,Northampton Town,Exeter City,-
