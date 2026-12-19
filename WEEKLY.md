@@ -19,7 +19,10 @@ python stage_sources.py     # sources/ -> inbox/matchodds_*.txt, inbox/matchodds
 ```
 Check `sources/fetched_at.txt` is within the last ~3 days. If it is older, the Action did not run: trigger it by hand
 (GitHub → Actions → "Fetch data sources" → Run workflow) if someone is there, or carry on and say so in the summary.
-With this done, **skip the fixturedownload and football-data rows of the table below** — fetch only OddAlerts xG, the
+First run 19 Dec 2026: the football-data CSVs came down complete (150/252/219/226 rows = every game played, ~65 columns
+incl. HxG/AxG, Pinnacle, Betfair exchange, closing lines); the fixturedownload CSV exports came back as an HTML page from
+GitHub's runners, so `stage_sources.py` ignores them (no columns match) and **fixtures still come from WebFetch as below**.
+With this done, **skip the football-data rows of the table below** — fetch only OddAlerts xG, the
 bet365 hub pages and the manual collection with WebFetch / the Artifact tool. If the fixtures in `sources/` lag a
 game that has been played (the CSV export can trail the site by a few hours), fix it as in "Known quirks" below.
 

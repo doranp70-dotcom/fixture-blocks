@@ -1,2 +1,5 @@
-E2: live odds - {'promotion': 24, 'relegation': 24, 'title': 24, 'top6': 24}
-E3: live odds - {'promotion': 24, 'relegation': 24, 'title': 24, 'top6': 24}
+E0: match odds - 150 rows (AvgCH)
+E1: match odds - 252 rows (AvgCH)
+E2: match odds - 219 rows (AvgCH)
+E3: match odds - 226 rows (AvgCH)
+upcoming match odds - 46 rows

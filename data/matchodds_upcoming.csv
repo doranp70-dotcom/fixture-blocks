@@ -1,26 +1,47 @@
-Div,Date,HomeTeam,AwayTeam,B365H,B365D,B365A,PSH,PSD,PSA,AvgH,AvgD,AvgA
-E0,05/12/2026,Chelsea,Liverpool,3.4,3.8,2,,,,3.26,3.79,2.03
-E0,05/12/2026,Aston Villa,Crystal Palace,1.65,4.2,5,,,,1.67,4.09,4.58
-E0,05/12/2026,Bournemouth,Hull,1.4,5,7,,,,1.38,4.92,7.28
-E0,05/12/2026,Leeds,Ipswich,1.45,4.75,6.25,,,,1.44,4.62,6.57
-E0,05/12/2026,Man United,Coventry,1.5,4.75,5.5,,,,1.52,4.53,5.48
-E0,05/12/2026,Nott'm Forest,Brighton,3,3.4,2.38,,,,2.86,3.38,2.39
-E0,05/12/2026,Brentford,Man City,3.4,4,1.95,,,,3.28,3.87,2
-E0,06/12/2026,Everton,Fulham,2.35,3.3,3.1,,,,2.31,3.31,3.02
-E0,06/12/2026,Newcastle,Sunderland,1.73,3.9,4.33,,,,1.76,3.74,4.35
-E0,06/12/2026,Tottenham,Arsenal,4.1,3.5,1.91,,,,3.83,3.46,1.94
-E1,04/12/2026,Sheffield United,West Ham,3,3.3,2.35,,,,2.94,3.33,2.35
-E1,05/12/2026,Bolton,Blackburn,2.3,3.5,2.9,,,,2.31,3.56,2.84
-E1,05/12/2026,Bristol City,Swansea,2.6,3.4,2.6,,,,2.63,3.38,2.56
-E1,05/12/2026,Middlesbrough,Derby,1.22,6,12,,,,1.23,6.2,10.27
-E1,05/12/2026,Watford,Millwall,3,3.5,2.3,,,,2.89,3.43,2.32
-E1,05/12/2026,Cardiff,Lincoln,1.73,4.2,4.1,,,,1.72,4.16,4.07
-E1,05/12/2026,Charlton,Birmingham,4,3.5,1.91,,,,3.87,3.52,1.9
-E1,05/12/2026,Norwich,Wrexham,1.75,3.8,4.33,,,,1.76,3.75,4.26
-E1,05/12/2026,Portsmouth,West Brom,3.1,3.3,2.3,,,,3.13,3.26,2.26
-E1,05/12/2026,Stoke,QPR,2.5,3.25,2.8,,,,2.5,3.04,2.93
-E1,05/12/2026,Wolves,Southampton,1.8,3.9,4,,,,1.81,3.78,3.97
-E1,06/12/2026,Burnley,Preston,1.67,3.9,4.5,,,,1.67,3.97,4.55
-E2,05/12/2026,Peterboro,Oxford,2.7,3.7,2.3,,,,2.75,3.61,2.3
-E3,05/12/2026,Tranmere,Salford,3,3.5,2.2,,,,2.99,3.44,2.19
-E3,05/12/2026,Walsall,Crawley Town,1.57,4.2,5,,,,1.55,4.22,4.99
+Div,Date,HomeTeam,AwayTeam,B365H,B365D,B365A,AvgH,AvgD,AvgA
+E0,19/12/2026,Brentford,Newcastle,1.95,3.9,3.5,1.95,3.76,3.56
+E0,19/12/2026,Bournemouth,Coventry,1.38,5,7.5,1.38,4.99,7.33
+E0,19/12/2026,Leeds,Fulham,1.8,3.7,4.33,1.8,3.58,4.38
+E0,19/12/2026,Man City,Hull,1.25,6.5,9.5,1.24,6.47,9.55
+E0,19/12/2026,Liverpool,Tottenham,1.83,3.9,4.1,1.84,3.79,3.9
+E0,20/12/2026,Brighton,Ipswich,1.3,5.75,8.5,1.3,5.53,8.72
+E0,20/12/2026,Nott'm Forest,Everton,2.15,3.3,3.5,2.14,3.3,3.41
+E0,20/12/2026,Sunderland,Crystal Palace,2.3,3.3,3.2,2.29,3.29,3.09
+E0,20/12/2026,Arsenal,Man United,1.38,5.5,6.5,1.36,5.28,7.09
+E0,21/12/2026,Chelsea,Aston Villa,2,3.8,3.4,1.97,3.78,3.4
+E1,18/12/2026,West Brom,Sheffield United,2.1,3.2,3.6,2.12,3.27,3.49
+E1,19/12/2026,Birmingham,West Ham,2.88,3.6,2.35,2.81,3.48,2.35
+E1,19/12/2026,Bristol City,Cardiff,2.63,3.75,2.4,2.64,3.68,2.41
+E1,19/12/2026,Millwall,Charlton,1.8,3.75,4.2,1.8,3.71,4.11
+E1,19/12/2026,Swansea,Preston,1.55,4.33,5.5,1.53,4.26,5.54
+E1,19/12/2026,Watford,Bolton,2.3,3.6,2.9,2.33,3.48,2.85
+E1,19/12/2026,Burnley,Stoke,2.55,3.4,2.7,2.5,3.39,2.66
+E1,19/12/2026,Derby,Lincoln,2.3,3.3,3.1,2.29,3.3,3.03
+E1,19/12/2026,Middlesbrough,Portsmouth,1.42,4.5,7.5,1.41,4.6,6.93
+E1,19/12/2026,Norwich,Wolves,3.1,3.6,2.2,3.06,3.48,2.19
+E1,19/12/2026,Southampton,Blackburn,1.65,4.2,4.75,1.63,4.14,4.73
+E1,19/12/2026,Wrexham,QPR,2.3,3.2,3.2,2.28,3.24,3.1
+E2,18/12/2026,Cambridge,Stevenage,2.05,3.25,3.6,2.09,3.28,3.46
+E2,19/12/2026,Barnsley,Huddersfield,4.2,4.1,1.67,4.21,4.15,1.68
+E2,19/12/2026,Sheffield Weds,Luton,3,3.5,2.2,3,3.59,2.16
+E2,19/12/2026,AFC Wimbledon,Oxford,3.75,3.6,1.9,3.69,3.57,1.91
+E2,19/12/2026,Blackpool,Burton,1.95,3.5,3.6,1.96,3.66,3.41
+E2,19/12/2026,Bromley,Bradford,5,3.7,1.65,4.75,3.8,1.66
+E2,19/12/2026,Leyton Orient,Notts County,2.55,3.3,2.63,2.5,3.34,2.66
+E2,19/12/2026,Plymouth,Mansfield,2.1,3.5,3.1,2.11,3.58,3.08
+E2,19/12/2026,Reading,Leicester,2.55,3.5,2.55,2.48,3.65,2.5
+E2,19/12/2026,Stockport,Milton Keynes Dons,1.67,3.8,4.75,1.65,3.96,4.63
+E2,19/12/2026,Wigan,Peterboro,2.15,3.5,3.1,2.16,3.56,3.03
+E2,19/12/2026,Wycombe,Doncaster,1.8,4,3.8,1.82,3.81,3.81
+E3,17/12/2026,Crewe,Salford,3.1,3.5,2.2,2.95,3.57,2.17
+E3,19/12/2026,Northampton,Exeter,2.2,3.2,3.3,2.19,3.09,3.33
+E3,19/12/2026,Accrington,Chesterfield,3.9,3.6,1.9,3.75,3.49,1.9
+E3,19/12/2026,Gillingham,Cheltenham,1.8,3.5,4.33,1.85,3.46,3.98
+E3,19/12/2026,Grimsby,Barnet,2.1,3.75,3.1,2.08,3.72,3.01
+E3,19/12/2026,Newport County,Oldham,2.2,3.4,3.2,2.17,3.28,3.15
+E3,19/12/2026,Port Vale,Rotherham,1.62,3.8,5.25,1.63,3.79,4.84
+E3,19/12/2026,Rochdale,Bristol Rvs,3.4,3.5,2.05,3.29,3.46,2.04
+E3,19/12/2026,Swindon,Tranmere,2.75,3.5,2.4,2.67,3.57,2.34
+E3,19/12/2026,Walsall,Shrewsbury,1.91,3.75,3.6,1.9,3.62,3.58
+E3,19/12/2026,York,Crawley Town,1.4,5,6.5,1.4,4.89,6.14
+E3,20/12/2026,Colchester,Fleetwood Town,2.8,3.3,2.45,2.76,3.29,2.4
