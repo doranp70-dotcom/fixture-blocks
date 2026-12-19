@@ -1,0 +1,46 @@
+name: Fetch data sources
+
+# Downloads the raw source files that the cloud refresh session cannot reach itself
+# (football-data.co.uk CSVs and fixturedownload.com CSV exports) and commits them to sources/.
+# The refresh then runs `python stage_sources.py` to drop them into inbox/ before `python ingest.py`.
+on:
+  schedule:
+    - cron: "15 4 * * 1,4"    # Mon & Thu 04:15 UTC, ahead of the 07:00 refresh
+    - cron: "15 4 * * 3,6,0"  # Wed, Sat, Sun as well so a hand-run refresh is never far behind
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download sources
+        run: |
+          set -u
+          UA="Mozilla/5.0 (X11; Linux x86_64) fixture-blocks-fetch"
+          get() { # url dest
+            if curl -fsSL -A "$UA" --retry 3 --retry-delay 20 -o "$2.tmp" "$1"; then
+              if [ -s "$2.tmp" ] && [ "$(wc -l < "$2.tmp")" -gt 1 ]; then mv "$2.tmp" "$2"; echo "ok   $2 ($(wc -l < "$2") lines)"; else echo "EMPTY $2 - kept previous"; rm -f "$2.tmp"; fi
+            else echo "FAIL $2 - kept previous"; rm -f "$2.tmp"; fi
+            sleep 20
+          }
+          for d in E0 E1 E2 E3; do get "https://www.football-data.co.uk/mmz4281/2627/$d.csv" "sources/matchodds_$d.csv"; done
+          get "https://www.football-data.co.uk/fixtures.csv" "sources/matchodds_upcoming.csv"
+          get "https://fixturedownload.com/download/csv/epl-2026"             "sources/fixtures_E0.csv"
+          get "https://fixturedownload.com/download/csv/championship-2026"    "sources/fixtures_E1.csv"
+          get "https://fixturedownload.com/download/csv/efl-league-one-2026"  "sources/fixtures_E2.csv"
+          get "https://fixturedownload.com/download/csv/efl-league-two-2026"  "sources/fixtures_E3.csv"
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > sources/fetched_at.txt
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Sources $(date -u +%Y-%m-%d)"
+          git push
