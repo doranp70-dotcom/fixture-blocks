@@ -10,7 +10,20 @@ pip install pandas numpy scipy openpyxl   # if missing
 mkdir -p inbox
 ```
 
-## 1. Fetch each source and drop the text in `inbox/` (formats in `ingest.py`)
+## 1a. Stage the files the GitHub Action already downloaded (do this FIRST, before any WebFetch)
+A scheduled GitHub Action (`.github/workflows/fetch-sources.yml`, runs 04:15 UTC Mon/Wed/Thu/Sat/Sun) downloads the
+football-data.co.uk CSVs (E0–E3 + fixtures.csv, all ~40 columns) and the fixturedownload.com CSV exports into `sources/`
+and commits them. GitHub's runners have normal internet, so these never depend on the WebFetch summariser.
+```
+python stage_sources.py     # sources/ -> inbox/matchodds_*.txt, inbox/matchodds_upcoming.txt, inbox/fixtures_*.txt
+```
+Check `sources/fetched_at.txt` is within the last ~3 days. If it is older, the Action did not run: trigger it by hand
+(GitHub → Actions → "Fetch data sources" → Run workflow) if someone is there, or carry on and say so in the summary.
+With this done, **skip the fixturedownload and football-data rows of the table below** — fetch only OddAlerts xG, the
+bet365 hub pages and the manual collection with WebFetch / the Artifact tool. If the fixtures in `sources/` lag a
+game that has been played (the CSV export can trail the site by a few hours), fix it as in "Known quirks" below.
+
+## 1. Fetch each remaining source and drop the text in `inbox/` (formats in `ingest.py`)
 Only WebFetch reaches the web from a cloud session (no shell internet). For every fetch, ask for the
 raw text verbatim — never a reformatted table (the summariser drops rows when it reformats).
 
@@ -107,6 +120,7 @@ Coverage so far is shown on each goal-times column ("goal times from n of m game
 
 ## 2. Ingest, build, check
 ```
+python stage_sources.py # (if not already done in 1a) copies sources/ into inbox/
 python ingest.py        # merges inbox/ into data/, prints what changed (also inbox/last_ingest.log)
                         # then moves the inbox files to inbox/processed/<date>/ — never copy old inbox files back:
                         # match odds and live prices are REPLACED by whatever is in the inbox, so a stale file
