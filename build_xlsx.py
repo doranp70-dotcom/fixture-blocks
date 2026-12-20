@@ -65,6 +65,7 @@ def build(results: dict, path: Path):
     wb = Workbook()
     snap_info = results.get("_snapshot", {})
     mkt_info = results.get("_markets", {})
+    all_results = results
     results = {k: v for k, v in results.items() if not k.startswith("_")}
     matches = pd.concat([r["fixtures"] for r in results.values()]).reset_index(drop=True)
     tg = pd.concat([r["team_games"] for r in results.values()]).reset_index(drop=True)
@@ -559,6 +560,42 @@ def build(results: dict, path: Path):
             r += 1
         wwk.conditional_formatting.add(f"Z5:Z{r-1}", ColorScaleRule(start_type="num", start_value=-5, start_color="F8696B", mid_type="num", mid_value=0, mid_color="FFFFFF", end_type="num", end_value=5, end_color="63BE7B"))
 
+    # ------------------------------------------------------------------ Game state (from goal minutes)
+    wgs = wb.create_sheet("Game state")
+    gsd = all_results.get("_gamestate", pd.DataFrame())
+    wgs["A1"] = "Game state - what each team does when leading, level and trailing (from goal minutes)"
+    wgs["A1"].font = F_TITLE
+    wgs["A2"] = ("Covered games only (those with StatsHub goal minutes). Time shares are on a 90-minute clock. Pts dropped = 3 x games led - points taken from them; Lead held = share of games led that were won; "
+                 "Pts from behind = points from games trailed in; Comeback = share of games trailed in not lost; Late goals from the 76th minute; Late swing = full-time points minus the points the 75th-minute scoreline would have given, summed.")
+    wgs["A2"].font = F_NOTE
+    gsh = ["League", "Team", "Scope", "Games", "Pts", "Time leading", "Time level", "Time trailing", "Led (games)", "Pts from led games", "Pts dropped", "Lead held", "Trailed (games)", "Pts from behind", "Comeback",
+           "Scored first (games)", "Scored first pts/gm", "Conceded first (games)", "Conceded first pts/gm", "Ahead at HT (games)", "Ahead at HT pts/gm", "Level at HT (games)", "Level at HT pts/gm", "Behind at HT (games)", "Behind at HT pts/gm",
+           "Goals 76+ for", "Goals 76+ against", "Late swing", "Level at 75' (games)", "Level at 75' pts/gm"]
+    for i, h in enumerate(gsh, 1):
+        c = wgs.cell(row=4, column=i, value=h); c.font, c.fill, c.alignment = F_HDR, FILL_HDR, CENTER
+    r = 5
+    if isinstance(gsd, pd.DataFrame) and not gsd.empty:
+        gsd = gsd.copy(); gsd["_d"] = gsd["div"].map(lambda d: list(DIVS).index(d)); gsd["_s"] = gsd["scope"].map({"all": 0, "home": 1, "away": 2})
+        for _, x in gsd.sort_values(["_s", "_d", "pts_dropped"], ascending=[True, True, False]).iterrows():
+            vals = [league_name[x["div"]], x.team, x.scope, int(x.games), int(x.pts), x.min_lead, x.min_level, x.min_trail, int(x.led_games), int(x.led_pts), int(x.pts_dropped), x.lead_held, int(x.trailed_games), int(x.trailed_pts), x.comeback,
+                    int(x.first_games), x.first_ppg, int(x.conceded_first_games), x.conceded_first_ppg, int(x.ht_lead_games), x.ht_lead_ppg, int(x.ht_level_games), x.ht_level_ppg, int(x.ht_trail_games), x.ht_trail_ppg,
+                    int(x.late_gf), int(x.late_ga), int(x.late_swing), int(x.level75_games), x.level75_ppg]
+            for c, v in enumerate(vals, 1):
+                if isinstance(v, float) and pd.isna(v):
+                    v = None
+                cell = wgs.cell(row=r, column=c, value=v); cell.font = F_BASE
+                if c in (6, 7, 8, 12, 15):
+                    cell.number_format = PCT
+                elif c in (17, 19, 21, 23, 25, 30):
+                    cell.number_format = "0.00"
+                elif c == 28:
+                    cell.number_format = "+0;-0;0"
+            r += 1
+        wgs.conditional_formatting.add(f"K5:K{r-1}", ColorScaleRule(start_type="num", start_value=0, start_color="FFFFFF", end_type="max", end_color="F8696B"))
+        wgs.conditional_formatting.add(f"AB5:AB{r-1}", ColorScaleRule(start_type="min", start_color="F8696B", mid_type="num", mid_value=0, mid_color="FFFFFF", end_type="max", end_color="63BE7B"))
+    wgs.column_dimensions["A"].width = 16; wgs.column_dimensions["B"].width = 20
+    wgs.freeze_panes = "D5"
+
     # ------------------------------------------------------------------ Grid read (ranked game week)
     wg = wb.create_sheet("Grid read")
     gr = pd.concat([r["grid"] for r in results.values() if "grid" in r and not r["grid"].empty]) if any("grid" in r and not r["grid"].empty for r in results.values()) else pd.DataFrame()
@@ -856,6 +893,7 @@ def build(results: dict, path: Path):
         ("Matches — the 2,036 fixtures. THE ONLY INPUT SHEET: blue cells on yellow (HG, AG, Home xG, Away xG). Type or paste a result and its xG here and every other sheet recalculates.", F_BASE),
         ("Ratings — the start-of-season strength model: Sky Bet outright odds (Aug 2026), implied probabilities, fitted rating, and the season expected-points benchmark for each team.", F_BASE),
         ("This week — the coming week's fixtures rated on luck (points vs xG) and underlying performance (xG vs the August market): who is playing better than the points say, who worse, and which games those collide in. Rebuilt weekly.", F_BASE),
+        ("Game state — what each team does when leading, level and trailing, from the goal minutes: time in each state, points dropped from winning positions, points from losing positions, scored/conceded first, late goals and the late points swing.", F_BASE),
         ("Grid read — every upcoming round ranked best to worst by what the Match preview's results grid says (common opponents + venue form), with how far that sits from the match odds. A form read to use alongside the tilt.", F_BASE),
         ("Match markets — data-only probabilities for every fixture in the next 10 days: over/under goals, BTTS, which team scores first, team 2+/3+, clean sheets, handicaps, half-time result, goal in both halves, HT/FT, corners. No odds involved. Tendencies — each team's season-to-date frequencies for the same things.", F_BASE),
         ("Scanner — every live bet365 outright price vs the model's rest-of-season simulation: de-vigged market %, model %, a 50/50 blend, edge, EV, Kelly. Flagged prices first, then by model edge. A shortlist to investigate, not a tip sheet.", F_BASE),
@@ -891,7 +929,7 @@ def build(results: dict, path: Path):
     wd.sheet_properties.tabColor = "1F3864"
 
     # order sheets
-    order = ["README", "Glossary"] + [DIVS[d]["name"] for d in DIVS] + ["Team", "This week", "Grid read", "Match markets", "Tendencies", "Scanner", "Movers", "What-if", "Charts", "Blocks", "TeamGames", "Matches", "Ratings", "Context", "Helper", "NextGames"]
+    order = ["README", "Glossary"] + [DIVS[d]["name"] for d in DIVS] + ["Team", "This week", "Grid read", "Game state", "Match markets", "Tendencies", "Scanner", "Movers", "What-if", "Charts", "Blocks", "TeamGames", "Matches", "Ratings", "Context", "Helper", "NextGames"]
     wb._sheets = [wb[n] for n in order]
     wb.active = 1
     wb.calculation.fullCalcOnLoad = True

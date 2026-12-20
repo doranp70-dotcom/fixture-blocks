@@ -22,7 +22,9 @@ Original scope for reference:
   and model tilt point the same way.
 - Files: `model.py` (score), `build_dashboard.py` + `dashboard_template.html` (view), `build_xlsx.py` (sheet).
 
-## (B) Game-state layer
+## (B) Game-state layer — TIER 1 BUILT 20 Dec 2026 (`gamestate.py`)
+Shipped: Game state tab (sortable table, All/Home/Away scope, four cards), Game state section on the Match preview (both teams, all + venue),
+`Game state` workbook sheet, `out/game_state.csv`. Points per team reconcile exactly with the league table. Tier 2 (state-adjusted xG) still open.
 Goal minutes are now complete for every played game (`data/goals_<div>.csv`, `goal_matches_<div>.csv`), so tier 1 needs no new source.
 - **Tier 1 — from goal times**: per team, minutes spent leading/level/trailing; points won from losing positions and
   dropped from winning positions; goals for/against after 75'; comeback and lead-protection rates. Show on the Match

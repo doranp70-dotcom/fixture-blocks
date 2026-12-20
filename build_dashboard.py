@@ -91,6 +91,8 @@ def build(results: dict, path: Path):
     snap = results.get("_snapshot", {})
     mkt = results.get("_markets", {})
     grid_info = results.get("_grid", {})
+    gsdf = results.get("_gamestate", pd.DataFrame())
+    gsdf = gsdf if isinstance(gsdf, pd.DataFrame) else pd.DataFrame()
     results = {k: v for k, v in results.items() if not k.startswith("_")}
     data = {"updated": datetime.now().strftime("%-d %b %Y"), "snapshot": snap.get("when"), "divs": {}, "history": load_history()}
     gs = grid_info.get("summary", pd.DataFrame()) if grid_info else pd.DataFrame()
@@ -155,6 +157,10 @@ def build(results: dict, path: Path):
         if not r["week"].empty:
             for _, x in r["week"].iterrows():
                 week.append({k: clean(x[k]) for k in r["week"].columns if k != "div"})
+        gstate = {}
+        if not gsdf.empty:
+            for _, x in gsdf[gsdf["div"] == d].iterrows():
+                gstate.setdefault(x.team, {})[x.scope] = {k: clean(x[k]) for k in gsdf.columns if k not in ("div", "team", "scope")}
         grid = {}
         if "grid" in r and not r["grid"].empty:
             for _, x in r["grid"].iterrows():
@@ -177,7 +183,7 @@ def build(results: dict, path: Path):
         data["divs"][d] = {"markets": mrows, "tend": tend, "week": week, "augDate": aug_date, "augBook": "Sky Bet", "liveDate": live_date, "liveBook": "bet365", "name": cfg["name"], "short": cfg["short"], "n": cfg["n"], "relegated": cfg["relegated"],
                            "top": cfg["top"], "topLabel": cfg["top_label"], "games": 2 * (cfg["n"] - 1), "promo": cfg["promo"],
                            "teams": teams, "blocks": blocks, "gamesByTeam": games, "scanner": scanner, "fixtures": fixtures, "movers": movers,
-                           "goals": load_goals(d), "grid": grid}
+                           "goals": load_goals(d), "grid": grid, "gstate": gstate}
     tpl = (ROOT / "dashboard_template.html").read_text()
     html = tpl.replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
     path.write_text(html)

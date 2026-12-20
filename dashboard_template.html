@@ -300,6 +300,7 @@ table{border-collapse:separate;border-spacing:0;width:100%}
     <button role="tab" data-view="week" aria-selected="false">This week</button>
     <button role="tab" data-view="markets" aria-selected="false">Match markets</button>
     <button role="tab" data-view="preview" aria-selected="false">Match preview</button>
+    <button role="tab" data-view="gstate" aria-selected="false">Game state</button>
     <button role="tab" data-view="table" aria-selected="false">Season table</button>
     <button role="tab" data-view="scanner" aria-selected="false">Value scanner<span class="n" id="nflag"></span></button>
     <button role="tab" data-view="movers" aria-selected="false">Movers</button>
@@ -347,6 +348,16 @@ table{border-collapse:separate;border-spacing:0;width:100%}
       <div class="scroll dt"><table id="wktable"></table></div>
       <div class="note"><b>Grid read.</b> What the Match preview's results grid says, as a number: how each side did against the opponents they have both played (venue-matched where possible, residual to the league's home/away averages), plus the home side's home record against the away side's away record. <b>Grid edge</b> is in points per game, positive = home; <b>n</b> is the number of common opponents (fewer than 4 is greyed and never leans). <b>Grid v odds</b> is how much more the grid likes the home side than the match price does, after calibrating this season's grid reads against the market; positive = the grid is warmer on the home side than the bookmaker. <b>Agree</b> marks where the grid lean and the model tilt point the same way. <span id="gbt"></span></div>
       <div class="note"><b>How to read the tilt.</b> Luck = points minus xG-implied points (per game, shrunk toward zero while samples are small); a team on negative luck is <i>playing better than the points say</i>. Perf = xG-implied points minus the August market's expectation, per game. The <b>tilt</b> (−5 to +5, positive = home) adds the luck gap, the performance gap and the current model's disagreement with the match price. Market P uses the published pre-match price when football-data has it (from the Friday before), otherwise the August model. Treat it as a list of games where the underlying numbers and the market disagree, not as a prediction.</div>
+    </section>
+  </div>
+
+  <!-- GAME STATE -->
+  <div id="v-gstate" class="hidden">
+    <div class="strip" id="gsstrip"></div>
+    <section class="panel" style="margin-top:14px">
+      <div class="filters"><span class="eyebrow">Scope</span><div class="seg" id="gsScope"><button data-s="all" aria-pressed="true">All games</button><button data-s="home" aria-pressed="false">Home</button><button data-s="away" aria-pressed="false">Away</button></div><span class="tsub" id="gsnote"></span></div>
+      <div class="scroll dt"><table id="gstable"></table></div>
+      <div class="note"><b>How to read it.</b> Built from the goal minutes only (StatsHub events), so it covers exactly the games the goal-times tables cover. <b>Leading / level / trailing</b> is the share of playing time spent in each state on a 90-minute clock. <b>Pts dropped</b> = points a team let go from games it led at some point (3 × games led − points taken); <b>Lead held</b> is how often a lead became a win. <b>Pts from behind</b> are points taken in games the team trailed at some point; <b>Comeback</b> is how often trailing did not end in defeat. <b>Scored first / conceded first</b> give points per game in each case. <b>Late goals</b> are from the 76th minute; <b>Late swing</b> is points at full time minus what the 75th-minute scoreline would have given — a team on a big negative swing is being hurt late, which usually mean-reverts. Sort any column by clicking it; click a team for its story.</div>
     </section>
   </div>
 
@@ -593,6 +604,12 @@ const GLOSS={
   pwmkt:{t:'Home win % (bookie)',x:'The bookmakers\' pre-match chance of a home win where football-data has published it (marked ★); otherwise the August model.'},
   pwmodel:{t:'Home win % (model)',x:'Chance of a home win from the current re-rated strengths.'},
   lean:{t:'Lean',x:'Which side the underlying numbers favour relative to the market: Home, Away or Neutral.'},
+  gsdropped:{t:'Points dropped',x:'Points let go from games the team led at some point: 3 for every game led, minus the points actually taken from those games.'},
+  gsheld:{t:'Lead held',x:'How often a game the team led at some point ended as a win.'},
+  gsbehind:{t:'Points from behind',x:'Points taken from games the team trailed at some point.'},
+  gscomeback:{t:'Comeback',x:'How often a game the team trailed in did not end in defeat (a draw or a win).'},
+  gsswing:{t:'Late swing',x:'Points at full time minus the points the 75th-minute scoreline would have given, added up over the season. Negative = the team keeps losing points late; positive = keeps winning them. Big values tend to even out.'},
+  gstime:{t:'Time in each state',x:'Share of playing time spent leading, level and trailing, on a 90-minute clock (a goal at 90+3 counts as the 90th minute).'},
   gridedge:{t:'Grid edge',x:'The results grid as a number, in points per game (positive = home). 60% how the two sides did against the opponents both have played (venue-matched where possible), 40% the home side\'s home record against the away side\'s away record, both measured against the league\'s home/away averages and shrunk while the sample is small. n = common opponents; under 4 it is greyed and never leans.'},
   gridlean:{t:'Grid lean',x:'Home or Away when the grid edge is at least 0.35 points a game either way and there are 4+ common opponents; otherwise Neutral.'},
   gridvs:{t:'Grid v odds',x:'How much more the grid likes the home side than the match price does, in the same points-per-game units, after a straight-line calibration of this season\'s grid reads against the market. Positive = the grid is warmer on the home side than the bookmaker; negative = the bookmaker is. A value list, not a form list.'},
@@ -678,7 +695,7 @@ function startRows(){ const all=[]; for(const d of ALLDIVS){ const D=DATA.divs[d
 function renderStart(){
   const n=Object.values(DATA.divs).reduce((a,d)=>a+d.teams.reduce((x,t)=>x+t.played,0),0)/2;
   $('#intro').innerHTML=`<p><b>What this is.</b> Every team in the Premier League, Championship, League One and League Two, with its season cut into blocks of four games. For each block you see the points the team <b>won</b>, the points the betting market <b>expected</b> before the season, and the points the team <b>deserved</b> on the chances it created. Blue means ahead of expectations, red behind.</p>
-    <p><b>How to use it.</b> Pick a division at the top. <b>Blocks</b> is the main grid — click any team for its full story. <b>This week</b> rates the coming fixtures. <b>Match markets</b> gives the model’s chance of over 2.5, BTTS, which team scores first, team 2+, half-time result, goals in both halves, corners and handicaps for every game in the next 10 days — from the data only, no odds. <b>Value scanner</b> shows where the model and the bookmaker disagree. Use the <b>?</b> next to any word for a plain explanation, and switch <b>Simple / Everything</b> to hide or show the technical columns.</p>
+    <p><b>How to use it.</b> Pick a division at the top. <b>Blocks</b> is the main grid — click any team for its full story. <b>This week</b> rates the coming fixtures and ranks each game week by the results grid. <b>Game state</b> shows what every team does when leading, level and trailing. <b>Match markets</b> gives the model’s chance of over 2.5, BTTS, which team scores first, team 2+, half-time result, goals in both halves, corners and handicaps for every game in the next 10 days — from the data only, no odds. <b>Value scanner</b> shows where the model and the bookmaker disagree. Use the <b>?</b> next to any word for a plain explanation, and switch <b>Simple / Everything</b> to hide or show the technical columns.</p>
     <p><b>Prices.</b> Every price is shown as <b>August → now</b> (Sky Bet pre-season, then bet365 at each weekly refresh). Click a team for its full price history with a date picker.</p>
     <p class="tsub">Data to ${DATA.updated} · ${n} games played across the four divisions · updates itself automatically every Monday and Thursday at 7am UK (after the weekend and midweek games) — no need to ask.</p>`;
   const all=startRows();
@@ -736,9 +753,9 @@ function renderTabs(){
     b.onclick=()=>{ S.div=k; if(k!=='ALL') S.team=null; if(k==='ALL' && S.view==='blocks') S.view='table'; renderAll(); }; t.appendChild(b); }
   $('#updated').innerHTML=`Data to <b style="margin-left:4px;color:var(--ink)">${DATA.updated}</b>`;
   $$('#views button').forEach(b=>{ b.setAttribute('aria-selected', b.dataset.view===S.view); b.onclick=()=>{ S.view=b.dataset.view; if(S.view==='blocks' && S.div==='ALL') S.div='E0'; renderAll(); }; });
-  for(const v of ['start','blocks','week','markets','preview','table','scanner','movers','compare','entry','watch']) $('#v-'+v).classList.toggle('hidden', v!==S.view);
+  for(const v of ['start','blocks','week','markets','preview','gstate','table','scanner','movers','compare','entry','watch']) $('#v-'+v).classList.toggle('hidden', v!==S.view);
   $('#v-week-rank').classList.toggle('hidden', S.view!=='week');
-  $('#teamPanel').classList.toggle('hidden', !(S.view==='blocks'||S.view==='table'||S.view==='watch'||S.view==='scanner'||S.view==='movers'||S.view==='week'||S.view==='start'||S.view==='markets'));
+  $('#teamPanel').classList.toggle('hidden', !(S.view==='blocks'||S.view==='table'||S.view==='watch'||S.view==='scanner'||S.view==='movers'||S.view==='week'||S.view==='start'||S.view==='markets'||S.view==='gstate'));
   const nf=ALLDIVS.reduce((a,d)=>a+DATA.divs[d].scanner.filter(x=>x.flag).length,0); $('#nflag').textContent=nf;
 }
 function curDivs(){ return S.div==='ALL' ? ALLDIVS : [S.div]; }
@@ -904,6 +921,51 @@ function renderMarkets(){
 $$('#mkGroup button').forEach(b=>b.onclick=()=>{ S.mkGroup=b.dataset.g; S.mksort={key:null,dir:-1}; $$('#mkGroup button').forEach(x=>x.setAttribute('aria-pressed',x===b)); renderMarkets(); });
 $('#mkMin').addEventListener('input',renderMarkets);
 
+// ---------- game state (from goal minutes)
+S.gsScope=S.gsScope||'all'; S.gsSort=S.gsSort||{key:'pts_dropped',dir:-1};
+const GS_COLS=[
+  {k:'team',l:'Team',left:true},{k:'games',l:'Games'},
+  {k:'min_lead',l:'Leading',help:'gstime',f:v=>pct(v)},{k:'min_level',l:'Level',help:'gstime',f:v=>pct(v)},{k:'min_trail',l:'Trailing',help:'gstime',f:v=>pct(v)},
+  {k:'led_games',l:'Led (games)'},{k:'pts_dropped',l:'Pts dropped',help:'gsdropped',neg:true},{k:'lead_held',l:'Lead held',help:'gsheld',f:v=>pct(v)},
+  {k:'trailed_games',l:'Trailed (games)'},{k:'trailed_pts',l:'Pts from behind',help:'gsbehind'},{k:'comeback',l:'Comeback',help:'gscomeback',f:v=>pct(v)},
+  {k:'first_ppg',l:'Scored first (pts/gm)',f:v=>fmt(v,2)},{k:'conceded_first_ppg',l:'Conceded first (pts/gm)',f:v=>fmt(v,2)},
+  {k:'late_gf',l:'Goals 76+ for'},{k:'late_ga',l:'Goals 76+ against'},{k:'late_swing',l:'Late swing',help:'gsswing',f:v=>pm(v,0),cls:true},
+  {k:'ht_lead_ppg',l:'Ahead at HT (pts/gm)',adv:true,f:v=>fmt(v,2)},{k:'ht_level_ppg',l:'Level at HT (pts/gm)',adv:true,f:v=>fmt(v,2)},{k:'ht_trail_ppg',l:'Behind at HT (pts/gm)',adv:true,f:v=>fmt(v,2)},{k:'level75_ppg',l:'Level at 75\' (pts/gm)',adv:true,f:v=>fmt(v,2)},
+];
+function gsRows(scope){ const rows=[]; for(const d of curDivs()){ const G=DATA.divs[d].gstate||{}; for(const t of DATA.divs[d].teams){ const g=G[t.team]&&G[t.team][scope]; if(g) rows.push({...g, team:t.team, div:d, pos:t.pos}); } } return rows; }
+function renderGState(){
+  $$('#gsScope button').forEach(b=>{ b.setAttribute('aria-pressed', b.dataset.s===S.gsScope?'true':'false'); b.onclick=()=>{ S.gsScope=b.dataset.s; renderGState(); }; });
+  const rows=gsRows(S.gsScope);
+  const k=S.gsSort.key; rows.sort((a,b)=>{ const va=a[k],vb=b[k]; if(typeof va==='string') return va.localeCompare(vb)*S.gsSort.dir; return ((va??-1e9)-(vb??-1e9))*S.gsSort.dir; });
+  const multi=curDivs().length>1;
+  let h='<thead><tr>'+GS_COLS.map(c=>`<th data-key="${c.k}" class="${c.left?'l':''} ${c.adv?'adv':''} ${S.gsSort.key===c.k?'sorted':''}">${c.help?H(c.l,c.help):c.l}</th>`).join('')+'</tr></thead><tbody>';
+  for(const t of rows) h+=`<tr class="clk" data-team="${esc(t.team)}">`+GS_COLS.map(c=>{ const v=t[c.k]; let txt=c.f?c.f(v):(v??''); if(c.k==='team') txt=`${esc(t.team)} <span class="tsub">(${t.pos})${multi?' '+DATA.divs[t.div].short:''}</span>`; const cl=c.cls?cls(v):(c.neg&&v>0?'neg':''); return `<td class="${c.left?'l':''} ${c.adv?'adv':''} ${cl}">${txt}</td>`; }).join('')+'</tr>';
+  const tbl=$('#gstable'); tbl.innerHTML=h+'</tbody>'; bindHelp(tbl);
+  $$('th[data-key]',tbl).forEach(th=>th.onclick=()=>{ const kk=th.dataset.key; if(S.gsSort.key===kk) S.gsSort.dir*=-1; else {S.gsSort.key=kk; S.gsSort.dir=kk==='team'?1:-1;} renderGState(); });
+  $$('tbody tr',tbl).forEach(tr=>tr.onclick=()=>selectTeam(tr.dataset.team));
+  const cov=rows.reduce((s,r)=>s+r.games,0); $('#gsnote').textContent=`${rows.length} teams · ${S.gsScope==='all'?'all games':S.gsScope+' games only'} · ${cov/2|0} games covered by goal minutes`;
+  // cards
+  const all=gsRows('all'); const card=(title,list,val,sub)=>`<div class="card"><h3>${title}</h3><ol>${list.map(t=>`<li data-team="${esc(t.team)}"><span>${esc(t.team)} <span class="tsub">${DATA.divs[t.div].short} · ${sub(t)}</span></span><b class="${val(t)<0?'neg':val(t)>0?'pos':''}">${pm(val(t),0)}</b></li>`).join('')}</ol></div>`;
+  const dropped=[...all].sort((a,b)=>b.pts_dropped-a.pts_dropped).slice(0,6), behind=[...all].sort((a,b)=>b.trailed_pts-a.trailed_pts).slice(0,6), lateNeg=[...all].sort((a,b)=>a.late_swing-b.late_swing).slice(0,6), latePos=[...all].sort((a,b)=>b.late_swing-a.late_swing).slice(0,6);
+  $('#gsstrip').innerHTML=card('Most points dropped from winning positions', dropped, t=>-t.pts_dropped, t=>`led in ${t.led_games}, held ${Math.round(t.lead_held*100)}%`)+card('Most points from losing positions', behind, t=>t.trailed_pts, t=>`trailed in ${t.trailed_games}, comeback ${Math.round(t.comeback*100)}%`)+card('Losing points late (after 75\')', lateNeg, t=>t.late_swing, t=>`76+ goals ${t.late_gf} for, ${t.late_ga} against`)+card('Winning points late (after 75\')', latePos, t=>t.late_swing, t=>`76+ goals ${t.late_gf} for, ${t.late_ga} against`);
+  $$('#gsstrip li[data-team]').forEach(li=>li.onclick=()=>selectTeam(li.dataset.team));
+}
+function pvGameState(div, hm, aw){
+  const G=DATA.divs[div].gstate||{}; const gh=G[hm], ga=G[aw]; if(!gh||!ga) return '';
+  const row=(lab, f, help)=>{ const a=gh.all&&f(gh.all), b=ga.all&&f(ga.all), av=gh.home&&f(gh.home), bv=ga.away&&f(ga.away); return `<tr><td class="l">${help?H(lab,help):lab}</td><td>${a??'–'}</td><td class="tsub">${av??'–'}</td><td>${b??'–'}</td><td class="tsub">${bv??'–'}</td></tr>`; };
+  return `<h3>Game state <span class="tsub" style="font-weight:400">· from the goal minutes (${gh.all.games} and ${ga.all.games} games covered)</span></h3>
+  <table class="tbl" style="font-size:12px"><thead><tr><th class="l"></th><th>${esc(hm)}</th><th class="tsub">at home</th><th>${esc(aw)}</th><th class="tsub">away</th></tr></thead><tbody>
+  ${row('Time leading / level / trailing', g=>`${Math.round(g.min_lead*100)} / ${Math.round(g.min_level*100)} / ${Math.round(g.min_trail*100)}%`,'gstime')}
+  ${row('Led in (games) → pts dropped', g=>`${g.led_games} → <b class="${g.pts_dropped>0?'neg':''}">${g.pts_dropped}</b>`,'gsdropped')}
+  ${row('Lead held', g=>g.lead_held==null?'–':Math.round(g.lead_held*100)+'%','gsheld')}
+  ${row('Trailed in (games) → pts from behind', g=>`${g.trailed_games} → <b>${g.trailed_pts}</b>`,'gsbehind')}
+  ${row('Comeback (not beaten when behind)', g=>g.comeback==null?'–':Math.round(g.comeback*100)+'%','gscomeback')}
+  ${row('Scored first: games · pts/gm', g=>`${g.first_games} · ${g.first_ppg==null?'–':g.first_ppg.toFixed(2)}`)}
+  ${row('Conceded first: games · pts/gm', g=>`${g.conceded_first_games} · ${g.conceded_first_ppg==null?'–':g.conceded_first_ppg.toFixed(2)}`)}
+  ${row('Goals from 76\' for / against', g=>`${g.late_gf} / ${g.late_ga}`)}
+  ${row('Late swing (pts after 75\')', g=>`<b class="${cls(g.late_swing)}">${pm(g.late_swing,0)}</b>`,'gsswing')}
+  </tbody></table>`;
+}
 // ---------- match preview (SoccerSTATS-style two-team tables)
 S.fix=null;
 function pvFind(id){ for(const d of ALLDIVS){ const f=DATA.divs[d].fixtures.find(x=>x.id===id); if(f) return [d,f]; } return [null,null]; }
@@ -991,6 +1053,7 @@ function renderPreview(){
         ${pvTables(fd,H,A)}
       </div>
     </div>
+    ${pvGameState(fd,H,A)}
     <h3>Goal times</h3>
     <div class="gt4">${pvGoalCol(fd,H,'all')}${pvGoalCol(fd,A,'all')}${pvGoalCol(fd,H,'home')}${pvGoalCol(fd,A,'away')}</div>
   </div>`;
@@ -1202,7 +1265,7 @@ function renderWatch(){
   $$('#wtable tbody tr[data-team]').forEach(tr=>tr.onclick=()=>selectTeam(tr.dataset.team)); bindStars($('#wtable'));
 }
 
-function renderAll(){ renderTabs(); applyMode(); if(S.view==='start') renderStart(); if(S.view==='blocks'){ renderLegend(); renderGrid(); } if(S.view==='week') renderWeek(); if(S.view==='markets') renderMarkets(); if(S.view==='preview') renderPreview(); if(S.view==='table') renderTable(); if(S.view==='scanner') renderScanner(); if(S.view==='movers') renderMovers(); if(S.view==='compare') renderCompare(); if(S.view==='entry') renderEntry(); if(S.view==='watch') renderWatch(); if(!$('#teamPanel').classList.contains('hidden')) renderTeam(); refreshStars(); }
+function renderAll(){ renderTabs(); applyMode(); if(S.view==='start') renderStart(); if(S.view==='blocks'){ renderLegend(); renderGrid(); } if(S.view==='week') renderWeek(); if(S.view==='markets') renderMarkets(); if(S.view==='preview') renderPreview(); if(S.view==='gstate') renderGState(); if(S.view==='table') renderTable(); if(S.view==='scanner') renderScanner(); if(S.view==='movers') renderMovers(); if(S.view==='compare') renderCompare(); if(S.view==='entry') renderEntry(); if(S.view==='watch') renderWatch(); if(!$('#teamPanel').classList.contains('hidden')) renderTeam(); refreshStars(); }
 $$('#colorBy button').forEach(b=>b.onclick=()=>{ S.colorBy=b.dataset.mode; $$('#colorBy button').forEach(x=>x.setAttribute('aria-pressed',x===b)); renderLegend(); renderGrid(); });
 
 // restore light state

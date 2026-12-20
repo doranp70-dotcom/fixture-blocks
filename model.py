@@ -842,6 +842,11 @@ def build_all(refit=False, do_snapshot=True):
         pd.concat(gr).to_csv(OUT / "grid_read.csv", index=False)
     if not results["_grid"]["backtest"].empty:
         results["_grid"]["backtest"].to_csv(OUT / "grid_backtest.csv", index=False)
+    import gamestate
+    gs = gamestate.all_divisions(list(DIVS))
+    results["_gamestate"] = gs
+    if not gs.empty:
+        gs.to_csv(OUT / "game_state.csv", index=False)
     divres = {d: r for d, r in results.items() if not d.startswith("_")}
     pd.concat([r["fixtures"] for r in divres.values()]).to_csv(OUT / "matches.csv", index=False)
     pd.concat([r["team_games"] for r in divres.values()]).to_csv(OUT / "team_games.csv", index=False)
