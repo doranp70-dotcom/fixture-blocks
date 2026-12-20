@@ -815,21 +815,46 @@ def snapshot(results, when=None):
     return when, movers, [p.name for p in prev_dirs] + [when]
 
 
+def add_grid_read(results):
+    """Grid read (gridread.py) for every unplayed fixture, calibrated on this season's played games, merged into week."""
+    import gridread
+    bts = [gridread.backtest(r["fixtures"]) for r in results.values()]
+    bt = pd.concat([b for b in bts if not b.empty]) if any(not b.empty for b in bts) else pd.DataFrame()
+    a, b = gridread.calibrate(bt)
+    for d, r in results.items():
+        g = gridread.grid_for_upcoming(d, r["fixtures"], a, b)
+        r["grid"] = g
+        if not r["week"].empty and not g.empty:
+            cols = ["match_id", "grid_edge", "grid_n", "grid_lean", "grid_common_pts", "grid_venue_pts", "grid_vs_odds", "grid_rank_week"]
+            r["week"] = r["week"].merge(g[cols], on="match_id", how="left")
+            r["week"]["grid_agree"] = np.where(r["week"]["grid_lean"].isin(["Home", "Away"]) & r["week"]["lean"].isin(["Home", "Away"]),
+                                               np.where(r["week"]["grid_lean"] == r["week"]["lean"], "agree", "disagree"), "")
+    results["_grid"] = dict(backtest=bt, summary=gridread.summarise_backtest(bt), a=a, b=b)
+    return results
+
+
 def build_all(refit=False, do_snapshot=True):
     OUT.mkdir(exist_ok=True)
     results = {d: build_division(d, refit) for d in DIVS}
-    pd.concat([r["fixtures"] for r in results.values()]).to_csv(OUT / "matches.csv", index=False)
-    pd.concat([r["team_games"] for r in results.values()]).to_csv(OUT / "team_games.csv", index=False)
-    pd.concat([r["blocks"] for r in results.values()]).to_csv(OUT / "blocks.csv", index=False)
-    pd.concat([r["teams"] for r in results.values()]).to_csv(OUT / "teams.csv", index=False)
-    sc = [r["scanner"] for r in results.values() if not r["scanner"].empty]
+    add_grid_read(results)
+    gr = [r["grid"].drop(columns="grid_detail") for d, r in results.items() if not d.startswith("_") and not r["grid"].empty]
+    if gr:
+        pd.concat(gr).to_csv(OUT / "grid_read.csv", index=False)
+    if not results["_grid"]["backtest"].empty:
+        results["_grid"]["backtest"].to_csv(OUT / "grid_backtest.csv", index=False)
+    divres = {d: r for d, r in results.items() if not d.startswith("_")}
+    pd.concat([r["fixtures"] for r in divres.values()]).to_csv(OUT / "matches.csv", index=False)
+    pd.concat([r["team_games"] for r in divres.values()]).to_csv(OUT / "team_games.csv", index=False)
+    pd.concat([r["blocks"] for r in divres.values()]).to_csv(OUT / "blocks.csv", index=False)
+    pd.concat([r["teams"] for r in divres.values()]).to_csv(OUT / "teams.csv", index=False)
+    sc = [r["scanner"] for r in divres.values() if not r["scanner"].empty]
     if sc:
         pd.concat(sc).to_csv(OUT / "scanner.csv", index=False)
-    wk = [r["week"] for r in results.values() if not r["week"].empty]
+    wk = [r["week"] for r in divres.values() if not r["week"].empty]
     if wk:
         pd.concat(wk).to_csv(OUT / "this_week.csv", index=False)
     if do_snapshot:
-        when, movers, dates = snapshot(results)
+        when, movers, dates = snapshot(divres)
         results["_snapshot"] = dict(when=when, movers=movers, dates=dates)
     return results
 

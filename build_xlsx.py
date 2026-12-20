@@ -558,6 +558,43 @@ def build(results: dict, path: Path):
                     cell.number_format = '+0.0%;-0.0%;0.0%'
             r += 1
         wwk.conditional_formatting.add(f"Z5:Z{r-1}", ColorScaleRule(start_type="num", start_value=-5, start_color="F8696B", mid_type="num", mid_value=0, mid_color="FFFFFF", end_type="num", end_value=5, end_color="63BE7B"))
+
+    # ------------------------------------------------------------------ Grid read (ranked game week)
+    wg = wb.create_sheet("Grid read")
+    gr = pd.concat([r["grid"] for r in results.values() if "grid" in r and not r["grid"].empty]) if any("grid" in r and not r["grid"].empty for r in results.values()) else pd.DataFrame()
+    wg["A1"] = "Grid read - each upcoming round ranked best to worst by what the results grid says"
+    wg["A1"].font = F_TITLE
+    wg["A2"] = ("Grid edge (pts/game, + = home) = 0.6 x common-opponent comparison + 0.4 x venue form (home side's home record v away side's away record) + a small goal-difference term; "
+                "results are measured against the league's average home/away result so home and away games compare, venue-matched pairs count full weight and cross-venue pairs half, "
+                "and both parts are shrunk toward 0 while samples are small. n = common opponents (under 4 = grey, never leans). Grid v odds = how much more the grid likes the home side than the "
+                "match price, after calibrating this season's grid reads against the market (+ = grid warmer on the home side). Rank = position in its round by clearest edge. "
+                "Backtest so far: see the Glossary sheet note - the grid is a read of form, not an edge over the price.")
+    wg["A2"].font = F_NOTE
+    gh = ["League", "Round", "Rank in round", "Kick-off", "Home", "Away", "Grid edge", "Grid lean", "Common opp (n)", "Common opp pts diff", "Common opp GD diff", "Venue form pts diff", "Venue form GD diff", "Home games (H)", "Away games (A)", "Mkt P(H)-P(A)", "Grid v odds"]
+    for i, h in enumerate(gh, 1):
+        c = wg.cell(row=4, column=i, value=h); c.font, c.fill, c.alignment = F_HDR, FILL_HDR, CENTER
+    r = 5
+    if not gr.empty:
+        gr = gr.copy(); gr["_d"] = gr["div"].map(lambda d: list(DIVS).index(d))
+        for _, x in gr.sort_values(["_d", "round", "grid_rank_week"]).iterrows():
+            vals = [league_name[x["div"]], int(x["round"]), int(x.grid_rank_week), x.kickoff.to_pydatetime(), x.home, x.away, x.grid_edge, x.grid_lean if x.grid_n >= 4 else "grey", int(x.grid_n),
+                    x.grid_common_pts, x.grid_common_gd, x.grid_venue_pts, x.grid_venue_gd, int(x.grid_home_games), int(x.grid_away_games), x.grid_mkt_gap, x.grid_vs_odds]
+            for c, v in enumerate(vals, 1):
+                if isinstance(v, float) and pd.isna(v):
+                    v = None
+                cell = wg.cell(row=r, column=c, value=v); cell.font = F_BASE
+                if c == 4:
+                    cell.number_format = DATET
+                elif c in (7, 10, 11, 12, 13, 17):
+                    cell.number_format = PM2
+                elif c == 16:
+                    cell.number_format = '+0.0%;-0.0%;0.0%'
+            r += 1
+        wg.conditional_formatting.add(f"G5:G{r-1}", ColorScaleRule(start_type="num", start_value=-1.5, start_color="F8696B", mid_type="num", mid_value=0, mid_color="FFFFFF", end_type="num", end_value=1.5, end_color="63BE7B"))
+        wg.conditional_formatting.add(f"Q5:Q{r-1}", ColorScaleRule(start_type="num", start_value=-1, start_color="F8696B", mid_type="num", mid_value=0, mid_color="FFFFFF", end_type="num", end_value=1, end_color="63BE7B"))
+    for col, w in zip("ABCDEFGHIJKLMNOPQ", (16, 7, 8, 16, 20, 20, 10, 10, 9, 12, 12, 12, 12, 9, 9, 12, 11)):
+        wg.column_dimensions[col].width = w
+    wg.freeze_panes = "A5"
     for cl, w in zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", [13, 17, 15, 5, 15, 5, 8, 8, 8, 8, 8, 8, 8, 8, 7, 7, 7, 7, 7, 13, 8, 8, 8, 8, 9, 6]):
         wwk.column_dimensions[cl].width = w
     wwk.column_dimensions["AA"].width = 8
@@ -795,6 +832,8 @@ def build(results: dict, path: Path):
         ("Next 4 / Run-in", "Expected points from the next four fixtures (8+ soft, under 5 hard) / average per remaining game."),
         ("Scanner: Bookie says / Model says / Gap / Blend / Value / Stake guide", "The bookmaker's price as a percentage (margin removed); the model's percentage; the difference; halfway between the two; expected return per £1; full-Kelly stake on the blend (most people use a quarter)."),
         ("This week: Tilt", "−5 to +5 (positive = home): luck gap + playing gap + the model's disagreement with the match price, shrunk while samples are small."),
+        ("Grid read: Grid edge", "The results grid as a number, pts/game (positive = home): 60% common-opponent comparison (venue-matched where possible), 40% home-side home record v away-side away record, both against league averages, shrunk while samples are small. n = common opponents; under 4 is grey."),
+        ("Grid read: Grid v odds", "How much more the grid likes the home side than the match price does, same units, after a straight-line calibration of this season's grid reads against the market. A value list, not a form list."),
         ("Blocks", "Each team's fixtures in date order cut into fours. Each block: points won / expected, and the difference."),
     ]
     for i, (a, b) in enumerate(gl, 3):
@@ -817,6 +856,7 @@ def build(results: dict, path: Path):
         ("Matches — the 2,036 fixtures. THE ONLY INPUT SHEET: blue cells on yellow (HG, AG, Home xG, Away xG). Type or paste a result and its xG here and every other sheet recalculates.", F_BASE),
         ("Ratings — the start-of-season strength model: Sky Bet outright odds (Aug 2026), implied probabilities, fitted rating, and the season expected-points benchmark for each team.", F_BASE),
         ("This week — the coming week's fixtures rated on luck (points vs xG) and underlying performance (xG vs the August market): who is playing better than the points say, who worse, and which games those collide in. Rebuilt weekly.", F_BASE),
+        ("Grid read — every upcoming round ranked best to worst by what the Match preview's results grid says (common opponents + venue form), with how far that sits from the match odds. A form read to use alongside the tilt.", F_BASE),
         ("Match markets — data-only probabilities for every fixture in the next 10 days: over/under goals, BTTS, which team scores first, team 2+/3+, clean sheets, handicaps, half-time result, goal in both halves, HT/FT, corners. No odds involved. Tendencies — each team's season-to-date frequencies for the same things.", F_BASE),
         ("Scanner — every live bet365 outright price vs the model's rest-of-season simulation: de-vigged market %, model %, a 50/50 blend, edge, EV, Kelly. Flagged prices first, then by model edge. A shortlist to investigate, not a tip sheet.", F_BASE),
         ("Movers — week-on-week changes in each team's picture (points vs market, luck, rating, model % and live prices). Fills from the second weekly build.", F_BASE),
@@ -851,7 +891,7 @@ def build(results: dict, path: Path):
     wd.sheet_properties.tabColor = "1F3864"
 
     # order sheets
-    order = ["README", "Glossary"] + [DIVS[d]["name"] for d in DIVS] + ["Team", "This week", "Match markets", "Tendencies", "Scanner", "Movers", "What-if", "Charts", "Blocks", "TeamGames", "Matches", "Ratings", "Context", "Helper", "NextGames"]
+    order = ["README", "Glossary"] + [DIVS[d]["name"] for d in DIVS] + ["Team", "This week", "Grid read", "Match markets", "Tendencies", "Scanner", "Movers", "What-if", "Charts", "Blocks", "TeamGames", "Matches", "Ratings", "Context", "Helper", "NextGames"]
     wb._sheets = [wb[n] for n in order]
     wb.active = 1
     wb.calculation.fullCalcOnLoad = True

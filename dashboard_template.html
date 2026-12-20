@@ -343,9 +343,18 @@ table{border-collapse:separate;border-spacing:0;width:100%}
   <div id="v-week" class="hidden">
     <div class="strip" id="wstrip"></div>
     <section class="panel" style="margin-top:14px">
-      <div class="filters"><span class="tsub" id="wnote"></span></div>
+      <div class="filters"><span class="eyebrow">Sort by</span><div class="seg" id="wkSort"><button data-s="tilt" aria-pressed="true">Tilt</button><button data-s="grid" aria-pressed="false">Grid edge</button><button data-s="gvo" aria-pressed="false">Grid v odds</button><button data-s="ko" aria-pressed="false">Kick-off</button></div><span class="tsub" id="wnote"></span></div>
       <div class="scroll dt"><table id="wktable"></table></div>
-      <div class="note"><b>How to read it.</b> Luck = points minus xG-implied points (per game, shrunk toward zero while samples are small); a team on negative luck is <i>playing better than the points say</i>. Perf = xG-implied points minus the August market's expectation, per game. The <b>tilt</b> (−5 to +5, positive = home) adds the luck gap, the performance gap and the current model's disagreement with the match price. Market P uses the published pre-match price when football-data has it (from the Friday before), otherwise the August model. Treat it as a list of games where the underlying numbers and the market disagree, not as a prediction.</div>
+      <div class="note"><b>Grid read.</b> What the Match preview's results grid says, as a number: how each side did against the opponents they have both played (venue-matched where possible, residual to the league's home/away averages), plus the home side's home record against the away side's away record. <b>Grid edge</b> is in points per game, positive = home; <b>n</b> is the number of common opponents (fewer than 4 is greyed and never leans). <b>Grid v odds</b> is how much more the grid likes the home side than the match price does, after calibrating this season's grid reads against the market; positive = the grid is warmer on the home side than the bookmaker. <b>Agree</b> marks where the grid lean and the model tilt point the same way. <span id="gbt"></span></div>
+      <div class="note"><b>How to read the tilt.</b> Luck = points minus xG-implied points (per game, shrunk toward zero while samples are small); a team on negative luck is <i>playing better than the points say</i>. Perf = xG-implied points minus the August market's expectation, per game. The <b>tilt</b> (−5 to +5, positive = home) adds the luck gap, the performance gap and the current model's disagreement with the match price. Market P uses the published pre-match price when football-data has it (from the Friday before), otherwise the August model. Treat it as a list of games where the underlying numbers and the market disagree, not as a prediction.</div>
+    </section>
+  </div>
+
+  <!-- GAME WEEK RANKING (part of This week) -->
+  <div id="v-week-rank" class="hidden">
+    <section class="panel" style="margin-top:14px">
+      <div class="filters"><span class="eyebrow">Game week, ranked by grid read</span><span class="tsub" id="rknote"></span></div>
+      <div id="rkbody"></div>
     </section>
   </div>
 
@@ -584,6 +593,10 @@ const GLOSS={
   pwmkt:{t:'Home win % (bookie)',x:'The bookmakers\' pre-match chance of a home win where football-data has published it (marked ★); otherwise the August model.'},
   pwmodel:{t:'Home win % (model)',x:'Chance of a home win from the current re-rated strengths.'},
   lean:{t:'Lean',x:'Which side the underlying numbers favour relative to the market: Home, Away or Neutral.'},
+  gridedge:{t:'Grid edge',x:'The results grid as a number, in points per game (positive = home). 60% how the two sides did against the opponents both have played (venue-matched where possible), 40% the home side\'s home record against the away side\'s away record, both measured against the league\'s home/away averages and shrunk while the sample is small. n = common opponents; under 4 it is greyed and never leans.'},
+  gridlean:{t:'Grid lean',x:'Home or Away when the grid edge is at least 0.35 points a game either way and there are 4+ common opponents; otherwise Neutral.'},
+  gridvs:{t:'Grid v odds',x:'How much more the grid likes the home side than the match price does, in the same points-per-game units, after a straight-line calibration of this season\'s grid reads against the market. Positive = the grid is warmer on the home side than the bookmaker; negative = the bookmaker is. A value list, not a form list.'},
+  gridagree:{t:'Agree',x:'Whether the grid lean and the model tilt point the same way. Agreement is the stronger signal; disagreement usually means a couple of odd results are steering the grid.'},
   tilt:{t:'Tilt',x:'A −5 to +5 score (positive = home). It adds up: the luck gap (an unlucky side v a lucky one), the playing gap (who is genuinely outperforming expectations) and the model\'s disagreement with the match price. Early in the season it is shrunk toward zero because the samples are small.'},
   block:{t:'Blocks',x:'Each team\'s fixtures in date order, cut into fours. Each block shows points won / expected points and the difference, so you can see where a team pulled ahead or fell behind, and which stretch is coming next.'},
 };
@@ -724,6 +737,7 @@ function renderTabs(){
   $('#updated').innerHTML=`Data to <b style="margin-left:4px;color:var(--ink)">${DATA.updated}</b>`;
   $$('#views button').forEach(b=>{ b.setAttribute('aria-selected', b.dataset.view===S.view); b.onclick=()=>{ S.view=b.dataset.view; if(S.view==='blocks' && S.div==='ALL') S.div='E0'; renderAll(); }; });
   for(const v of ['start','blocks','week','markets','preview','table','scanner','movers','compare','entry','watch']) $('#v-'+v).classList.toggle('hidden', v!==S.view);
+  $('#v-week-rank').classList.toggle('hidden', S.view!=='week');
   $('#teamPanel').classList.toggle('hidden', !(S.view==='blocks'||S.view==='table'||S.view==='watch'||S.view==='scanner'||S.view==='movers'||S.view==='week'||S.view==='start'||S.view==='markets'));
   const nf=ALLDIVS.reduce((a,d)=>a+DATA.divs[d].scanner.filter(x=>x.flag).length,0); $('#nflag').textContent=nf;
 }
@@ -811,14 +825,50 @@ function renderWeek(){
   const unlucky=[...all].sort((a,b)=>a.luckPg-b.luckPg).slice(0,6), lucky=[...all].sort((a,b)=>b.luckPg-a.luckPg).slice(0,6);
   $('#wstrip').innerHTML=card('Playing better than the points say (unlucky — due a bounce)', unlucky, true)+card('Playing worse than the points say (lucky — due a fall)', lucky, false);
   $$('#wstrip li[data-team]').forEach(li=>li.onclick=()=>selectTeam(li.dataset.team));
-  rows.sort((a,b)=>Math.abs(b.tilt)-Math.abs(a.tilt));
+  S.wkSort=S.wkSort||'tilt';
+  $$('#wkSort button').forEach(b=>{ b.setAttribute('aria-pressed', b.dataset.s===S.wkSort?'true':'false'); b.onclick=()=>{ S.wkSort=b.dataset.s; renderWeek(); }; });
+  const gv=(w,k)=>w[k]==null?-1:Math.abs(w[k]);
+  if(S.wkSort==='grid') rows.sort((a,b)=>gv(b,'grid_edge')-gv(a,'grid_edge'));
+  else if(S.wkSort==='gvo') rows.sort((a,b)=>gv(b,'grid_vs_odds')-gv(a,'grid_vs_odds'));
+  else if(S.wkSort==='ko') rows.sort((a,b)=>a.kickoff<b.kickoff?-1:a.kickoff>b.kickoff?1:0);
+  else rows.sort((a,b)=>Math.abs(b.tilt)-Math.abs(a.tilt));
   const bar=v=>{ const w=Math.abs(v)/5*40; return `<span style="display:inline-block;width:84px;height:10px;position:relative;background:var(--line-2);border-radius:2px;vertical-align:middle"><span style="position:absolute;top:0;height:10px;${v>=0?'left:42px':'right:42px'};width:${w}px;background:${v>=0?'var(--pos)':'var(--neg)'};border-radius:2px"></span></span>`; };
-  let h=`<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Home luck','luck')}</th><th>${H('Home playing','perf')}</th><th>${H('Away luck','luck')}</th><th>${H('Away playing','perf')}</th><th class="adv">${H('Home win % (Aug)','pwaug')}</th><th>${H('Home win % (bookie)','pwmkt')}</th><th>${H('Home win % (model)','pwmodel')}</th><th>${H('Lean','lean')}</th><th>${H('Tilt','tilt')}</th></tr></thead><tbody>`;
+  let h=`<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Home luck','luck')}</th><th>${H('Home playing','perf')}</th><th>${H('Away luck','luck')}</th><th>${H('Away playing','perf')}</th><th class="adv">${H('Home win % (Aug)','pwaug')}</th><th>${H('Home win % (bookie)','pwmkt')}</th><th>${H('Home win % (model)','pwmodel')}</th><th>${H('Lean','lean')}</th><th>${H('Tilt','tilt')}</th><th>${H('Grid edge','gridedge')}</th><th>${H('Grid lean','gridlean')}</th><th>${H('Grid v odds','gridvs')}</th><th>${H('Agree','gridagree')}</th></tr></thead><tbody>`;
   for(const w of rows){ h+=`<tr><td class="l">${dfull(w.kickoff)} <span class="tsub">${DATA.divs[w.div].short}</span></td><td class="l"><b class="clk" data-team="${esc(w.home)}">${esc(w.home)}</b> <span class="tsub">(${w.home_pos})</span> v <b class="clk" data-team="${esc(w.away)}">${esc(w.away)}</b> <span class="tsub">(${w.away_pos})</span>${w.home_eu?' <span class="chip eu">EU (H)</span>':''}${w.away_eu?' <span class="chip eu">EU (A)</span>':''}<button class="pvbtn" data-pv="${esc(w.match_id)}" data-div="${w.div}">Preview</button></td>
     <td class="${cls(w.home_luck)}">${pm(w.home_luck,1)}</td><td class="${cls(w.home_perf)}">${pm(w.home_perf,1)}</td><td class="${cls(w.away_luck)}">${pm(w.away_luck,1)}</td><td class="${cls(w.away_perf)}">${pm(w.away_perf,1)}</td>
-    <td class="adv">${pct(w.aug_pH)}</td><td title="${esc(w.mkt_source)}">${pct(w.mkt_pH)}<span class="tsub"> ${w.mkt_source==='Aug model'?'':'★'}</span></td><td>${pct(w.now_pH)}</td><td><b class="${w.lean==='Home'?'pos':w.lean==='Away'?'neg':''}">${w.lean}</b></td><td>${bar(w.tilt)} <span class="tsub">${pm(w.tilt,1)}</span></td></tr>`; }
-  $('#wktable').innerHTML=h+'</tbody>'; bindHelp($('#wktable')); $('#wnote').textContent=`${rows.length} fixtures in the next 8 days across all four divisions, biggest tilt first · ★ = published pre-match price`;
+    <td class="adv">${pct(w.aug_pH)}</td><td title="${esc(w.mkt_source)}">${pct(w.mkt_pH)}<span class="tsub"> ${w.mkt_source==='Aug model'?'':'★'}</span></td><td>${pct(w.now_pH)}</td><td><b class="${w.lean==='Home'?'pos':w.lean==='Away'?'neg':''}">${w.lean}</b></td><td>${bar(w.tilt)} <span class="tsub">${pm(w.tilt,1)}</span></td>${gridCells(w)}</tr>`; }
+  const sortLab={tilt:'biggest tilt first',grid:'clearest grid edge first',gvo:'biggest gap between grid and odds first',ko:'by kick-off'}[S.wkSort];
+  $('#wktable').innerHTML=h+'</tbody>'; bindHelp($('#wktable')); $('#wnote').textContent=`${rows.length} fixtures in the next 8 days across all four divisions, ${sortLab} · ★ = published pre-match price`;
   $$('#wktable .clk[data-team]').forEach(b=>b.onclick=()=>selectTeam(b.dataset.team)); bindPreviewButtons($('#wktable'));
+  const bt=DATA.gridBacktest; if(bt&&bt.bands&&bt.bands.length){ const b4=bt.bands.filter(x=>x.with_lean>0); $('#gbt').innerHTML=`<b>Backtest so far</b> (${bt.n} played games with a price, grid read computed as it stood before each game): `+b4.map(x=>`${esc(x.band)}: grid lean right ${Math.round(x.grid_hit_rate*100)}% of ${x.with_lean} games, the bookmaker's favourite ${Math.round(x.mkt_fav_hit_rate_same*100)}% of the same games`).join('; ')+`. So far the grid is a read of form, not an edge over the price — use it with the tilt, not instead of it.`; } else $('#gbt').textContent='';
+  renderWeekRank();
+}
+function gridCells(w){
+  if(w.grid_edge==null) return '<td class="tsub">–</td><td class="tsub">–</td><td class="tsub">–</td><td></td>';
+  const grey=w.grid_n<4; const lc=w.grid_lean==='Home'?'pos':w.grid_lean==='Away'?'neg':'';
+  return `<td class="${grey?'tsub':cls(w.grid_edge)}">${pm(w.grid_edge,2)}</td><td><b class="${grey?'tsub':lc}">${grey?'grey':w.grid_lean}</b> <span class="tsub">n${w.grid_n}</span></td><td class="${grey||w.grid_vs_odds==null?'tsub':cls(w.grid_vs_odds)}">${w.grid_vs_odds==null?'–':pm(w.grid_vs_odds,2)}</td><td>${w.grid_agree==='agree'?'<b class="pos">✓</b>':w.grid_agree==='disagree'?'<b class="neg">✗</b>':''}</td>`;
+}
+// ---------- game week ranking (grid read for the whole upcoming round of each division)
+function renderWeekRank(){
+  const divs=curDivs(); let out='';
+  for(const d of divs){
+    const D=DATA.divs[d]; const G=D.grid||{}; const wk=D.week||[];
+    const rounds=[...new Set(wk.map(w=>w.round))].sort((a,b)=>a-b); if(!rounds.length){ continue; }
+    for(const rnd of rounds){
+      const fx=D.fixtures.filter(f=>f.round===rnd && f.hg==null && G[f.id]).map(f=>({...f, g:G[f.id], w:wk.find(x=>x.match_id===f.id)}));
+      if(!fx.length) continue;
+      fx.sort((a,b)=>(a.g.grid_rank_week||99)-(b.g.grid_rank_week||99));
+      out+=`<h3 style="font-family:'Barlow Condensed',Arial,sans-serif;font-size:17px;font-weight:600;margin:10px 0 4px">${esc(D.name)} · round ${rnd} <span class="tsub">(${fx.length} fixtures, best to worst by grid edge)</span></h3>
+      <div class="scroll dt"><table><thead><tr><th>#</th><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Grid edge','gridedge')}</th><th>${H('Grid lean','gridlean')}</th><th>Common opp.</th><th>Venue form</th><th>${H('Grid v odds','gridvs')}</th><th>${H('Tilt','tilt')}</th><th>${H('Agree','gridagree')}</th></tr></thead><tbody>`;
+      for(const f of fx){ const g=f.g; const grey=g.grid_n<4; const lc=g.grid_lean==='Home'?'pos':g.grid_lean==='Away'?'neg':''; const w=f.w; const agree=w&&w.grid_agree;
+        out+=`<tr><td><b>${g.grid_rank_week}</b></td><td class="l">${dfull(f.date)}</td><td class="l"><b class="clk" data-team="${esc(f.home)}">${esc(f.home)}</b> v <b class="clk" data-team="${esc(f.away)}">${esc(f.away)}</b><button class="pvbtn" data-pv="${esc(f.id)}" data-div="${d}">Preview</button></td>
+        <td class="${grey?'tsub':cls(g.grid_edge)}">${pm(g.grid_edge,2)}</td><td><b class="${grey?'tsub':lc}">${grey?'grey':g.grid_lean}</b> <span class="tsub">n${g.grid_n}</span></td><td class="${cls(g.grid_common_pts)}">${g.grid_common_pts==null?'–':pm(g.grid_common_pts,2)}</td><td class="${cls(g.grid_venue_pts)}">${pm(g.grid_venue_pts,2)}</td><td class="${grey||g.grid_vs_odds==null?'tsub':cls(g.grid_vs_odds)}">${g.grid_vs_odds==null?'–':pm(g.grid_vs_odds,2)}</td><td>${w?pm(w.tilt,1):'<span class="tsub">–</span>'}</td><td>${agree==='agree'?'<b class="pos">✓</b>':agree==='disagree'?'<b class="neg">✗</b>':''}</td></tr>`; }
+      out+='</tbody></table></div>';
+    }
+  }
+  $('#rkbody').innerHTML=out||'<div class="tsub" style="padding:8px 0">No upcoming round with grid data.</div>';
+  $('#rknote').textContent='One table per division for the round(s) in the next 8 days; # is the rank by clearest grid edge. Common opp. and Venue form are the two halves of the edge, in points per game, positive = home.';
+  bindHelp($('#rkbody')); $$('#rkbody .clk[data-team]').forEach(b=>b.onclick=()=>selectTeam(b.dataset.team)); bindPreviewButtons($('#rkbody'));
 }
 
 // ---------- match markets (data-only)
@@ -874,6 +924,19 @@ function pvGrid(div, H, A){
   }
   return h+'</tbody></table>';
 }
+function pvGridRead(div, id, H, A){
+  const g=(DATA.divs[div].grid||{})[id]; if(!g) return '';
+  const grey=g.grid_n<4; const lc=g.grid_lean==='Home'?'pos':g.grid_lean==='Away'?'neg':'';
+  const side=v=>v>0.05?esc(H):v<-0.05?esc(A):'neither side';
+  let h=`<h3>Grid read <span class="tsub" style="font-weight:400">· what the grid above adds up to</span></h3>
+  <div class="tsub" style="margin-bottom:6px">Grid edge <b class="${grey?'':cls(g.grid_edge)}">${pm(g.grid_edge,2)}</b> pts/game${grey?' (grey — fewer than 4 common opponents)':` → <b class="${lc}">${g.grid_lean}</b>`} · common opponents <b>${g.grid_n}</b>: ${g.grid_common_pts==null?'–':`<b class="${cls(g.grid_common_pts)}">${pm(g.grid_common_pts,2)}</b> pts/game to ${side(g.grid_common_pts)}`} · venue form (${esc(H)} home ${g.grid_home_games} games v ${esc(A)} away ${g.grid_away_games}): <b class="${cls(g.grid_venue_pts)}">${pm(g.grid_venue_pts,2)}</b> to ${side(g.grid_venue_pts)}${g.grid_vs_odds!=null?` · v odds <b class="${cls(g.grid_vs_odds)}">${pm(g.grid_vs_odds,2)}</b> (${g.grid_vs_odds>0.1?'grid warmer on '+esc(H)+' than the price':g.grid_vs_odds<-0.1?'price warmer on '+esc(H)+' than the grid':'grid and price agree'})`:''}${g.grid_rank_week?` · ranked <b>#${g.grid_rank_week}</b> in the round by clearest edge`:''}</div>`;
+  if(g.detail&&g.detail.length){
+    h+=`<table class="tbl" style="font-size:12px"><thead><tr><th class="l">Common opponent</th><th>${esc(H)} (venue)</th><th>${esc(A)} (venue)</th><th>Pts diff</th><th>GD diff</th><th>Weight</th></tr></thead><tbody>`;
+    for(const r of g.detail){ h+=`<tr><td class="l">${esc(r.opp)}</td><td>${r.vh}</td><td>${r.va}</td><td class="${cls(r.d_pts)}">${pm(r.d_pts,2)}</td><td class="${cls(r.d_gd)}">${pm(r.d_gd,2)}</td><td class="tsub">${r.w===1?'full (same venue)':'half'}</td></tr>`; }
+    h+='</tbody></table><div class="tsub" style="margin-top:4px">Pts/GD diff = the home side\'s result against that opponent minus the away side\'s, each measured against the league\'s average home or away result, so a home and an away game can be compared. Positive favours the home side.</div>';
+  }
+  return h;
+}
 function pvLatest(div, team, venue, n=5){
   const rows=pvPlayed(div).filter(f=>venue==='H'?f.home===team:f.away===team).slice(-n).reverse();
   if(!rows.length) return `<div class="tsub" style="padding:6px 0">No ${venue==='H'?'home':'away'} games yet.</div>`;
@@ -921,7 +984,7 @@ function renderPreview(){
   let h=`<div class="pv">
     <div class="hdr"><div><h2>${esc(H)}</h2><div class="tl">${fmtRec(th)}</div></div><div class="ko">${dfull(fx.date)}<br>${esc(D.name)} · round ${fx.round}</div><div class="r"><h2>${esc(A)}</h2><div class="tl">${fmtRec(ta)}</div></div></div>
     <div class="row2">
-      <div><h3>Results grid</h3>${pvGrid(fd,H,A)}</div>
+      <div><h3>Results grid</h3>${pvGrid(fd,H,A)}${pvGridRead(fd,fx.id,H,A)}</div>
       <div>
         <h3>Latest</h3>
         <div class="latest"><div class="col"><h4>${esc(H)}<span>latest at home</span></h4>${pvLatest(fd,H,'H')}</div><div class="col"><h4>${esc(A)}<span>latest away</span></h4>${pvLatest(fd,A,'A')}</div></div>

@@ -4,8 +4,11 @@ Three independent additions Paul asked for. Each is a separate session: clone, r
 branch, QA against `out/fixture_blocks.html` locally (`python build.py`), then merge and republish via the normal refresh.
 Order is Paul's call; (A) is the smallest, (C) the largest.
 
-## (A) Grid read — rank each game week's fixtures from the results grid
-What the Match preview's results grid shows, turned into a number and a ranking.
+## (A) Grid read — rank each game week's fixtures from the results grid — BUILT 20 Dec 2026 (`gridread.py`)
+Shipped: This-week columns + sort (Tilt / Grid edge / Grid v odds / Kick-off), per-division ranked game-week tables, Grid read box with the
+common-opponent breakdown on the Match preview, `Grid read` sheet in the workbook, `out/grid_read.csv` + `out/grid_backtest.csv`.
+Backtest (847 games, as-of): grid lean right 40-45% v the market favourite 42-49% on the same games — a form read, not an edge; shown on the page.
+Original scope for reference:
 - **Score per fixture** from `data/fixtures_<div>.csv` only:
   - *Common-opponent comparison*: for every opponent both sides have played, compare points and goal difference, matching
     venue where possible (home result v home result, away v away; fall back to any venue at half weight). Average per

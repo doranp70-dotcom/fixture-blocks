@@ -90,8 +90,13 @@ def load_goals(div):
 def build(results: dict, path: Path):
     snap = results.get("_snapshot", {})
     mkt = results.get("_markets", {})
+    grid_info = results.get("_grid", {})
     results = {k: v for k, v in results.items() if not k.startswith("_")}
     data = {"updated": datetime.now().strftime("%-d %b %Y"), "snapshot": snap.get("when"), "divs": {}, "history": load_history()}
+    gs = grid_info.get("summary", pd.DataFrame()) if grid_info else pd.DataFrame()
+    data["gridBacktest"] = {"a": clean(grid_info.get("a")), "b": clean(grid_info.get("b")),
+                            "bands": [{k: clean(x[k]) for k in gs.columns} for _, x in gs.iterrows()] if not gs.empty else [],
+                            "n": int(len(grid_info["backtest"])) if grid_info and not grid_info.get("backtest", pd.DataFrame()).empty else 0}
     mv = snap.get("movers") if snap else None
     for d, r in results.items():
         cfg = r["cfg"]
@@ -150,6 +155,11 @@ def build(results: dict, path: Path):
         if not r["week"].empty:
             for _, x in r["week"].iterrows():
                 week.append({k: clean(x[k]) for k in r["week"].columns if k != "div"})
+        grid = {}
+        if "grid" in r and not r["grid"].empty:
+            for _, x in r["grid"].iterrows():
+                grid[x.match_id] = {k: clean(x[k]) for k in r["grid"].columns if k not in ("div", "match_id", "grid_detail", "kickoff", "home", "away")}
+                grid[x.match_id]["detail"] = x.grid_detail
         odds_file = ROOT / "data" / f"odds_{d}.csv"
         aug_date = pd.read_csv(odds_file)["as_of_date"].iloc[0] if odds_file.exists() else ""
         live_file = ROOT / "data" / f"odds_live_{d}.csv"
@@ -167,7 +177,7 @@ def build(results: dict, path: Path):
         data["divs"][d] = {"markets": mrows, "tend": tend, "week": week, "augDate": aug_date, "augBook": "Sky Bet", "liveDate": live_date, "liveBook": "bet365", "name": cfg["name"], "short": cfg["short"], "n": cfg["n"], "relegated": cfg["relegated"],
                            "top": cfg["top"], "topLabel": cfg["top_label"], "games": 2 * (cfg["n"] - 1), "promo": cfg["promo"],
                            "teams": teams, "blocks": blocks, "gamesByTeam": games, "scanner": scanner, "fixtures": fixtures, "movers": movers,
-                           "goals": load_goals(d)}
+                           "goals": load_goals(d), "grid": grid}
     tpl = (ROOT / "dashboard_template.html").read_text()
     html = tpl.replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
     path.write_text(html)
