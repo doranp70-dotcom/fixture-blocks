@@ -907,7 +907,7 @@ function renderMarkets(){
   const grp=MKGROUPS[S.mkGroup]; const minv=(parseFloat($('#mkMin').value)||0)/100;
   let rows=[]; for(const d of curDivs()) for(const m of DATA.divs[d].markets) rows.push({...m, div:d});
   if(S.mksort.key) rows.sort((a,b)=>((a[S.mksort.key]??-1)-(b[S.mksort.key]??-1))*S.mksort.dir);
-  let h='<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th title="the model's expected goals, home–away">Exp. goals</th>'+grp.map(([k,l,t])=>`<th data-key="${k}" class="${S.mksort.key===k?'sorted':''}">${l}</th>`).join('')+'</tr></thead><tbody>';
+  let h='<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th title="expected goals, home v away">Exp. goals</th>'+grp.map(([k,l,t])=>`<th data-key="${k}" class="${S.mksort.key===k?'sorted':''}">${l}</th>`).join('')+'</tr></thead><tbody>';
   for(const m of rows){
     h+=`<tr class="clk" data-id="${m.match_id}"><td class="l">${dfull(m.kickoff)} <span class="tsub">${DATA.divs[m.div].short}</span></td><td class="l"><b>${esc(m.home)}</b> v <b>${esc(m.away)}</b><button class="pvbtn" data-pv="${esc(m.match_id)}" data-div="${m.div}">Preview</button></td><td>${fmt(m.exp_home_goals,1)}–${fmt(m.exp_away_goals,1)}</td>`;
     for(const [k,l,t] of grp){ const v=m[k]; if(t===2){ h+=`<td>${v??''}</td>`; continue; } if(t===1){ h+=`<td>${fmt(v,1)}</td>`; continue; } if(t===3){ h+=`<td class="tsub">${pct(v,0)}</td>`; continue; }
