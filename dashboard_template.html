@@ -737,12 +737,14 @@ const TOUR=[
 ];
 let tourStep=-1;
 function startTour(){ tourStep=0; showTourStep(); }
-function endTour(){ $$('.tour-hl').forEach(e=>e.classList.remove('tour-hl')); $('#tour').style.display='none'; tourStep=-1; }
+function endTour(){ $$('.tour-hl').forEach(e=>e.classList.remove('tour-hl')); $('#tour').style.display='none'; tourStep=-1; S.seenTour=true; saveState(); }
+$('#tour').addEventListener('click',e=>{ if(e.target.id==='tour') endTour(); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape' && tourStep>=0) endTour(); });
 function showTourStep(){ $$('.tour-hl').forEach(e=>e.classList.remove('tour-hl')); const s=TOUR[tourStep]; if(!s){ endTour(); return; } if(s.sel==='#chips' && S.view!=='start'){ S.view='start'; renderAll(); } if(s.sel==='#teamPanel'){ $('#teamPanel').classList.remove('hidden'); if(!S.team) renderTeam(); }
   const el=$(s.sel); if(el){ el.classList.add('tour-hl'); el.scrollIntoView({behavior:'smooth',block:'center'}); }
   const box=$('#tourBox'); box.innerHTML=`<b>${esc(s.t)}</b>${esc(s.x)}<div class="nav"><span class="tsub">${tourStep+1} of ${TOUR.length}</span><span><button class="btn" id="tourSkip">Close</button> <button class="btn primary" id="tourNext">${tourStep===TOUR.length-1?'Done':'Next'}</button></span></div>`;
   $('#tour').style.display='block';
-  setTimeout(()=>{ const r=el?el.getBoundingClientRect():{left:20,bottom:20,top:20}; let y=r.bottom+12; if(y+box.offsetHeight>innerHeight-10) y=Math.max(10,r.top-box.offsetHeight-12); box.style.top=y+'px'; box.style.left=Math.min(Math.max(10,r.left), innerWidth-box.offsetWidth-10)+'px'; },350);
+  const place=()=>{ if(innerWidth<700){ box.style.top='auto'; box.style.bottom='12px'; box.style.left='10px'; box.style.right='10px'; box.style.maxWidth='none'; return; } box.style.bottom='auto'; box.style.right='auto'; box.style.maxWidth=''; const r=el?el.getBoundingClientRect():{left:20,bottom:20,top:20}; let y=r.bottom+12; if(y+box.offsetHeight>innerHeight-10) y=Math.max(10,r.top-box.offsetHeight-12); box.style.top=y+'px'; box.style.left=Math.min(Math.max(10,r.left), innerWidth-box.offsetWidth-10)+'px'; }; place(); setTimeout(place,400); setTimeout(place,900);
   $('#tourSkip').onclick=endTour; $('#tourNext').onclick=()=>{ tourStep++; showTourStep(); };
 }
 $('#tourBtn').onclick=startTour;
@@ -1278,8 +1280,9 @@ try{ const saved=JSON.parse(localStorage.getItem('fb2627')||'{}'); if(saved.div&
 try{ const lw=JSON.parse(localStorage.getItem('fb-watch')||'{}'); Object.assign(WATCH, lw); }catch(e){}
 $$('#colorBy button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.mode===S.colorBy));
 renderStrip(); renderAll();
-if(!S.seenTour) setTimeout(startTour, 800);
-window.addEventListener('beforeunload',()=>{try{localStorage.setItem('fb2627',JSON.stringify({div:S.div,team:S.team,colorBy:S.colorBy,view:S.view,mode:S.mode,seenTour:true}));}catch(e){}});
+if(!S.seenTour && innerWidth>=700) setTimeout(startTour, 800); else if(!S.seenTour){ S.seenTour=true; saveState(); }
+function saveState(){ try{ localStorage.setItem('fb2627',JSON.stringify({div:S.div,team:S.team,colorBy:S.colorBy,view:S.view,mode:S.mode,seenTour:!!S.seenTour})); }catch(e){} }
+window.addEventListener('beforeunload',saveState); window.addEventListener('pagehide',saveState); document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden') saveState(); });
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{ if(S.view==='blocks'){renderLegend();renderGrid();} });
 
 // light up shared storage when the viewer grants it
