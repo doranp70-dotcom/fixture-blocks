@@ -278,7 +278,7 @@ table{border-collapse:separate;border-spacing:0;width:100%}
     <div>
       <div class="eyebrow">England · 2026/27 · blocks of four</div>
       <h1>Fixture Blocks <span>26/27</span></h1>
-      <div class="sub">Every team's season cut into four-game blocks and scored against what the pre-season outright market expected — then re-rated on xG, re-simulated, and priced against the live market.</div>
+      <div class="sub">Every team's season cut into four-game blocks and scored against what the bookmakers expected before the season — then adjusted for the chances each side creates and allows, the rest of the season replayed thousands of times, and compared with today's odds.</div>
     </div>
     <div>
       <div class="eyebrow" style="margin-bottom:6px">Division</div>
@@ -298,12 +298,12 @@ table{border-collapse:separate;border-spacing:0;width:100%}
     <button role="tab" data-view="start" aria-selected="true">Start here</button>
     <button role="tab" data-view="blocks" aria-selected="false">Blocks</button>
     <button role="tab" data-view="week" aria-selected="false">This week</button>
-    <button role="tab" data-view="markets" aria-selected="false">Match markets</button>
+    <button role="tab" data-view="markets" aria-selected="false">Match chances</button>
     <button role="tab" data-view="preview" aria-selected="false">Match preview</button>
     <button role="tab" data-view="gstate" aria-selected="false">Game state</button>
     <button role="tab" data-view="table" aria-selected="false">Season table</button>
-    <button role="tab" data-view="scanner" aria-selected="false">Value scanner<span class="n" id="nflag"></span></button>
-    <button role="tab" data-view="movers" aria-selected="false">Movers</button>
+    <button role="tab" data-view="scanner" aria-selected="false">Odds check<span class="n" id="nflag"></span></button>
+    <button role="tab" data-view="movers" aria-selected="false">What's changed</button>
     <button role="tab" data-view="compare" aria-selected="false">Compare</button>
     <button role="tab" data-view="entry" aria-selected="false">Enter results<span class="n hidden" id="npend"></span></button>
     <button role="tab" data-view="watch" aria-selected="false">Watchlist<span class="n hidden" id="nwatch"></span></button>
@@ -325,9 +325,9 @@ table{border-collapse:separate;border-spacing:0;width:100%}
       <div>
         <span class="eyebrow" style="margin-right:8px">Colour cells by</span>
         <div class="seg" id="colorBy">
-          <button aria-pressed="true" data-mode="vs">Points vs market</button>
-          <button aria-pressed="false" data-mode="perf">Performance (xG vs market)</button>
-          <button aria-pressed="false" data-mode="luck">Luck (pts vs xG)</button>
+          <button aria-pressed="true" data-mode="vs">Points vs expected</button>
+          <button aria-pressed="false" data-mode="perf">Playing (chances vs expected)</button>
+          <button aria-pressed="false" data-mode="luck">Luck (points vs chances)</button>
           <button aria-pressed="false" data-mode="diff">Block difficulty</button>
         </div>
       </div>
@@ -344,10 +344,10 @@ table{border-collapse:separate;border-spacing:0;width:100%}
   <div id="v-week" class="hidden">
     <div class="strip" id="wstrip"></div>
     <section class="panel" style="margin-top:14px">
-      <div class="filters"><span class="eyebrow">Sort by</span><div class="seg" id="wkSort"><button data-s="tilt" aria-pressed="true">Tilt</button><button data-s="grid" aria-pressed="false">Grid edge</button><button data-s="gvo" aria-pressed="false">Grid v odds</button><button data-s="ko" aria-pressed="false">Kick-off</button></div><span class="tsub" id="wnote"></span></div>
+      <div class="filters"><span class="eyebrow">Sort by</span><div class="seg" id="wkSort"><button data-s="tilt" aria-pressed="true">Tilt</button><button data-s="grid" aria-pressed="false">Grid edge</button><button data-s="gvo" aria-pressed="false">Grid v bookies</button><button data-s="ko" aria-pressed="false">Kick-off</button></div><span class="tsub" id="wnote"></span></div>
       <div class="scroll dt"><table id="wktable"></table></div>
-      <div class="note"><b>Grid read.</b> What the Match preview's results grid says, as a number: how each side did against the opponents they have both played (venue-matched where possible, residual to the league's home/away averages), plus the home side's home record against the away side's away record. <b>Grid edge</b> is in points per game, positive = home; <b>n</b> is the number of common opponents (fewer than 4 is greyed and never leans). <b>Grid v odds</b> is how much more the grid likes the home side than the match price does, after calibrating this season's grid reads against the market; positive = the grid is warmer on the home side than the bookmaker. <b>Agree</b> marks where the grid lean and the model tilt point the same way. <span id="gbt"></span></div>
-      <div class="note"><b>How to read the tilt.</b> Luck = points minus xG-implied points (per game, shrunk toward zero while samples are small); a team on negative luck is <i>playing better than the points say</i>. Perf = xG-implied points minus the August market's expectation, per game. The <b>tilt</b> (−5 to +5, positive = home) adds the luck gap, the performance gap and the current model's disagreement with the match price. Market P uses the published pre-match price when football-data has it (from the Friday before), otherwise the August model. Treat it as a list of games where the underlying numbers and the market disagree, not as a prediction.</div>
+      <div class="note"><b>Grid read.</b> What the Match preview's results grid says, as a number: how each side did against the opponents they have both played (venue-matched where possible, residual to the league's home/away averages), plus the home side's home record against the away side's away record. <b>Grid edge</b> is in points per game, positive = home; <b>n</b> is the number of common opponents (fewer than 4 is greyed and never leans). <b>Grid v odds</b> is how much more the grid likes the home side than the match price does, after calibrating this season's grid reads against the bookmakers; positive = the grid is warmer on the home side than the bookmaker. <b>Agree</b> marks where the grid lean and the model tilt point the same way. <span id="gbt"></span></div>
+      <div class="note"><b>How to read the tilt.</b> Luck = points won minus deserved points (per game, shrunk toward zero while samples are small); a team on negative luck is <i>playing better than the points say</i>. Playing = deserved points (from chances) minus the bookmakers' August expectation, per game. The <b>tilt</b> (−5 to +5, positive = home) adds the luck gap, the performance gap and the current model's disagreement with the match price. Bookies' chance uses the published pre-match price when football-data has it (from the Friday before), otherwise the August model. Treat it as a list of games where the underlying numbers and the bookmakers disagree, not as a prediction.</div>
     </section>
   </div>
 
@@ -373,13 +373,13 @@ table{border-collapse:separate;border-spacing:0;width:100%}
   <div id="v-markets" class="hidden">
     <section class="panel">
       <div class="filters">
-        <span class="eyebrow">Market group</span>
-        <div class="seg" id="mkGroup"><button data-g="goals" aria-pressed="true">Goals</button><button data-g="first" aria-pressed="false">First goal</button><button data-g="team" aria-pressed="false">Team goals</button><button data-g="halves" aria-pressed="false">Halves</button><button data-g="htft" aria-pressed="false">HT / FT</button><button data-g="corners" aria-pressed="false">Corners</button><button data-g="handicap" aria-pressed="false">Handicaps</button><button data-g="score" aria-pressed="false">Scorelines</button></div>
+        <span class="eyebrow">What to show</span>
+        <div class="seg" id="mkGroup"><button data-g="goals" aria-pressed="true">Goals</button><button data-g="first" aria-pressed="false">First goal</button><button data-g="team" aria-pressed="false">Team goals</button><button data-g="halves" aria-pressed="false">Halves</button><button data-g="htft" aria-pressed="false">Half-time / full-time</button><button data-g="corners" aria-pressed="false">Corners</button><button data-g="handicap" aria-pressed="false">Winning margins</button><button data-g="score" aria-pressed="false">Scorelines</button></div>
         <label>Highlight ≥ <input type="number" id="mkMin" value="65" min="0" max="100" style="width:64px">%</label>
         <span class="tsub" id="mkcount"></span>
       </div>
       <div class="scroll dt"><table id="mktable"></table></div>
-      <div class="note" id="mknote"><b>Data only — no odds involved.</b> Every number is the model's chance of that outcome, built from the current xG-rerated strengths (goals, handicaps and first goal come straight from the scoreline grid — for the first goal, each side's share of the goals in a given final score is its chance of having scored first, so 0-0 is the only "no goal" case and game state plays no part), the season's split of goals between halves (half-time markets), and each team's corner rates for and against, shrunk toward the league average while samples are small (corners). Click a column to sort — the strongest edges are usually the extremes of a column. Click a fixture for both teams' season tendencies. Season-to-date columns (marked <i>ssn</i>) are raw frequencies, not model numbers, and mean little before 8–10 games.</div>
+      <div class="note" id="mknote"><b>Data only — no odds involved.</b> Every number is the model's chance of that outcome. Goals, winning margins and first goal come from the model's expected scoreline for the game (built from each team's current strength, which is adjusted for the chances they create and allow); the half-time columns use how this season's goals have split between the halves; corners use each team's corner rates for and against, pulled toward the league average while samples are small. Click a column to sort — the extremes of a column are where the model is most confident. Click a fixture for both teams' season habits. Columns marked <i>so far</i> are plain season-to-date counts, not model numbers, and mean little before 8–10 games.</div>
     </section>
   </div>
 
@@ -399,15 +399,15 @@ table{border-collapse:separate;border-spacing:0;width:100%}
   <div id="v-table" class="hidden">
     <section class="panel">
       <div class="filters">
-        <label>Pts vs market ≥ <input type="number" id="fVs" step="0.5" placeholder="any"></label>
-        <label>xG xP vs market ≥ <input type="number" id="fPerf" step="0.5" placeholder="any"></label>
+        <label>Pts vs expected ≥ <input type="number" id="fVs" step="0.5" placeholder="any"></label>
+        <label>xG xP vs expected ≥ <input type="number" id="fPerf" step="0.5" placeholder="any"></label>
         <label>Luck ≤ <input type="number" id="fLuck" step="0.5" placeholder="any"></label>
         <label>Next-4 difficulty <select id="fNext"><option value="">any</option><option value="easy">easy (mkt ≥ 1.7/gm)</option><option value="hard">hard (mkt ≤ 1.2/gm)</option></select></label>
         <label><input type="checkbox" id="fWatch"> watchlist only</label>
         <span class="tsub" id="tcount"></span>
       </div>
       <div class="scroll dt"><table id="ttable"></table></div>
-      <div class="note">Click a column to sort; click a row for the team's breakdown. "All divisions" in the division tabs shows all 92 teams. Luck = points minus xG-implied points (positive = getting more than the shots deserved). z = how many standard deviations points are from market expectation.</div>
+      <div class="note">Click a column to sort; click a row for the team's breakdown. "All divisions" in the division tabs shows all 92 teams. Luck = points won minus deserved points (positive = getting more than the chances deserved). z = how many standard deviations points are from bookmakers' expectation.</div>
     </section>
   </div>
 
@@ -415,13 +415,13 @@ table{border-collapse:separate;border-spacing:0;width:100%}
   <div id="v-scanner" class="hidden">
     <section class="panel">
       <div class="filters">
-        <label>Market <select id="sMarket"><option value="">all</option><option value="title">title</option><option value="promotion">promotion</option><option value="top4">top 4</option><option value="top6">play-off zone (top 6 / top 7)</option><option value="relegation">relegation</option></select></label>
-        <label><input type="checkbox" id="sFlag" checked> flagged only</label>
-        <label>Max price <input type="number" id="sMax" value="50"></label>
+        <label>Outcome <select id="sMarket"><option value="">all</option><option value="title">title</option><option value="promotion">promotion</option><option value="top4">top 4</option><option value="top6">play-off zone (top 6 / top 7)</option><option value="relegation">relegation</option></select></label>
+        <label><input type="checkbox" id="sFlag" checked> only the model's picks</label>
+        <label>Longest odds <input type="number" id="sMax" value="50"></label><span class="tsub">/1</span>
         <span class="tsub" id="scount"></span>
       </div>
       <div class="scroll dt"><table id="stable"></table></div>
-      <div class="note"><b>How to read it.</b> p(market) is the live bet365 price with the overround removed; p(Aug) the same market at the start of the season; p(model) the rest-of-season simulation with current xG-rerated strengths; Blend is 50/50 of model and market. Edge = model − market. A flag means edge ≥ 3 points, model ≥ 3% and price ≤ 50/1. This is a shortlist of prices where the model disagrees with the book — the model can't see injuries, transfers or a manager on the brink, so the Blend column is the more honest number. Not advice.</div>
+      <div class="note"><b>How to read it.</b> <b>Bookie says</b> is bet365's current odds turned into a percentage chance (with the bookmaker's built-in margin taken out); <b>Model says</b> is the model's chance from replaying the rest of the season with each team's current strength; <b>Blend</b> is halfway between the two. <b>Gap</b> = model chance − bookmaker chance; <b>Value</b> is what £1 would return on average if the model is right. A <i>flag</i> means the gap is at least 3 points, the model gives it at least a 3% chance and the odds are 50/1 or shorter. This is a shortlist of places where the model disagrees with the bookmaker — the model can't see injuries, transfers or a manager on the brink, so Blend is the more honest number. Not advice.</div>
     </section>
   </div>
 
@@ -440,7 +440,7 @@ table{border-collapse:separate;border-spacing:0;width:100%}
         <div><select id="cA"></select><div class="kvs" id="cAk"></div></div>
         <div><select id="cB"></select><div class="kvs" id="cBk"></div></div>
       </div>
-      <div class="two"><div class="chart"><h3 id="cTitle">Cumulative points vs market</h3><div id="cchart"></div><div class="lg" id="clg"></div></div><div class="mini"><h3>Block +/- vs market</h3><div id="cbars"></div></div></div>
+      <div class="two"><div class="chart"><h3 id="cTitle">Cumulative points vs expected</h3><div id="cchart"></div><div class="lg" id="clg"></div></div><div class="mini"><h3>Block points vs expected</h3><div id="cbars"></div></div></div>
     </section>
   </div>
 
@@ -477,10 +477,10 @@ table{border-collapse:separate;border-spacing:0;width:100%}
       <div class="chart">
         <h3>Points over the season — won, expected, deserved</h3>
         <div id="chart"></div>
-        <div class="lg"><span><i style="border-color:var(--pts)"></i>Points won</span><span><i style="border-color:var(--mkt)"></i>Expected (market, Aug)</span><span><i style="border-color:var(--xg)"></i>Deserved (xG)</span></div>
+        <div class="lg"><span><i style="border-color:var(--pts)"></i>Points won</span><span><i style="border-color:var(--mkt)"></i>Expected (bookmakers, Aug)</span><span><i style="border-color:var(--xg)"></i>Deserved (xG)</span></div>
       </div>
       <div class="mini">
-        <h3>How the price has moved</h3>
+        <h3>How the odds have moved</h3>
         <div id="pchart"></div>
         <div class="lg" id="plg"></div>
       </div>
@@ -492,8 +492,8 @@ table{border-collapse:separate;border-spacing:0;width:100%}
   </section>
 
   <div class="foot">
-    <p><b>Method.</b> Sky Bet outright odds (title, relegation, top-4 / promotion, 10–14 Aug 2026) and, for the Premier League, Spreadex season points lines (28 Jul) are turned into a strength rating per team in a Dixon-Coles Poisson goals model, fitted so that a 20,000-run simulation of the real fixture list reproduces the market. Each fixture's market expected points = 3 × P(win) + P(draw); that number is frozen for the season. In-season, attack and defence are re-rated on match xG (OddAlerts / Sportmonks, all four divisions) around the August prior, and the rest of the season is simulated 10,000 times from the live table to price every outright market against bet365. Southampton's −4 is applied to the table. Man City's 8/1 relegation price is treated as a points-deduction price and ignored in the fit.</p>
-    <p><b>Blocks</b> follow each team's own kick-off order; a game that moves block is flagged. A block's +/- compares points won with market xP for the games played so far in that block. z is that difference in standard deviations given the variance of those fixtures.</p>
+    <p><b>Method.</b> Sky Bet outright odds (title, relegation, top-4 / promotion, 10–14 Aug 2026) and, for the Premier League, Spreadex season points lines (28 Jul) are turned into a strength rating per team in a Dixon-Coles Poisson goals model, fitted so that a 20,000-run simulation of the real fixture list reproduces the bookmakers. Each fixture's bookmakers expected points = 3 × P(win) + P(draw); that number is frozen for the season. In-season, attack and defence are re-rated on match xG (OddAlerts / Sportmonks, all four divisions) around the August prior, and the rest of the season is simulated 10,000 times from the live table to put a chance on every title, promotion and relegation outcome and compare it with bet365's odds. Southampton's −4 is applied to the table. Man City's 8/1 relegation price is treated as a points-deduction price and ignored in the fit.</p>
+    <p><b>Blocks</b> follow each team's own kick-off order; a game that moves block is flagged. A block's +/- compares points won with the expected points for the games played so far in that block. z is that difference in standard deviations given the variance of those fixtures.</p>
   </div>
 </div>
 <div class="tip" id="tip"></div>
@@ -571,39 +571,42 @@ function applyManual(){
 
 // ---------- glossary / help popovers
 const GLOSS={
-  mktxp:{t:'Expected points',x:'How many points the pre-season betting market thought this team would take from these games. It comes from Sky Bet\'s August title, relegation and promotion odds turned into a strength for each team, then each fixture priced home and away. It is frozen for the season, so it is a fair yardstick.',e:'Arsenal at home to Coventry ≈ 2.2 expected points; away at Man City ≈ 1.0.'},
-  vs:{t:'vs expected',x:'Points actually won minus expected points, over the games played so far. Blue = ahead of what the market expected, red = behind.',e:'+2.3 means 2.3 more points than the market expected from those fixtures.'},
+  mktxp:{t:'Expected points',x:'How many points the bookmakers before the season thought this team would take from these games. It comes from Sky Bet\'s August title, relegation and promotion odds turned into a strength for each team, then each fixture priced home and away. It is frozen for the season, so it is a fair yardstick.',e:'Arsenal at home to Coventry ≈ 2.2 expected points; away at Man City ≈ 1.0.'},
+  vs:{t:'vs expected',x:'Points actually won minus expected points, over the games played so far. Blue = ahead of what the bookmakers expected, red = behind.',e:'+2.3 means 2.3 more points than the bookmakers expected from those fixtures.'},
   xgxp:{t:'Deserved points',x:'The points the team would have got on average if each game had been decided by the chances created (xG) rather than who finished them. Worked out by replaying each match thousands of times from its xG numbers.',e:'A 1-0 win with xG 0.8 v 2.1 is worth about 0.9 deserved points — the win flattered them.'},
-  perf:{t:'Playing (better or worse than expected)',x:'Deserved points minus expected points. This is the cleanest measure of whether a team is genuinely better or worse than the market thought, because it ignores luck.',e:'+1.5 = the underlying performances have been worth 1.5 points more than the market expected.'},
+  perf:{t:'Playing (better or worse than expected)',x:'Deserved points minus expected points. This is the cleanest measure of whether a team is genuinely better or worse than the bookmakers thought, because it ignores luck.',e:'+1.5 = the underlying performances have been worth 1.5 points more than the bookmakers expected.'},
   luck:{t:'Luck',x:'Points won minus deserved points. Positive = getting more than the chances deserved (lucky, and likely to fall back). Negative = unlucky, and likely to bounce. This is what "playing better/worse than the points say" means.',e:'Preston at −5.5 have five and a half fewer points than their chances deserved.'},
   z:{t:'z (how unusual)',x:'How many standard deviations the points are from expectation, given the variance of those particular fixtures. Above 2 or below −2 is rare enough to take seriously; within ±1 is normal noise.'},
-  xg:{t:'xG',x:'Expected goals: the quality of chances created, added up. A penalty ≈ 0.76, a tap-in ≈ 0.9, a shot from 30 yards ≈ 0.03.'},
-  xga:{t:'xGA',x:'Expected goals conceded: the quality of chances allowed.'},
-  finishing:{t:'Finishing',x:'Goals scored minus expected goals on target (xGoT). Positive = the finishing has been better than the shots deserved. Usually fades over time.'},
-  rating:{t:'Strength',x:'The model\'s number for how good a team is: 0 is league average, +0.7 is a title favourite, −0.8 is a likely relegation side. "Aug" is what the market implied; "now" is after re-rating on this season\'s xG.'},
-  clrerate:{t:'Match-market shift',x:'How much the bookmakers\' match odds have moved on this team compared with the August model, added up over the games with published odds. Positive = the match market now rates them higher than in August.'},
-  last4:{t:'Last 4 vs expected',x:'Points minus expected points over the last four games only — current form against the market\'s view.'},
+  xg:{t:'Chances created (xG)',x:'Expected goals: the quality of chances created, added up. A penalty ≈ 0.76, a tap-in ≈ 0.9, a shot from 30 yards ≈ 0.03.'},
+  xga:{t:'Chances allowed (xGA)',x:'Expected goals conceded: the quality of chances allowed.'},
+  finishing:{t:'Finishing',x:'Goals scored minus the goals the shots on target should have produced (xGoT). Positive = the finishing has been better than the shots deserved. Usually fades over time.'},
+  rating:{t:'Strength',x:'The model\'s number for how good a team is: 0 is league average, +0.7 is a title favourite, −0.8 is a likely relegation side. "Aug" is what the bookmakers implied; "now" is after adjusting for the chances created and allowed this season.'},
+  clrerate:{t:'Match-market shift',x:'How much the bookmakers\' match odds have moved on this team compared with the August model, added up over the games with published odds. Positive = the match odds now rates them higher than in August.'},
+  last4:{t:'Last 4 vs expected',x:'Points minus expected points over the last four games only — current form against the bookmakers\' view.'},
   next4:{t:'Next 4 (expected)',x:'Expected points from the next four fixtures. Higher = an easier run; 8+ is soft, under 5 is a hard stretch.'},
   runin:{t:'Run-in',x:'Average expected points per game over all remaining fixtures. Higher = easier remaining schedule.'},
   simpts:{t:'Projected points',x:'Where the model thinks the team finishes: current points plus the rest of the season simulated 10,000 times with the re-rated strengths.'},
-  season:{t:'Season target',x:'Expected points over the whole season from the August market — for the Premier League it matches the Spreadex points lines. Beat it and the team is ahead of the market.'},
-  live:{t:'Price, August → now',x:'The pre-season price (Sky Bet, mid-August) then bet365\'s latest price. Click the team for the full week-by-week history and a date picker.'},
-  rank:{t:'Market rank',x:'Where the August market ranked the team, 1 = strongest.'},
-  price:{t:'Price, August → now',x:'The pre-season price (Sky Bet, mid-August) and bet365\'s current price. Shortened = the market has warmed to the team since August; drifted = it has cooled.'},
+  season:{t:'Season target',x:'Expected points over the whole season from the bookmakers in August — for the Premier League it matches the Spreadex points lines. Beat it and the team is ahead of the bookmakers.'},
+  live:{t:'Odds, August → now',x:'The pre-season odds (Sky Bet, mid-August) then bet365\'s latest odds. Click the team for the full week-by-week history and a date picker.'},
+  rank:{t:'Market rank',x:'Where the bookmakers in August ranked the team, 1 = strongest.'},
+  price:{t:'Odds, August → now',x:'The pre-season odds (Sky Bet, mid-August) and bet365\'s current odds. Shorter now = the bookmakers have warmed to the team since August; longer = they have cooled.'},
   pmkt:{t:'Bookie says',x:'The bookmaker\'s price turned into a percentage chance, with the profit margin removed so all the chances add up properly.'},
   pthen:{t:'Bookie in August',x:'The same market\'s percentage chance at the start of the season.'},
-  move:{t:'Price move',x:'How the bookmaker\'s chance has changed since August, in percentage points. Negative = the price has drifted (got bigger).'},
+  move:{t:'Odds move',x:'How the bookmaker\'s chance has changed since August, in percentage points. Negative = the odds have got longer (less likely in their eyes).'},
   pmodel:{t:'Model says',x:'The model\'s percentage chance from simulating the rest of the season with current strengths. It only knows results and xG — not injuries, transfers or a manager under pressure.'},
   blend:{t:'Blend',x:'Halfway between the model and the bookmaker. A more cautious number than the model alone.'},
   edge:{t:'Gap',x:'Model chance minus bookmaker chance. A big positive gap is a price worth a closer look; a flag means the gap is at least 3 points, the model chance at least 3%, and the price 50/1 or shorter.'},
   ev:{t:'Value',x:'Expected return per £1 staked if the model (or blend) is right. +20% means £1.20 back per £1 on average; anything negative is a bet to avoid.'},
   evblend:{t:'Value (blend)',x:'Expected return per £1 using the blended chance — the more honest number.'},
-  fair:{t:'Fair price',x:'The decimal price at which the bet would break even if the model is right.'},
-  kelly:{t:'Stake guide',x:'Full-Kelly stake as a percentage of bankroll on the blended chance. Most people use a quarter of this. Zero means no bet.'},
+  fair:{t:'Fair odds',x:'The odds (decimal) at which a bet would break even if the model\'s chance is right. If the bookmaker is offering more than this, the model thinks the odds are generous.'},
+  kelly:{t:'Stake guide',x:'A textbook stake size (the Kelly formula) as a percentage of your betting pot, using the blended chance. Most people use a quarter of this. Zero means no bet.'},
   pwaug:{t:'Home win % (Aug)',x:'Chance of a home win from the August strengths.'},
   pwmkt:{t:'Home win % (bookie)',x:'The bookmakers\' pre-match chance of a home win where football-data has published it (marked ★); otherwise the August model.'},
   pwmodel:{t:'Home win % (model)',x:'Chance of a home win from the current re-rated strengths.'},
-  lean:{t:'Lean',x:'Which side the underlying numbers favour relative to the market: Home, Away or Neutral.'},
+  lean:{t:'Lean',x:'Which side the underlying numbers favour relative to the bookmakers: Home, Away or Neutral.'},
+  odds:{t:'Odds',x:'The bookmaker\'s price, written the British way: 5/1 means win £5 for every £1 staked. Shorter odds (like 1/2) mean the bookmaker thinks it is likely; longer odds (like 50/1) mean unlikely. Everywhere on this page the odds are also turned into a percentage chance so you never have to do the sum.'},
+  bookies:{t:'The bookmakers',x:'Wherever the page says expected, bookmakers or Aug, it means what the betting odds implied — Sky Bet\'s pre-season odds for the starting point, bet365\'s current odds for today. The odds are a crowd forecast of how good each team is, which is why they make a fair yardstick.'},
+  chances:{t:'Chances (xG)',x:'Every shot is given a probability of becoming a goal based on where and how it was taken; adding them up gives the chances created (xG) and allowed (xGA). It tells you how a team is playing, before luck decides who actually scored.'},
   gsdropped:{t:'Points dropped',x:'Points let go from games the team led at some point: 3 for every game led, minus the points actually taken from those games.'},
   gsheld:{t:'Lead held',x:'How often a game the team led at some point ended as a win.'},
   gsbehind:{t:'Points from behind',x:'Points taken from games the team trailed at some point.'},
@@ -612,7 +615,7 @@ const GLOSS={
   gstime:{t:'Time in each state',x:'Share of playing time spent leading, level and trailing, on a 90-minute clock (a goal at 90+3 counts as the 90th minute).'},
   gridedge:{t:'Grid edge',x:'The results grid as a number, in points per game (positive = home). 60% how the two sides did against the opponents both have played (venue-matched where possible), 40% the home side\'s home record against the away side\'s away record, both measured against the league\'s home/away averages and shrunk while the sample is small. n = common opponents; under 4 it is greyed and never leans.'},
   gridlean:{t:'Grid lean',x:'Home or Away when the grid edge is at least 0.35 points a game either way and there are 4+ common opponents; otherwise Neutral.'},
-  gridvs:{t:'Grid v odds',x:'How much more the grid likes the home side than the match price does, in the same points-per-game units, after a straight-line calibration of this season\'s grid reads against the market. Positive = the grid is warmer on the home side than the bookmaker; negative = the bookmaker is. A value list, not a form list.'},
+  gridvs:{t:'Grid v odds',x:'How much more the grid likes the home side than the match price does, in the same points-per-game units, after a straight-line calibration of this season\'s grid reads against the bookmakers. Positive = the grid is warmer on the home side than the bookmaker; negative = the bookmaker is. A value list, not a form list.'},
   gridagree:{t:'Agree',x:'Whether the grid lean and the model tilt point the same way. Agreement is the stronger signal; disagreement usually means a couple of odd results are steering the grid.'},
   tilt:{t:'Tilt',x:'A −5 to +5 score (positive = home). It adds up: the luck gap (an unlucky side v a lucky one), the playing gap (who is genuinely outperforming expectations) and the model\'s disagreement with the match price. Early in the season it is shrunk toward zero because the samples are small.'},
   block:{t:'Blocks',x:'Each team\'s fixtures in date order, cut into fours. Each block shows points won / expected points and the difference, so you can see where a team pulled ahead or fell behind, and which stretch is coming next.'},
@@ -627,11 +630,11 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ $('#pop').style.d
 function narrative(t, d, games, blocks){
   const vs=t.ptsWon-t.mktXpPlayed, perf=t.xgXp-t.mktXpPlayed, luck=t.luck;
   const s=[];
-  if(t.played===0) return `<b>${esc(t.team)}</b> haven't played yet. The market expects ${fmt(t.mktXp,0)} points over the season (rank ${t.rank} of ${d.n}).`;
-  s.push(`<b>${esc(t.team)}</b> have <b>${t.pts} points</b> from ${t.played} games${t.deduction?` after a ${Math.abs(t.deduction)}-point deduction`:''}, sitting ${t.pos}${t.pos===1?'st':t.pos===2?'nd':t.pos===3?'rd':'th'}. The market expected about <b>${fmt(t.mktXpPlayed,1)}</b> from those fixtures, so they are <b class="${cls(vs)}">${Math.abs(vs)<0.5?'about level with':vs>0?pm(vs,1)+' ahead of':pm(vs,1)+' behind'}</b> expectations.`);
+  if(t.played===0) return `<b>${esc(t.team)}</b> haven't played yet. The bookmakers expected ${fmt(t.mktXp,0)} points over the season (rank ${t.rank} of ${d.n}).`;
+  s.push(`<b>${esc(t.team)}</b> have <b>${t.pts} points</b> from ${t.played} games${t.deduction?` after a ${Math.abs(t.deduction)}-point deduction`:''}, sitting ${t.pos}${t.pos===1?'st':t.pos===2?'nd':t.pos===3?'rd':'th'}. The bookmakers expected about <b>${fmt(t.mktXpPlayed,1)}</b> from those fixtures, so they are <b class="${cls(vs)}">${Math.abs(vs)<0.5?'about level with':vs>0?pm(vs,1)+' ahead of':pm(vs,1)+' behind'}</b> expectations.`);
   const deserved=t.xgXp;
   if(Math.abs(luck)>=1.5 && Math.abs(perf)<1) s.push(`The chances they have created and allowed say they deserved about <b>${fmt(deserved,1)}</b> points — so this looks ${luck>0?'<b>flattering</b>: the results have been better than the performances, and that usually fades':'<b>unlucky</b>: the performances have been better than the results, which usually corrects itself'}.`);
-  else if(Math.abs(perf)>=1) s.push(`On chances created and allowed they deserved about <b>${fmt(deserved,1)}</b> points, which is ${pm(perf,1)} against the market — they are genuinely playing <b>${perf>0?'better':'worse'}</b> than the market expected${Math.abs(luck)>=1.5?`, and on top of that the results have been ${luck>0?'kind (+'+fmt(luck,1)+' luck)':'unkind ('+pm(luck,1)+' luck)'}`:''}.`);
+  else if(Math.abs(perf)>=1) s.push(`On chances created and allowed they deserved about <b>${fmt(deserved,1)}</b> points, which is ${pm(perf,1)} against the bookmakers — they are genuinely playing <b>${perf>0?'better':'worse'}</b> than the bookmakers expected${Math.abs(luck)>=1.5?`, and on top of that the results have been ${luck>0?'kind (+'+fmt(luck,1)+' luck)':'unkind ('+pm(luck,1)+' luck)'}`:''}.`);
   else s.push(`On chances created and allowed they deserved about <b>${fmt(deserved,1)}</b> points, so the results and performances are telling the same story.`);
   const nb=blocks.find(b=>b.status!=='complete');
   if(nb){ const ease=nb.mktXp/nb.games>=1.75?'a soft one':nb.mktXp/nb.games<=1.15?'a tough one':'an average one'; s.push(`${nb.status==='in progress'?`The current block (${nb.b}) is `:`Their next block (${nb.b}) is `}<b>${ease}</b> — ${fmt(nb.mktXp,1)} expected points from ${nb.games} games, ${nb.home} at home${nb.eu?', with a European fixture in the same week':''}.`); }
@@ -654,7 +657,7 @@ function renderPrices(t, d){
   tb+='</tbody></table>';
   const sentence = mk.map(([k,label])=>{ const a=first[k], b=last[k]; if(a==null&&b==null) return null; return `<b>${label}</b> ${fracJS(a)||'–'} → ${fracJS(b)||'–'}${a&&b?` (${movement(a,b)})`:''}`; }).filter(Boolean).join(' · ');
   $('#prices').innerHTML=`<h3>Price history — ${esc(first.book)} in August, then ${esc(last.book)} at each weekly refresh</h3>
-    <div class="g"><span class="tsub">${sentence}. Percentages are the raw price turned into a chance (bookmaker margin still in). Note the August prices are Sky Bet's and later ones bet365's, so a small difference can be the bookmaker rather than the market.</span>
+    <div class="g"><span class="tsub">${sentence}. Percentages are the raw price turned into a chance (bookmaker margin still in). Note the August prices are Sky Bet's and later ones bet365's, so a small difference can be the bookmaker rather than the bookmakers.</span>
     <label style="font-size:13px;white-space:nowrap">Price as of <input type="date" id="asOf" value="${asOf}" min="${first.date}" max="${last.date}" style="font:inherit;padding:3px 6px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink)"></label></div>
     <div class="scroll">${tb}</div>
     <div class="res">On <b>${esc(at.label)}</b> (${esc(at.book)}): ${mk.map(([k,label])=>`${label} <b>${fracJS(at[k])||'–'}`+'</b>').join(' · ')}.</div>`;
@@ -669,15 +672,15 @@ function renderPlayout(t, d, games, blocks){
   const rows=up.map(g=>`<div class="g"><span>${g.v==='H'?'v':'@'} ${esc(g.opp)} <span class="tsub">${dfmt(g.date)} · expected ${fmt(g.mxp,2)} · win ${pct(g.pW)}</span></span><div class="seg">${['W','D','L'].map(r=>`<button data-g="${g.id}" data-r="${r}" aria-pressed="${PLAY[key][g.id]===r}">${r}</button>`).join('')}<button data-g="${g.id}" data-r="" aria-pressed="${!PLAY[key][g.id]}">?</button></div></div>`).join('');
   const chosen=up.filter(g=>PLAY[key][g.id]); const pts=chosen.reduce((a,g)=>a+(PLAY[key][g.id]==='W'?3:PLAY[key][g.id]==='D'?1:0),0); const exp=chosen.reduce((a,g)=>a+g.mxp,0);
   const allExp=up.reduce((a,g)=>a+g.mxp,0);
-  el.innerHTML=`<h3>Play out the next ${up.length} games</h3><div class="tsub" style="margin-bottom:6px">Tap W / D / L to see what it would do to their standing against the market. The market expects ${fmt(allExp,1)} points from these ${up.length}.</div>${rows}
-    <div class="res">${chosen.length?`If that happens: <b>${pts}</b> points from ${chosen.length} game${chosen.length>1?'s':''} the market priced at <b>${fmt(exp,1)}</b> → <b class="${cls(pts-exp)}">${pm(pts-exp,1)}</b> for the block, and <b class="${cls(t.ptsWon-t.mktXpPlayed+pts-exp)}">${pm(t.ptsWon-t.mktXpPlayed+pts-exp,1)}</b> against the market for the season (${t.pts+pts} points).`:'Pick some results above.'}</div>`;
+  el.innerHTML=`<h3>Play out the next ${up.length} games</h3><div class="tsub" style="margin-bottom:6px">Tap W / D / L to see what it would do to their standing against the bookmakers. The bookmakers expected ${fmt(allExp,1)} points from these ${up.length}.</div>${rows}
+    <div class="res">${chosen.length?`If that happens: <b>${pts}</b> points from ${chosen.length} game${chosen.length>1?'s':''} the bookmakers priced at <b>${fmt(exp,1)}</b> → <b class="${cls(pts-exp)}">${pm(pts-exp,1)}</b> for the block, and <b class="${cls(t.ptsWon-t.mktXpPlayed+pts-exp)}">${pm(t.ptsWon-t.mktXpPlayed+pts-exp,1)}</b> against the bookmakers for the season (${t.pts+pts} points).`:'Pick some results above.'}</div>`;
   $$('button[data-g]',el).forEach(b=>b.onclick=()=>{ if(b.dataset.r) PLAY[key][b.dataset.g]=b.dataset.r; else delete PLAY[key][b.dataset.g]; renderPlayout(t,d,games,blocks); });
 }
 
 // ---------- Start here view
 const CHIPS=[
-  ['ahead','Ahead of the market',t=>t.vs,(t)=>`${pm(t.vs,1)} vs expected — ${t.pts} pts from ${t.played}, market expected ${fmt(t.mktXpPlayed,1)}. ${t.priceTxt}`,false],
-  ['behind','Behind the market',t=>-t.vs,(t)=>`${pm(t.vs,1)} vs expected — ${t.pts} pts from ${t.played}, market expected ${fmt(t.mktXpPlayed,1)}. ${t.priceTxt}`,false],
+  ['ahead','Ahead of the bookmakers',t=>t.vs,(t)=>`${pm(t.vs,1)} vs expected — ${t.pts} pts from ${t.played}, bookmakers expected ${fmt(t.mktXpPlayed,1)}. ${t.priceTxt}`,false],
+  ['behind','Behind the bookmakers',t=>-t.vs,(t)=>`${pm(t.vs,1)} vs expected — ${t.pts} pts from ${t.played}, bookmakers expected ${fmt(t.mktXpPlayed,1)}. ${t.priceTxt}`,false],
   ['unlucky','Playing better than the points say',t=>-t.luck,(t)=>`${pm(t.luck,1)} luck — chances deserved ${fmt(t.xgXp,1)} pts, they have ${t.ptsWon}. Next: ${t.nxt}`,false],
   ['lucky','Playing worse than the points say',t=>t.luck,(t)=>`${pm(t.luck,1)} luck — chances deserved ${fmt(t.xgXp,1)} pts, they have ${t.ptsWon}. Next: ${t.nxt}`,false],
   ['better','Genuinely better than expected',t=>t.perf,(t)=>`${pm(t.perf,1)} playing — deserved ${fmt(t.xgXp,1)} pts v ${fmt(t.mktXpPlayed,1)} expected`,false],
@@ -686,7 +689,7 @@ const CHIPS=[
   ['hard','Hardest next four',t=>-t.next4Mkt,(t)=>`${fmt(t.next4Mkt,1)} expected pts: ${t.next4Fix}`,true],
   ['shortened','Prices shortened most',t=>t.moveMax,(t)=>t.moveTxt,true],
   ['drifted','Prices drifted most',t=>-t.moveMin,(t)=>t.moveTxt,true],
-  ['flags','Scanner flags',t=>t.flagEdge,(t)=>t.flagTxt,true],
+  ['flags','Odds the model likes',t=>t.flagEdge,(t)=>t.flagTxt,true],
 ];
 function startRows(){ const all=[]; for(const d of ALLDIVS){ const D=DATA.divs[d]; for(const t of D.teams){ const nxt=D.gamesByTeam[t.team].find(g=>g.pts==null); const sc=D.scanner.filter(s=>s.team===t.team); const moves=sc.filter(s=>s.move!=null); const mx=moves.length?Math.max(...moves.map(s=>s.move)):null, mn=moves.length?Math.min(...moves.map(s=>s.move)):null; const fl=sc.filter(s=>s.flag).sort((a,b)=>b.edge-a.edge)[0];
   const D2=DATA.divs[d]; const priceTxt = D2.promo ? `Promotion ${t.promoF||'–'} → ${t.livePromoF||'–'}, relegation ${t.releg} → ${t.liveRelegF||'–'}` : `Title ${t.title} → ${t.liveTitleF||'–'}, top 4 ${t.topF||'–'} → ${t.liveTop4F||'–'}, relegation ${t.releg} → ${t.liveRelegF||'–'}`;
@@ -694,9 +697,9 @@ function startRows(){ const all=[]; for(const d of ALLDIVS){ const D=DATA.divs[d
     moveTxt: moves.length?moves.sort((a,b)=>Math.abs(b.move)-Math.abs(a.move)).slice(0,2).map(s=>`${MK_LABEL[s.market]} <b>${s.augFrac||'–'} → ${s.frac}</b> (${s.augFrac?movement(1/(s.pThen||1),1/(s.pMkt||1))+', ':''}${ppt(s.move)} in chance)`).join(' · '):'', flagEdge: fl?fl.edge:null, flagTxt: fl?`${MK_LABEL[fl.market]} <b>${fl.augFrac||'–'} → ${fl.frac}</b>: bookie ${pct(fl.pMkt,0)}, model ${pct(fl.pModel,0)} (${ppt(fl.edge)})`:''}); } } return all; }
 function renderStart(){
   const n=Object.values(DATA.divs).reduce((a,d)=>a+d.teams.reduce((x,t)=>x+t.played,0),0)/2;
-  $('#intro').innerHTML=`<p><b>What this is.</b> Every team in the Premier League, Championship, League One and League Two, with its season cut into blocks of four games. For each block you see the points the team <b>won</b>, the points the betting market <b>expected</b> before the season, and the points the team <b>deserved</b> on the chances it created. Blue means ahead of expectations, red behind.</p>
-    <p><b>How to use it.</b> Pick a division at the top. <b>Blocks</b> is the main grid — click any team for its full story. <b>This week</b> rates the coming fixtures and ranks each game week by the results grid. <b>Game state</b> shows what every team does when leading, level and trailing. <b>Match markets</b> gives the model’s chance of over 2.5, BTTS, which team scores first, team 2+, half-time result, goals in both halves, corners and handicaps for every game in the next 10 days — from the data only, no odds. <b>Value scanner</b> shows where the model and the bookmaker disagree. Use the <b>?</b> next to any word for a plain explanation, and switch <b>Simple / Everything</b> to hide or show the technical columns.</p>
-    <p><b>Prices.</b> Every price is shown as <b>August → now</b> (Sky Bet pre-season, then bet365 at each weekly refresh). Click a team for its full price history with a date picker.</p>
+  $('#intro').innerHTML=`<p><b>What this is.</b> Every team in the Premier League, Championship, League One and League Two, with its season cut into blocks of four games. For each block you see the points the team <b>won</b>, the points the bookmakers <b>expected</b> before the season, and the points the team <b>deserved</b> on the chances it created. Blue means ahead of expectations, red behind.</p>
+    <p><b>How to use it.</b> Pick a division at the top. <b>Blocks</b> is the main grid — click any team for its full story. <b>This week</b> rates the coming fixtures and ranks each game week by the results grid. <b>Game state</b> shows what every team does when leading, level and trailing. <b>Match chances</b> gives the model’s chance of things happening in each game in the next 10 days — three or more goals, both teams scoring, who scores first, a team scoring twice, the half-time result, corners and winning margins — from the data only, no odds. <b>Odds check</b> shows where the model and the bookmaker disagree about the title, promotion and relegation. <b>What's changed</b> is the week-on-week movement. Use the <b>?</b> next to any word for a plain explanation, and switch <b>Simple / Everything</b> to hide or show the technical columns.</p>
+    <p><b>Odds.</b> Every set of odds is shown as <b>August → now</b> (Sky Bet before the season, then bet365 at each refresh), and always with the percentage chance it implies next to it. Click a team for its full odds history with a date picker.</p>
     <p class="tsub">Data to ${DATA.updated} · ${n} games played across the four divisions · updates itself automatically every Monday and Thursday at 7am UK (after the weekend and midweek games) — no need to ask.</p>`;
   const all=startRows();
   $('#chips').innerHTML=CHIPS.map(([k,l])=>`<button data-chip="${k}" aria-pressed="${S.chip===k}">${l}</button>`).join('');
@@ -712,7 +715,7 @@ function renderStart(){
     if(!ts.length) continue; const a=[...ts].sort((x,y)=>y.vs-x.vs)[0], b=[...ts].sort((x,y)=>x.vs-y.vs)[0], u=[...ts].sort((x,y)=>x.luck-y.luck)[0], lk=[...ts].sort((x,y)=>y.luck-x.luck)[0];
     const fl=D.scanner.filter(s=>s.flag).sort((x,y)=>y.edge-x.edge)[0];
     st.push(`<div class="story"><h3>${D.name}</h3>
-      <p><span class="who" data-team="${esc(a.team)}">${esc(a.team)}</span> are the big over-achievers: ${a.pts} points where the market expected ${fmt(a.mktXpPlayed,1)} (${pm(a.vs,1)})${a.luck>1.5?`, though ${fmt(a.luck,1)} of that looks like luck`:a.perf>1?`, and the performances back it up (deserved ${fmt(a.xgXp,1)})`:''}.</p>
+      <p><span class="who" data-team="${esc(a.team)}">${esc(a.team)}</span> are the big over-achievers: ${a.pts} points where the bookmakers expected ${fmt(a.mktXpPlayed,1)} (${pm(a.vs,1)})${a.luck>1.5?`, though ${fmt(a.luck,1)} of that looks like luck`:a.perf>1?`, and the performances back it up (deserved ${fmt(a.xgXp,1)})`:''}.</p>
       <p><span class="who" data-team="${esc(b.team)}">${esc(b.team)}</span> are furthest behind: ${b.pts} points against ${fmt(b.mktXpPlayed,1)} expected (${pm(b.vs,1)})${b.luck<-1.5?`, but they deserved about ${fmt(b.xgXp,1)} — unlucky rather than bad`:b.perf<-1?`, and the chances say it is deserved`:''}.</p>
       <p>Most unlucky: <span class="who" data-team="${esc(u.team)}">${esc(u.team)}</span> (${pm(u.luck,1)}). Riding their luck: <span class="who" data-team="${esc(lk.team)}">${esc(lk.team)}</span> (${pm(lk.luck,1)}).</p>
       ${fl?`<p>Scanner: <span class="who" data-team="${esc(fl.team)}">${esc(fl.team)}</span> ${MK_LABEL[fl.market].toLowerCase()} at <b>${fl.frac}</b> — bookie ${pct(fl.pMkt,0)}, model ${pct(fl.pModel,0)}.</p>`:''}</div>`); }
@@ -727,9 +730,9 @@ $$('#modeSeg button').forEach(b=>b.onclick=()=>{ S.mode=b.dataset.mode; applyMod
 // ---------- guided tour
 const TOUR=[
   {sel:'#tabs',t:'Pick a division',x:'Premier League, Championship, League One, League Two — or all four together for the tables.'},
-  {sel:'#views',t:'The views',x:'Start here gives you the stories and quick finders. Blocks is the main grid. This week rates the coming fixtures. Match markets gives data-only chances for goals, first goal, halves, corners and handicaps. Value scanner compares the model with bet365. Enter results lets you type in a score before the next refresh.'},
-  {sel:'#modeSeg',t:'Simple or Everything',x:'Simple hides the technical columns. Switch to Everything when you want z-scores, blends, Kelly stakes and the rest. Every ? explains a term.'},
-  {sel:'#chips',t:'Quick finders',x:'One tap lists the teams ahead of or behind the market, the unlucky and the lucky, the easy and hard run-ins, and where prices have moved.'},
+  {sel:'#views',t:'The views',x:'Start here gives you the stories and quick finders. Blocks is the main grid. This week rates the coming fixtures. Match chances gives data-only chances for goals, first goal, halves, corners and winning margins. Odds check compares the model with bet365. Game state shows what teams do when ahead or behind. Enter results lets you type in a score before the next refresh.'},
+  {sel:'#modeSeg',t:'Simple or Everything',x:'Simple hides the technical columns. Switch to Everything when you want the technical columns — how unusual a result is, blended chances, stake sizes and the rest. Every ? explains a term.'},
+  {sel:'#chips',t:'Quick finders',x:'One tap lists the teams ahead of or behind the bookmakers, the unlucky and the lucky, the easy and hard run-ins, and where prices have moved.'},
   {sel:'#teamPanel',t:'The team page',x:'Click any team anywhere and this fills in: a plain-English summary, the blocks, a play-out-the-next-games tool, notes you can save, the cumulative chart and every game.'},
 ];
 let tourStep=-1;
@@ -743,7 +746,7 @@ function showTourStep(){ $$('.tour-hl').forEach(e=>e.classList.remove('tour-hl')
   $('#tourSkip').onclick=endTour; $('#tourNext').onclick=()=>{ tourStep++; showTourStep(); };
 }
 $('#tourBtn').onclick=startTour;
-$('#glossBtn').onclick=e=>{ e.stopPropagation(); const p=$('#pop'); p.innerHTML='<b>The words, in one place</b>'+Object.entries(GLOSS).filter(([k])=>['mktxp','vs','xgxp','perf','luck','next4','simpts','edge','tilt','block'].includes(k)).map(([k,g])=>`<div style="margin:6px 0"><b style="font-size:14px;display:inline">${esc(g.t)}.</b> ${esc(g.x)}</div>`).join(''); p.style.maxWidth='520px'; p.style.maxHeight='70vh'; p.style.overflowY='auto'; p.style.display='block'; p.style.left='50%'; p.style.transform='translateX(-50%)'; p.style.top='80px'; setTimeout(()=>{ const reset=()=>{ p.style.transform=''; p.style.maxWidth=''; p.style.maxHeight=''; p.style.overflowY=''; document.removeEventListener('click',reset); }; document.addEventListener('click',reset,{once:true}); },0); };
+$('#glossBtn').onclick=e=>{ e.stopPropagation(); const p=$('#pop'); p.innerHTML='<b>The words, in one place</b>'+Object.entries(GLOSS).filter(([k])=>['bookies','odds','chances','mktxp','vs','xgxp','perf','luck','next4','simpts','edge','tilt','gridedge','gsdropped','block'].includes(k)).map(([k,g])=>`<div style="margin:6px 0"><b style="font-size:14px;display:inline">${esc(g.t)}.</b> ${esc(g.x)}</div>`).join(''); p.style.maxWidth='520px'; p.style.maxHeight='70vh'; p.style.overflowY='auto'; p.style.display='block'; p.style.left='50%'; p.style.transform='translateX(-50%)'; p.style.top='80px'; setTimeout(()=>{ const reset=()=>{ p.style.transform=''; p.style.maxWidth=''; p.style.maxHeight=''; p.style.overflowY=''; document.removeEventListener('click',reset); }; document.addEventListener('click',reset,{once:true}); },0); };
 
 // ---------- header / nav
 function renderTabs(){
@@ -773,7 +776,7 @@ function renderStrip(){
   let h=card('Most ahead of expectations', top('ptsVsMkt',5), v=>pm(v,1)) + card('Most behind expectations', top('ptsVsMkt',5,true), v=>pm(v,1))
     + card('Playing better than the points say', [...played].map(t=>({...t,v:-t.luck})).sort((a,b)=>b.v-a.v).slice(0,5), v=>pm(-v,1)+' luck')
     + card('Easiest next four games', all.filter(t=>t.remGames>=4).map(t=>({...t,v:t.next4Mkt})).sort((a,b)=>b.v-a.v).slice(0,5), v=>fmt(v,1))
-    + `<div class="card"><h3>Scanner flags</h3><ol>${flags.slice(0,5).map(f=>`<li data-team="${esc(f.team)}"><span>${esc(f.team)} <span class="tsub">${DATA.divs[f.div].short} · ${MK_LABEL[f.market]} ${f.frac}</span></span><b class="pos">${ppt(f.v)}</b></li>`).join('')||'<li><span class="tsub">none</span></li>'}</ol></div>`;
+    + `<div class="card"><h3>Odds the model likes</h3><ol>${flags.slice(0,5).map(f=>`<li data-team="${esc(f.team)}"><span>${esc(f.team)} <span class="tsub">${DATA.divs[f.div].short} · ${MK_LABEL[f.market]} ${f.frac}</span></span><b class="pos">${ppt(f.v)}</b></li>`).join('')||'<li><span class="tsub">none</span></li>'}</ol></div>`;
   $('#strip').innerHTML=h;
   $$('#strip li[data-team]').forEach(li=>li.onclick=()=>selectTeam(li.dataset.team));
 }
@@ -782,10 +785,10 @@ function renderStrip(){
 function renderLegend(){
   const l=$('#legend');
   const div=(a,b)=>`<span><i class="sw" style="background:${divFill(-4,4)}"></i>${a}</span><span><i class="sw" style="background:var(--mid)"></i>Level</span><span><i class="sw" style="background:${divFill(4,4)}"></i>${b}</span>`;
-  if(S.colorBy==='vs') l.innerHTML=div('Behind market','Ahead of market')+`<span><i class="sw" style="background:var(--surface-2)"></i>Not started (shows Mkt xP)</span>`;
-  else if(S.colorBy==='perf') l.innerHTML=div('Playing worse than market','Playing better than market')+'<span class="tsub">xG xP − Mkt xP</span>';
-  else if(S.colorBy==='luck') l.innerHTML=div('Unlucky (pts < xG xP)','Lucky (pts > xG xP)');
-  else l.innerHTML=`<span><i class="sw" style="background:${diffFill(1.7)}"></i>Easy block</span><span><i class="sw" style="background:${diffFill(1.3)}"></i></span><span><i class="sw" style="background:${diffFill(0.9)}"></i>Hard block</span><span style="color:var(--ink-3)">by market xP per game</span>`;
+  if(S.colorBy==='vs') l.innerHTML=div('Behind expectations','Ahead of expectations')+`<span><i class="sw" style="background:var(--surface-2)"></i>Not started (shows expected points)</span>`;
+  else if(S.colorBy==='perf') l.innerHTML=div('Playing worse than expected','Playing better than expected')+'<span class="tsub">deserved points − expected points</span>';
+  else if(S.colorBy==='luck') l.innerHTML=div('Unlucky (points below deserved)','Lucky (points above deserved)');
+  else l.innerHTML=`<span><i class="sw" style="background:${diffFill(1.7)}"></i>Easy block</span><span><i class="sw" style="background:${diffFill(1.3)}"></i></span><span><i class="sw" style="background:${diffFill(0.9)}"></i>Hard block</span><span style="color:var(--ink-3)">by expected points per game</span>`;
 }
 function starBtn(team){ const w=WATCH[slug(team)]; return `<button class="star ${w&&w.star?'on':''}" data-star="${esc(team)}" title="watchlist" aria-label="toggle watchlist">★</button>`; }
 function bindStars(root){ $$('button[data-star]', root).forEach(b=>b.onclick=e=>{ e.stopPropagation(); toggleStar(b.dataset.star); }); }
@@ -795,9 +798,9 @@ function renderGrid(){
   if(S.sort.key){ const k=S.sort.key; rows.sort((a,b)=>{ const va=k==='rank'?a.t.rank:k==='pts'?a.t.pts:k==='p'?a.t.played:k==='mktp'?a.t.mktXpPlayed:k==='xgxp'?a.t.xgXp:k==='vs'?a.vs:k==='perf'?a.perf:k==='luck'?a.t.luck:k==='xg'?a.t.xg:k==='xga'?a.t.xga:k==='mkt'?a.t.mktXp:k==='pos'?a.t.pos:k.startsWith('b')?(a.blocks[+k.slice(1)]?a.blocks[+k.slice(1)].mktXp:0):0;
     const vb=k==='rank'?b.t.rank:k==='pts'?b.t.pts:k==='p'?b.t.played:k==='mktp'?b.t.mktXpPlayed:k==='xgxp'?b.t.xgXp:k==='vs'?b.vs:k==='perf'?b.perf:k==='luck'?b.t.luck:k==='xg'?b.t.xg:k==='xga'?b.t.xga:k==='mkt'?b.t.mktXp:k==='pos'?b.t.pos:k.startsWith('b')?(b.blocks[+k.slice(1)]?b.blocks[+k.slice(1)].mktXp:0):0; return (va-vb)*S.sort.dir; }); }
   const th=(label,key,extra='')=>`<th data-key="${key}" class="${S.sort.key===key?'sorted':''}${S.sort.key===key&&S.sort.dir>0?' asc':''} ${extra}">${label}</th>`;
-  let h='<thead><tr>'+th('Team <span class="tsub">(market order)</span>','rank','tm');
+  let h='<thead><tr>'+th('Team <span class="tsub">(bookies\' pre-season order)</span>','rank','tm');
   for(let b=1;b<=nb;b++) h+=th(b===1?H('Block 1','block'):`Block ${b}`,'b'+(b-1));
-  h+=th('Pos','pos','sep')+th('Played','p')+th('Pts','pts')+th(H('Expected','mktxp'),'mktp')+th(H('vs expected','vs'),'vs')+th(H('Deserved','xgxp'),'xgxp','adv')+th(H('Playing','perf'),'perf','adv')+th(H('Luck','luck'),'luck')+th(H('xG','xg'),'xg','adv')+th(H('xGA','xga'),'xga','adv')+th(H('Season target','season'),'mkt','adv')+'</tr></thead><tbody>';
+  h+=th('Pos','pos','sep')+th('Played','p')+th('Pts','pts')+th(H('Expected','mktxp'),'mktp')+th(H('vs expected','vs'),'vs')+th(H('Deserved','xgxp'),'xgxp','adv')+th(H('Playing','perf'),'perf','adv')+th(H('Luck','luck'),'luck')+th(H('Chances for (xG)','xg'),'xg','adv')+th(H('Chances against (xGA)','xga'),'xga','adv')+th(H('Season target','season'),'mkt','adv')+'</tr></thead><tbody>';
   for(const {t,blocks,vs,perf} of rows){
     h+=`<tr data-team="${esc(t.team)}" tabindex="0" class="${t.team===S.team?'sel':''}"><td class="tm">${starBtn(t.team)}<span class="rk">${t.rank}</span><span class="tn">${esc(t.team)}</span> <span class="tsub">${t.title} · ${t.releg}</span>${t.europe?` <span class="chip eu" title="${esc(t.europe)}">EU</span>`:''}${t.deduction?` <span class="chip warn">−${Math.abs(t.deduction)}</span>`:''}</td>`;
     for(let b=0;b<nb;b++){ const k=blocks[b]; if(!k){h+='<td></td>';continue;}
@@ -823,12 +826,12 @@ function renderGrid(){
     tr.onclick=go; tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};
     $$('td[data-b]',tr).forEach(td=>{
       td.onmousemove=e=>{ const k=d.blocks[tr.dataset.team][+td.dataset.b]; const g=d.gamesByTeam[tr.dataset.team].filter(x=>x.b===k.b);
-        showTip(e, `<b>${esc(tr.dataset.team)} · Block ${k.b}</b><br>${g.map(x=>`${x.v==='H'?'v':'@'} ${esc(x.opp)} ${x.pts!=null?x.gf+'-'+x.ga:''}${x.eu?' <span style="opacity:.7">EU wk</span>':''}`).join('<br>')}<br><span style="opacity:.8">Mkt xP ${fmt(k.mktXp)} · ${k.played?`Pts ${k.pts} (${pm(k.pts-k.mktXpPlayed)}) · xG xP ${fmt(k.xgXp)} · z ${pm(k.z,1)}`:dfmt(k.start)+' – '+dfmt(k.end)+(k.nowXp?` · now-model xP ${fmt(k.nowXp,1)}`:'')}</span>`); };
+        showTip(e, `<b>${esc(tr.dataset.team)} · Block ${k.b}</b><br>${g.map(x=>`${x.v==='H'?'v':'@'} ${esc(x.opp)} ${x.pts!=null?x.gf+'-'+x.ga:''}${x.eu?' <span style="opacity:.7">EU wk</span>':''}`).join('<br>')}<br><span style="opacity:.8">Expected ${fmt(k.mktXp)} · ${k.played?`Pts ${k.pts} (${pm(k.pts-k.mktXpPlayed)}) · xG xP ${fmt(k.xgXp)} · z ${pm(k.z,1)}`:dfmt(k.start)+' – '+dfmt(k.end)+(k.nowXp?` · now-model xP ${fmt(k.nowXp,1)}`:'')}</span>`); };
       td.onmouseleave=hideTip;
     });
   });
   bindHelp(tbl);
-  $('#gridnote').innerHTML=`Each cell: <b>points won / expected points</b> for the games played in that block, and the difference (or whichever measure you chose to colour by). Blocks not started yet show the expected points for the whole block, how many games and how many at home. ·EU = a European fixture within three days of a game in the block. * = points deduction applied. Click a row for the team's full breakdown; click a column header to sort. ${d.name}: ${d.n} teams, ${d.games} games each, ${d.relegated} relegated, ${d.topLabel.toLowerCase()} shown in the market.`;
+  $('#gridnote').innerHTML=`Each cell: <b>points won / expected points</b> for the games played in that block, and the difference (or whichever measure you chose to colour by). Blocks not started yet show the expected points for the whole block, how many games and how many at home. ·EU = a European fixture within three days of a game in the block. * = points deduction applied. Click a row for the team's full breakdown; click a column header to sort. ${d.name}: ${d.n} teams, ${d.games} games each, ${d.relegated} relegated, ${d.topLabel.toLowerCase()} shown in the bookmakers.`;
 }
 function showTip(e, html){ const t=$('#tip'); t.innerHTML=html; t.style.display='block'; const w=t.offsetWidth, x=e.clientX+14, y=e.clientY+14; t.style.left=Math.min(x, innerWidth-w-8)+'px'; t.style.top=(y+t.offsetHeight>innerHeight? e.clientY-t.offsetHeight-8 : y)+'px'; }
 function hideTip(){ $('#tip').style.display='none'; }
@@ -850,7 +853,7 @@ function renderWeek(){
   else if(S.wkSort==='ko') rows.sort((a,b)=>a.kickoff<b.kickoff?-1:a.kickoff>b.kickoff?1:0);
   else rows.sort((a,b)=>Math.abs(b.tilt)-Math.abs(a.tilt));
   const bar=v=>{ const w=Math.abs(v)/5*40; return `<span style="display:inline-block;width:84px;height:10px;position:relative;background:var(--line-2);border-radius:2px;vertical-align:middle"><span style="position:absolute;top:0;height:10px;${v>=0?'left:42px':'right:42px'};width:${w}px;background:${v>=0?'var(--pos)':'var(--neg)'};border-radius:2px"></span></span>`; };
-  let h=`<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Home luck','luck')}</th><th>${H('Home playing','perf')}</th><th>${H('Away luck','luck')}</th><th>${H('Away playing','perf')}</th><th class="adv">${H('Home win % (Aug)','pwaug')}</th><th>${H('Home win % (bookie)','pwmkt')}</th><th>${H('Home win % (model)','pwmodel')}</th><th>${H('Lean','lean')}</th><th>${H('Tilt','tilt')}</th><th>${H('Grid edge','gridedge')}</th><th>${H('Grid lean','gridlean')}</th><th>${H('Grid v odds','gridvs')}</th><th>${H('Agree','gridagree')}</th></tr></thead><tbody>`;
+  let h=`<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Home luck','luck')}</th><th>${H('Home playing','perf')}</th><th>${H('Away luck','luck')}</th><th>${H('Away playing','perf')}</th><th class="adv">${H('Home win % (Aug)','pwaug')}</th><th>${H('Home win % (bookie)','pwmkt')}</th><th>${H('Home win % (model)','pwmodel')}</th><th>${H('Numbers favour','lean')}</th><th>${H('Tilt','tilt')}</th><th>${H('Grid edge','gridedge')}</th><th>${H('Grid favours','gridlean')}</th><th>${H('Grid v bookies','gridvs')}</th><th>${H('Agree','gridagree')}</th></tr></thead><tbody>`;
   for(const w of rows){ h+=`<tr><td class="l">${dfull(w.kickoff)} <span class="tsub">${DATA.divs[w.div].short}</span></td><td class="l"><b class="clk" data-team="${esc(w.home)}">${esc(w.home)}</b> <span class="tsub">(${w.home_pos})</span> v <b class="clk" data-team="${esc(w.away)}">${esc(w.away)}</b> <span class="tsub">(${w.away_pos})</span>${w.home_eu?' <span class="chip eu">EU (H)</span>':''}${w.away_eu?' <span class="chip eu">EU (A)</span>':''}<button class="pvbtn" data-pv="${esc(w.match_id)}" data-div="${w.div}">Preview</button></td>
     <td class="${cls(w.home_luck)}">${pm(w.home_luck,1)}</td><td class="${cls(w.home_perf)}">${pm(w.home_perf,1)}</td><td class="${cls(w.away_luck)}">${pm(w.away_luck,1)}</td><td class="${cls(w.away_perf)}">${pm(w.away_perf,1)}</td>
     <td class="adv">${pct(w.aug_pH)}</td><td title="${esc(w.mkt_source)}">${pct(w.mkt_pH)}<span class="tsub"> ${w.mkt_source==='Aug model'?'':'★'}</span></td><td>${pct(w.now_pH)}</td><td><b class="${w.lean==='Home'?'pos':w.lean==='Away'?'neg':''}">${w.lean}</b></td><td>${bar(w.tilt)} <span class="tsub">${pm(w.tilt,1)}</span></td>${gridCells(w)}</tr>`; }
@@ -876,7 +879,7 @@ function renderWeekRank(){
       if(!fx.length) continue;
       fx.sort((a,b)=>(a.g.grid_rank_week||99)-(b.g.grid_rank_week||99));
       out+=`<h3 style="font-family:'Barlow Condensed',Arial,sans-serif;font-size:17px;font-weight:600;margin:10px 0 4px">${esc(D.name)} · round ${rnd} <span class="tsub">(${fx.length} fixtures, best to worst by grid edge)</span></h3>
-      <div class="scroll dt"><table><thead><tr><th>#</th><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Grid edge','gridedge')}</th><th>${H('Grid lean','gridlean')}</th><th>Common opp.</th><th>Venue form</th><th>${H('Grid v odds','gridvs')}</th><th>${H('Tilt','tilt')}</th><th>${H('Agree','gridagree')}</th></tr></thead><tbody>`;
+      <div class="scroll dt"><table><thead><tr><th>#</th><th class="l">Kick-off</th><th class="l">Fixture</th><th>${H('Grid edge','gridedge')}</th><th>${H('Grid favours','gridlean')}</th><th>Common opponents</th><th>Home/away form</th><th>${H('Grid v bookies','gridvs')}</th><th>${H('Tilt','tilt')}</th><th>${H('Agree','gridagree')}</th></tr></thead><tbody>`;
       for(const f of fx){ const g=f.g; const grey=g.grid_n<4; const lc=g.grid_lean==='Home'?'pos':g.grid_lean==='Away'?'neg':''; const w=f.w; const agree=w&&w.grid_agree;
         out+=`<tr><td><b>${g.grid_rank_week}</b></td><td class="l">${dfull(f.date)}</td><td class="l"><b class="clk" data-team="${esc(f.home)}">${esc(f.home)}</b> v <b class="clk" data-team="${esc(f.away)}">${esc(f.away)}</b><button class="pvbtn" data-pv="${esc(f.id)}" data-div="${d}">Preview</button></td>
         <td class="${grey?'tsub':cls(g.grid_edge)}">${pm(g.grid_edge,2)}</td><td><b class="${grey?'tsub':lc}">${grey?'grey':g.grid_lean}</b> <span class="tsub">n${g.grid_n}</span></td><td class="${cls(g.grid_common_pts)}">${g.grid_common_pts==null?'–':pm(g.grid_common_pts,2)}</td><td class="${cls(g.grid_venue_pts)}">${pm(g.grid_venue_pts,2)}</td><td class="${grey||g.grid_vs_odds==null?'tsub':cls(g.grid_vs_odds)}">${g.grid_vs_odds==null?'–':pm(g.grid_vs_odds,2)}</td><td>${w?pm(w.tilt,1):'<span class="tsub">–</span>'}</td><td>${agree==='agree'?'<b class="pos">✓</b>':agree==='disagree'?'<b class="neg">✗</b>':''}</td></tr>`; }
@@ -888,30 +891,30 @@ function renderWeekRank(){
   bindHelp($('#rkbody')); $$('#rkbody .clk[data-team]').forEach(b=>b.onclick=()=>selectTeam(b.dataset.team)); bindPreviewButtons($('#rkbody'));
 }
 
-// ---------- match markets (data-only)
+// ---------- match oddss (data-only)
 const MKGROUPS={
-  goals:[['over_1.5','Over 1.5'],['over_2.5','Over 2.5'],['over_3.5','Over 3.5'],['btts','BTTS'],['home_cs','Home clean sheet'],['away_cs','Away clean sheet'],['home_over25_pct','Home O2.5 ssn',3],['away_over25_pct','Away O2.5 ssn',3],['home_btts_pct','Home BTTS ssn',3],['away_btts_pct','Away BTTS ssn',3]],
+  goals:[['over_1.5','2+ goals'],['over_2.5','3+ goals'],['over_3.5','4+ goals'],['btts','Both teams score'],['home_cs','Home clean sheet'],['away_cs','Away clean sheet'],['home_over25_pct','Home: 3+ goal games so far',3],['away_over25_pct','Away: 3+ goal games so far',3],['home_btts_pct','Home: both scored so far',3],['away_btts_pct','Away: both scored so far',3]],
   first:[['home_first','Home scores first'],['away_first','Away scores first'],['no_goal','No goal (0-0)'],['home_first_win','Home first & wins'],['home_first_no_win','Home first, no win'],['away_first_win','Away first & wins'],['away_first_no_win','Away first, no win']],
   team:[['home_2plus','Home 2+'],['home_3plus','Home 3+'],['away_2plus','Away 2+'],['away_3plus','Away 3+'],['home_wtn','Home win to nil'],['away_wtn','Away win to nil'],['home_scores_both_halves','Home scores both halves'],['away_scores_both_halves','Away scores both halves']],
-  halves:[['ht_home','HT home'],['ht_draw','HT draw'],['ht_away','HT away'],['fh_over_0.5','1st half goal'],['fh_over_1.5','1st half over 1.5'],['sh_over_0.5','2nd half goal'],['sh_over_1.5','2nd half over 1.5'],['goal_both_halves','Goal in both halves'],['second_half_more_goals','More goals 2nd half'],['home_gbh_pct','Home GBH ssn',3],['away_gbh_pct','Away GBH ssn',3]],
-  htft:[['htft_HH','H / H'],['htft_HD','H / D'],['htft_HA','H / A'],['htft_DH','D / H'],['htft_DD','D / D'],['htft_DA','D / A'],['htft_AH','A / H'],['htft_AD','A / D'],['htft_AA','A / A']],
-  corners:[['exp_corners','Exp. corners',1],['corners_over_7.5','Over 7.5'],['corners_over_8.5','Over 8.5'],['corners_over_9.5','Over 9.5'],['corners_over_10.5','Over 10.5'],['corners_over_11.5','Over 11.5'],['home_corners_over_4.5','Home over 4.5'],['away_corners_over_3.5','Away over 3.5'],['home_most_corners','Home most corners'],['home_corners_avg','Home total ssn',1],['away_corners_avg','Away total ssn',1]],
-  handicap:[['home_win','Home win'],['draw','Draw'],['away_win','Away win'],['draw_no_bet_home','DNB home'],['draw_no_bet_away','DNB away'],['home_m1_win','Home −1 wins'],['home_m1_push','Home −1 push'],['home_m15','Home −1.5'],['away_m1_win','Away −1 wins'],['away_m1_push','Away −1 push'],['away_m15','Away −1.5'],['home_p15','Home +1.5'],['away_p15','Away +1.5']],
-  score:[['cs_1','Most likely',2],['cs_1_p','p'],['cs_2','2nd',2],['cs_2_p','p'],['cs_3','3rd',2],['cs_3_p','p'],['exp_home_goals','xG home',1],['exp_away_goals','xG away',1]],
+  halves:[['ht_home','HT home'],['ht_draw','HT draw'],['ht_away','HT away'],['fh_over_0.5','1st-half goal'],['fh_over_1.5','2+ 1st-half goals'],['sh_over_0.5','2nd-half goal'],['sh_over_1.5','2+ 2nd-half goals'],['goal_both_halves','Goal in both halves'],['second_half_more_goals','More goals 2nd half'],['home_gbh_pct','Home: both-halves games so far',3],['away_gbh_pct','Away: both-halves games so far',3]],
+  htft:[['htft_HH','Home / Home'],['htft_HD','Home / Draw'],['htft_HA','Home / Away'],['htft_DH','Draw / Home'],['htft_DD','Draw / Draw'],['htft_DA','Draw / Away'],['htft_AH','Away / Home'],['htft_AD','Away / Draw'],['htft_AA','Away / Away']],
+  corners:[['exp_corners','Expected corners',1],['corners_over_7.5','8+ corners'],['corners_over_8.5','9+ corners'],['corners_over_9.5','10+ corners'],['corners_over_10.5','11+ corners'],['corners_over_11.5','12+ corners'],['home_corners_over_4.5','Home 5+'],['away_corners_over_3.5','Away 4+'],['home_most_corners','Home most corners'],['home_corners_avg','Home avg per game so far',1],['away_corners_avg','Away avg per game so far',1]],
+  handicap:[['home_win','Home win'],['draw','Draw'],['away_win','Away win'],['draw_no_bet_home','Home win (draw void)'],['draw_no_bet_away','Away win (draw void)'],['home_m1_win','Home by 2+'],['home_m1_push','Home by exactly 1'],['home_m15','Home by 2+ (−1.5)'],['away_m1_win','Away by 2+'],['away_m1_push','Away by exactly 1'],['away_m15','Away by 2+ (−1.5)'],['home_p15','Home not lose by 2+'],['away_p15','Away not lose by 2+']],
+  score:[['cs_1','Most likely',2],['cs_1_p','p'],['cs_2','2nd',2],['cs_2_p','p'],['cs_3','3rd',2],['cs_3_p','p'],['exp_home_goals','Expected goals home',1],['exp_away_goals','Expected goals away',1]],
 };
 S.mkGroup='goals'; S.mksort={key:null,dir:-1}; S.mkOpen=null;
 function renderMarkets(){
   const grp=MKGROUPS[S.mkGroup]; const minv=(parseFloat($('#mkMin').value)||0)/100;
   let rows=[]; for(const d of curDivs()) for(const m of DATA.divs[d].markets) rows.push({...m, div:d});
   if(S.mksort.key) rows.sort((a,b)=>((a[S.mksort.key]??-1)-(b[S.mksort.key]??-1))*S.mksort.dir);
-  let h='<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th>xG</th>'+grp.map(([k,l,t])=>`<th data-key="${k}" class="${S.mksort.key===k?'sorted':''}">${l}</th>`).join('')+'</tr></thead><tbody>';
+  let h='<thead><tr><th class="l">Kick-off</th><th class="l">Fixture</th><th title="the model's expected goals, home–away">Exp. goals</th>'+grp.map(([k,l,t])=>`<th data-key="${k}" class="${S.mksort.key===k?'sorted':''}">${l}</th>`).join('')+'</tr></thead><tbody>';
   for(const m of rows){
     h+=`<tr class="clk" data-id="${m.match_id}"><td class="l">${dfull(m.kickoff)} <span class="tsub">${DATA.divs[m.div].short}</span></td><td class="l"><b>${esc(m.home)}</b> v <b>${esc(m.away)}</b><button class="pvbtn" data-pv="${esc(m.match_id)}" data-div="${m.div}">Preview</button></td><td>${fmt(m.exp_home_goals,1)}–${fmt(m.exp_away_goals,1)}</td>`;
     for(const [k,l,t] of grp){ const v=m[k]; if(t===2){ h+=`<td>${v??''}</td>`; continue; } if(t===1){ h+=`<td>${fmt(v,1)}</td>`; continue; } if(t===3){ h+=`<td class="tsub">${pct(v,0)}</td>`; continue; }
       const hi=v!=null&&v>=minv; h+=`<td style="${hi?'background:var(--pos-soft);font-weight:600':''}">${pct(v,0)}</td>`; }
     h+='</tr>';
     if(S.mkOpen===m.match_id){ const th=DATA.divs[m.div].tend[m.home]||{}, ta=DATA.divs[m.div].tend[m.away]||{};
-      const tr=(t)=>`P ${t.played??0} · O2.5 ${pct(t.over25,0)} · BTTS ${pct(t.btts,0)} · scored 2+ ${pct(t.scored2plus,0)} · clean sheets ${pct(t.clean_sheet,0)} · HT lead ${pct(t.ht_lead,0)} / level ${pct(t.ht_level,0)} · goal both halves ${pct(t.goal_both_halves,0)} · corners for ${fmt(t.corners_for,1)} / ag ${fmt(t.corners_against,1)} (total O8.5 ${pct(t.corners_over85,0)}) · shots ${fmt(t.shots_for,1)} / SoT ${fmt(t.sot_for,1)} · cards ${fmt(t.cards,1)}`;
+      const tr=(t)=>`P ${t.played??0} · 3+ goals ${pct(t.over25,0)} · both scored ${pct(t.btts,0)} · scored 2+ ${pct(t.scored2plus,0)} · clean sheets ${pct(t.clean_sheet,0)} · HT lead ${pct(t.ht_lead,0)} / level ${pct(t.ht_level,0)} · goal both halves ${pct(t.goal_both_halves,0)} · corners for ${fmt(t.corners_for,1)} / ag ${fmt(t.corners_against,1)} (total O8.5 ${pct(t.corners_over85,0)}) · shots ${fmt(t.shots_for,1)} / SoT ${fmt(t.sot_for,1)} · cards ${fmt(t.cards,1)}`;
       h+=`<tr><td colspan="${3+grp.length}" class="l" style="white-space:normal;background:var(--surface-2);font-size:12.5px"><b>${esc(m.home)}</b> this season: ${tr(th)}<br><b>${esc(m.away)}</b> this season: ${tr(ta)}<br><span class="tsub">Most likely scores: ${m.cs_1} (${pct(m.cs_1_p,0)}), ${m.cs_2} (${pct(m.cs_2_p,0)}), ${m.cs_3} (${pct(m.cs_3_p,0)}). Expected corners ${fmt(m.exp_corners_home,1)} + ${fmt(m.exp_corners_away,1)}. First-half share of goals used: ${pct(m.ht_share,0)}.</span></td></tr>`; }
   }
   const tbl=$('#mktable'); tbl.innerHTML=h+'</tbody>'; $('#mkcount').textContent=`${rows.length} fixtures in the next 10 days`;
@@ -1064,12 +1067,12 @@ function bindPreviewButtons(root){ $$('.pvbtn[data-pv]',root).forEach(b=>b.oncli
 // ---------- season table (all divisions capable)
 const TCOLS=[
   {k:'team',l:'Team',left:true,f:(t)=>`${starBtn(t.team)}<span class="tn">${esc(t.team)}</span> <span class="tsub">${DATA.divs[t.div].short}</span>${t.europe?' <span class="chip eu">EU</span>':''}`},
-  {k:'rank',l:'Mkt rank',help:'rank'},{k:'pos',l:'Pos'},{k:'played',l:'Played'},{k:'pts',l:'Pts'},{k:'mktXpPlayed',l:'Expected',help:'mktxp',f:t=>fmt(t.mktXpPlayed,1)},
+  {k:'rank',l:'Pre-season rank',help:'rank'},{k:'pos',l:'Pos'},{k:'played',l:'Played'},{k:'pts',l:'Pts'},{k:'mktXpPlayed',l:'Expected',help:'mktxp',f:t=>fmt(t.mktXpPlayed,1)},
   {k:'ptsVsMkt',l:'vs expected',help:'vs',f:t=>`<span class="${cls(t.ptsVsMkt)}">${pm(t.ptsVsMkt,1)}</span>`},{k:'z',l:'z',help:'z',adv:1,f:t=>pm(t.z,1)},
   {k:'perf',l:'Playing',help:'perf',f:t=>`<span class="${cls(t.perf)}">${pm(t.perf,1)}</span>`},{k:'luck',l:'Luck',help:'luck',f:t=>`<span class="${cls(t.luck)}">${pm(t.luck,1)}</span>`},
   {k:'finishing',l:'Finishing',help:'finishing',adv:1,f:t=>pm(t.finishing,1)},
-  {k:'xg',l:'xG',help:'xg',adv:1,f:t=>fmt(t.xg,1)},{k:'xga',l:'xGA',help:'xga',adv:1,f:t=>fmt(t.xga,1)},{k:'ratingD',l:'Strength change',help:'rating',adv:1,f:t=>pm(t.ratingD,2)},
-  {k:'clRerate',l:'Match-market shift',help:'clrerate',adv:1,f:t=>pm(t.clRerate,2)},
+  {k:'xg',l:'Chances for (xG)',help:'xg',adv:1,f:t=>fmt(t.xg,1)},{k:'xga',l:'Chances against (xGA)',help:'xga',adv:1,f:t=>fmt(t.xga,1)},{k:'ratingD',l:'Strength change',help:'rating',adv:1,f:t=>pm(t.ratingD,2)},
+  {k:'clRerate',l:'Match-odds shift',help:'clrerate',adv:1,f:t=>pm(t.clRerate,2)},
   {k:'last4D',l:'Last 4 vs exp.',help:'last4',f:t=>pm(t.last4D,1)},{k:'next4Mkt',l:'Next 4 (exp.)',help:'next4',f:t=>fmt(t.next4Mkt,1)},{k:'remPpg',l:'Run-in',help:'runin',adv:1,f:t=>fmt(t.remPpg,2)},
   {k:'simPts',l:'Projected pts',help:'simpts',f:t=>fmt(t.simPts,1)},{k:'mktXp',l:'Season target',help:'season',adv:1,f:t=>fmt(t.mktXp,1)},
   {k:'liveTitle',l:'Title Aug → now',help:'live',f:t=>`<span class="tsub">${t.title} →</span> ${t.liveTitleF||'–'}`},{k:'livePromo',l:'Promo/Top4 Aug → now',help:'live',f:t=>`<span class="tsub">${t.promoF||t.topF||'–'} →</span> ${t.livePromoF||t.liveTop4F||'–'}`},{k:'liveReleg',l:'Releg Aug → now',help:'live',f:t=>`<span class="tsub">${t.releg} →</span> ${t.liveRelegF||'–'}`},
@@ -1094,10 +1097,10 @@ function renderScanner(){
   let rows=[]; for(const d of curDivs()) for(const s of DATA.divs[d].scanner) rows.push({...s, div:d, kellyB:Math.max(0,(s.pBlend*s.odds-1)/(s.odds-1))});
   rows=rows.filter(s=>(!mk||s.market===mk)&&(!fo||s.flag)&&s.odds<=mx+1e-9);
   const k=S.ssort.key; rows.sort((a,b)=>((a[k]??-1e9)-(b[k]??-1e9))*S.ssort.dir);
-  const cols=[['team','Team',1,''],['market','Market',1,''],['frac','Price Aug → now',0,'price'],['pMkt','Bookie says',0,'pmkt'],['pThen','Bookie in Aug',0,'pthen','adv'],['move','Price move',0,'move'],['pModel','Model says',0,'pmodel'],['pBlend','Blend',0,'blend','adv'],['edge','Gap',0,'edge'],['ev','Value (model)',0,'ev','adv'],['evBlend','Value (blend)',0,'evblend'],['fair','Fair price',0,'fair','adv'],['kellyB','Stake guide',0,'kelly','adv']];
+  const cols=[['team','Team',1,''],['market','Market',1,''],['frac','Odds Aug → now',0,'price'],['pMkt','Bookie says',0,'pmkt'],['pThen','Bookie in Aug',0,'pthen','adv'],['move','Odds move',0,'move'],['pModel','Model says',0,'pmodel'],['pBlend','Blend',0,'blend','adv'],['edge','Gap',0,'edge'],['ev','Value (model)',0,'ev','adv'],['evBlend','Value (blend)',0,'evblend'],['fair','Fair odds',0,'fair','adv'],['kellyB','Stake guide',0,'kelly','adv']];
   let h='<thead><tr>'+cols.map(([key,l,left,hk,adv])=>`<th data-key="${key}" class="${left?'l':''} ${adv||''} ${S.ssort.key===key?'sorted':''}">${hk?H(l,hk):l}</th>`).join('')+'</tr></thead><tbody>';
   for(const s of rows){ h+=`<tr class="clk" data-team="${esc(s.team)}"><td class="l">${starBtn(s.team)}<span class="tn">${esc(s.team)}</span> <span class="tsub">${DATA.divs[s.div].short}</span> ${s.flag?'<span class="chip flag">flag</span>':''}</td><td class="l">${MK_LABEL[s.market]}</td><td><span class="tsub">${s.augFrac||'–'} →</span> <b>${s.frac}</b></td><td>${pct(s.pMkt,1)}</td><td class="adv">${pct(s.pThen,1)}</td><td class="${cls(s.move)}">${ppt(s.move)}</td><td><b>${pct(s.pModel,1)}</b></td><td class="adv">${pct(s.pBlend,1)}</td><td class="${cls(s.edge)}">${ppt(s.edge)}</td><td class="adv ${cls(s.ev)}">${pct(s.ev,0)}</td><td class="${cls(s.evBlend)}">${pct(s.evBlend,0)}</td><td class="adv">${s.fair?fmt(s.fair,1):''}</td><td class="adv">${pct(s.kellyB,1)}</td></tr>`; }
-  const tbl=$('#stable'); tbl.innerHTML=h+'</tbody>'; bindHelp(tbl); $('#scount').textContent=`${rows.length} prices · bet365 as of ${rows[0]?rows[0].asOf:''}`;
+  const tbl=$('#stable'); tbl.innerHTML=h+'</tbody>'; bindHelp(tbl); $('#scount').textContent=`${rows.length} sets of odds · bet365 as of ${rows[0]?rows[0].asOf:''}`;
   $$('th[data-key]',tbl).forEach(th=>th.onclick=()=>{ const k=th.dataset.key; if(S.ssort.key===k) S.ssort.dir*=-1; else {S.ssort.key=k; S.ssort.dir=-1;} renderScanner(); });
   $$('tbody tr',tbl).forEach(tr=>tr.onclick=()=>selectTeam(tr.dataset.team)); bindStars(tbl);
 }
@@ -1109,7 +1112,7 @@ function renderMovers(){
   const tbl=$('#mtable');
   if(!rows.length){ tbl.innerHTML=''; $('#mnote').innerHTML=`First snapshot (${DATA.snapshot||DATA.updated}). Week-on-week movers appear from the second weekly build; every build is kept in the history folder.`; return; }
   rows.sort((a,b)=>Math.abs(b.d_pts_vs_mkt||0)-Math.abs(a.d_pts_vs_mkt||0));
-  const cols=[['team','Team',1],['played','P'],['d_pts','Δ Pts'],['pts_vs_mkt','+/- now'],['d_pts_vs_mkt','Δ +/-'],['d_xgxp_vs_mkt','Δ Perf'],['d_luck','Δ Luck'],['d_rating_now','Δ Rating'],['d_sim_title','Δ Title %'],['d_sim_promo','Δ Promo %'],['d_sim_releg','Δ Releg %'],['d_live_title','Δ Title price'],['d_live_promo','Δ Promo price'],['d_live_releg','Δ Releg price'],['d_pos','Δ Pos']];
+  const cols=[['team','Team',1],['played','Played'],['d_pts','Points added'],['pts_vs_mkt','vs expected now'],['d_pts_vs_mkt','vs expected: change'],['d_xgxp_vs_mkt','Playing: change'],['d_luck','Luck: change'],['d_rating_now','Strength: change'],['d_sim_title','Title chance: change'],['d_sim_promo','Promotion chance: change'],['d_sim_releg','Relegation chance: change'],['d_live_title','Title odds: change'],['d_live_promo','Promotion odds: change'],['d_live_releg','Relegation odds: change'],['d_pos','Position: change']];
   let h='<thead><tr>'+cols.map(([k,l,left])=>`<th class="${left?'l':''}">${l}</th>`).join('')+'</tr></thead><tbody>';
   for(const m of rows) h+=`<tr class="clk" data-team="${esc(m.team)}"><td class="l"><span class="tn">${esc(m.team)}</span> <span class="tsub">${DATA.divs[m.div].short}</span></td><td>${m.played}</td><td>${pm(m.d_pts,0)}</td><td class="${cls(m.pts_vs_mkt)}">${pm(m.pts_vs_mkt,1)}</td><td class="${cls(m.d_pts_vs_mkt)}">${pm(m.d_pts_vs_mkt,1)}</td><td class="${cls(m.d_xgxp_vs_mkt)}">${pm(m.d_xgxp_vs_mkt,1)}</td><td class="${cls(m.d_luck)}">${pm(m.d_luck,1)}</td><td class="${cls(m.d_rating_now)}">${pm(m.d_rating_now,3)}</td><td class="${cls(m.d_sim_title)}">${ppt(m.d_sim_title)}</td><td class="${cls(m.d_sim_promo)}">${ppt(m.d_sim_promo)}</td><td class="${cls(-m.d_sim_releg)}">${ppt(m.d_sim_releg)}</td><td>${pm(m.d_live_title,1)}</td><td>${pm(m.d_live_promo,1)}</td><td>${pm(m.d_live_releg,1)}</td><td class="${cls(-m.d_pos)}">${pm(-m.d_pos,0)}</td></tr>`;
   tbl.innerHTML=h+'</tbody>'; $('#mnote').textContent=`Change since the ${rows[0].since} snapshot. Prices are decimal odds (negative Δ = shortened).`;
@@ -1124,7 +1127,7 @@ function renderTeam(){
   const games=d.gamesByTeam[t.team]; const blocks=d.blocks[t.team];
   const diff=t.ptsWon-t.mktXpPlayed, perf=t.xgXp-t.mktXpPlayed;
   const topLabel=d.topLabel;
-  $('#teamHead').innerHTML=`<div><div class="eyebrow">${d.name} · market rank ${t.rank} of ${d.n}</div><h2>${starBtn(t.team)} ${esc(t.team)}</h2></div>
+  $('#teamHead').innerHTML=`<div><div class="eyebrow">${d.name} · bookies' pre-season rank ${t.rank} of ${d.n}</div><h2>${starBtn(t.team)} ${esc(t.team)}</h2></div>
     <div class="kv"><span class="eyebrow">Position</span><span class="v">${t.pos}<small> · ${t.pts} pts from ${t.played}${t.deduction?` (${Math.abs(t.deduction)} deducted)`:''}</small></span></div>
     <div class="kv"><span class="eyebrow">${H('vs expected','vs')}</span><span class="v ${cls(diff)}">${pm(diff,1)}<small class="adv"> z ${pm(t.z,1)}</small></span></div>
     <div class="kv"><span class="eyebrow">${H('Playing','perf')}</span><span class="v ${cls(perf)}">${pm(perf,1)}</span></div>
@@ -1141,7 +1144,7 @@ function renderTeam(){
   const ctx=[]; if(t.europe) ctx.push(`<span class="chip eu">${esc(t.europe)}</span>`); if(t.deduction) ctx.push(`<span class="chip warn">${Math.abs(t.deduction)} pts deducted</span>`);
   if(t.context) ctx.push(`<span class="note">${esc(t.context)}</span>`);
   { const dk2=Object.keys(DATA.divs).find(k=>DATA.divs[k].name===d.name); const tt=DATA.divs[dk2].tend[t.team]; if(tt&&tt.played) ctx.push(`<span class="note"><b>This season's data:</b> over 2.5 in ${pct(tt.over25,0)} of games · BTTS ${pct(tt.btts,0)} · scored 2+ ${pct(tt.scored2plus,0)} · clean sheets ${pct(tt.clean_sheet,0)} · led at HT ${pct(tt.ht_lead,0)} · goal in both halves ${pct(tt.goal_both_halves,0)} · corners ${fmt(tt.corners_for,1)} for / ${fmt(tt.corners_against,1)} against · shots on target ${fmt(tt.sot_for,1)} / ${fmt(tt.sot_against,1)}.</span>`); }
-  ctx.push(`<span class="note">Next four: ${esc(t.next4Fix)} — market xP ${fmt(t.next4Mkt,1)}${t.next4Now?`, current model ${fmt(t.next4Now,1)}`:''}. Run-in ${fmt(t.remPpg,2)} mkt xP/game over ${t.remGames} games.</span>`);
+  ctx.push(`<span class="note">Next four: ${esc(t.next4Fix)} — expected ${fmt(t.next4Mkt,1)}${t.next4Now?`, current model ${fmt(t.next4Now,1)}`:''}. Run-in: ${fmt(t.remPpg,2)} expected points a game over the remaining ${t.remGames} games.</span>`);
   $('#teamCtx').innerHTML=ctx.join(' ');
   const w=WATCH[slug(t.team)]; $('#teamNote').value=w&&w.note?w.note:''; $('#saveNote').disabled=false;
   let h='';
@@ -1156,7 +1159,7 @@ function renderTeam(){
   $('#blocks').innerHTML=h;
   renderChart($('#chart'), [{team:t.team, games, color:'var(--pts)'}], d, true);
   renderPriceChart(t, d);
-  let gh='<thead><tr><th>#</th><th>Date</th><th>Opponent</th><th>Blk</th><th>Score</th><th>Pts</th><th>P(W) Aug</th><th>P(W) close</th><th>P(W) now</th><th>Mkt xP</th><th>xG</th><th>xGA</th><th>xG xP</th><th>Pts−Mkt</th><th>xGxP−Mkt</th><th>Close−Mkt</th></tr></thead><tbody>';
+  let gh='<thead><tr><th>#</th><th>Date</th><th>Opponent</th><th>Blk</th><th>Score</th><th>Pts</th><th>Win % (Aug)</th><th>Win % (match odds)</th><th>Win % (model now)</th><th>Expected pts</th><th>Chances for (xG)</th><th>Chances against (xGA)</th><th>Deserved pts</th><th>Pts − expected</th><th>Deserved − expected</th><th>Match odds − expected</th></tr></thead><tbody>';
   for(const x of games){ const fut=x.pts==null;
     gh+=`<tr class="${(x.g-1)%4===0&&x.g>1?'bs ':''}${fut?'fut':''}"><td>${x.g}</td><td>${dfull(x.date)}${x.eu?' <span class="chip eu" style="font-size:9px;padding:0 4px">EU</span>':''}</td><td>${x.v==='H'?'v':'@'} ${esc(x.opp)} <span class="tsub">(${x.oppRank})</span></td><td>${x.b}${x.b!==x.bo?`<span class="tsub">←${x.bo}</span>`:''}</td><td>${fut?'':x.gf+'–'+x.ga}${x.manual?'<span class="tsub">†</span>':''}</td><td>${fut?'':x.pts}</td><td>${pct(x.pW)}</td><td>${x.clW!=null?pct(x.clW):''}</td><td>${x.nowW!=null?pct(x.nowW):''}</td><td>${fmt(x.mxp)}</td><td>${fmt(x.xg)}</td><td>${fmt(x.xga)}</td><td>${fmt(x.xgxp)}</td><td class="${fut?'':cls(x.pts-x.mxp)}">${fut?'':pm(x.pts-x.mxp)}</td><td class="${fut?'':cls(x.xgxp-x.mxp)}">${fut||x.xgxp==null?'':pm(x.xgxp-x.mxp)}</td><td class="${x.clxp!=null?cls(x.clxp-x.mxp):''}" title="${esc(x.clsrc)}">${x.clxp!=null?pm(x.clxp-x.mxp):''}</td></tr>`; }
   $('#games').innerHTML=gh+'</tbody>';
@@ -1185,7 +1188,7 @@ function renderChart(el, series, d, withMkt){
   el.innerHTML=s;
   const svg=el.querySelector('svg'), hit=el.querySelector('.hit'), xh=el.querySelector('#xh');
   hit.onmousemove=e=>{ const r=svg.getBoundingClientRect(); const px=(e.clientX-r.left)*W/r.width; const i=Math.max(1,Math.min(n,Math.round((px-L)/(W-L-R)*n))); xh.setAttribute('x1',x(i)); xh.setAttribute('x2',x(i)); xh.style.display='block';
-    showTip(e, lines.map(ln=>{ const g=ln.s.games[i-1]; if(!g) return ''; return `<b>${esc(ln.s.team)} · game ${i}</b> ${g.v==='H'?'v':'@'} ${esc(g.opp)}<br>Market xP ${fmt(ln.mkt[i],1)}${i<=ln.np?` · Pts ${ln.pts[i]} (${pm(ln.pts[i]-ln.mkt[i],1)}) · xG xP ${fmt(ln.xg[i],1)}`:''}`; }).join('<br>')); };
+    showTip(e, lines.map(ln=>{ const g=ln.s.games[i-1]; if(!g) return ''; return `<b>${esc(ln.s.team)} · game ${i}</b> ${g.v==='H'?'v':'@'} ${esc(g.opp)}<br>Expected ${fmt(ln.mkt[i],1)}${i<=ln.np?` · Pts ${ln.pts[i]} (${pm(ln.pts[i]-ln.mkt[i],1)}) · xG xP ${fmt(ln.xg[i],1)}`:''}`; }).join('<br>')); };
   hit.onmouseleave=()=>{xh.style.display='none';hideTip();};
 }
 
@@ -1207,7 +1210,7 @@ function renderPriceChart(t, d){
   const draw=(arr,key,col,dash)=>{ const ps=arr.map((p,i)=>p[key]!=null?[x(i),y(p[key]),p[key]]:null).filter(Boolean); if(ps.length>1) s+=`<path d="${ps.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ')}" fill="none" stroke="${col}" stroke-width="2" ${dash?'stroke-dasharray="4 3"':''}/>`; for(const q of ps) s+=`<circle cx="${q[0]}" cy="${q[1]}" r="4" fill="${col}" stroke="var(--surface)" stroke-width="2"/>`; if(ps.length){ const q=ps[ps.length-1]; const v=arr.filter(p=>p[key]!=null).pop()[key]; s+=`<text x="${q[0]+7}" y="${q[1]+4}" font-size="10" fill="var(--ink-2)">${dash?pct(v,1):fracJS(1/v)+' ('+pct(v,0)+')'}</text>`; } if(!dash) for(const q of ps.slice(0,-1)) s+=`<text x="${q[0]}" y="${q[1]-8}" font-size="9" text-anchor="middle" fill="var(--ink-3)">${fracJS(1/q[2])}</text>`; };
   draw(pts,'mkt','var(--mkt)'); draw(pts,'model','var(--mkt)',true); draw(relPts,'mkt','var(--neg)'); draw(relPts,'model','var(--neg)',true);
   s+='</svg>'; $('#pchart').innerHTML=s;
-  $('#plg').innerHTML=`<span><i style="border-color:var(--mkt)"></i>${d.promo?'Promotion':'Title'} — market (implied %)</span><span><i style="border-color:var(--mkt);border-top-style:dashed"></i>model</span><span><i style="border-color:var(--neg)"></i>Relegation — market</span><span><i style="border-color:var(--neg);border-top-style:dashed"></i>model</span><span class="tsub">Aug = Sky Bet pre-season; later points = bet365 at each weekly refresh. Solid lines are the market chance (margin removed) with the fractional price written above each point; dashed = the model.</span>`;
+  $('#plg').innerHTML=`<span><i style="border-color:var(--mkt)"></i>${d.promo?'Promotion':'Title'} — bookmakers' chance</span><span><i style="border-color:var(--mkt);border-top-style:dashed"></i>model</span><span><i style="border-color:var(--neg)"></i>Relegation — bookmakers' chance</span><span><i style="border-color:var(--neg);border-top-style:dashed"></i>model</span><span class="tsub">Aug = Sky Bet pre-season; later points = bet365 at each weekly refresh. Solid lines are the bookmakers chance (margin removed) with the fractional price written above each point; dashed = the model.</span>`;
 }
 
 // ---------- compare
@@ -1215,10 +1218,10 @@ function renderCompare(){
   const opts=[]; for(const d of ALLDIVS) for(const t of DATA.divs[d].teams) opts.push(`<option value="${esc(t.team)}">${esc(t.team)} (${DATA.divs[d].short})</option>`);
   const a=$('#cA'), b=$('#cB'); if(!a.options.length){ a.innerHTML=opts.join(''); b.innerHTML=opts.join(''); a.value=S.team||DATA.divs.E0.teams[0].team; b.value=DATA.divs.E0.teams[1].team; a.onchange=b.onchange=renderCompare; }
   const [da,ta]=teamOf(a.value), [db_,tb]=teamOf(b.value); if(!ta||!tb) return;
-  const kv=t=>{ const vs=t.ptsWon-t.mktXpPlayed, perf=t.xgXp-t.mktXpPlayed; return `<span>Position</span><span>${t.pos} · ${t.pts} pts / ${t.played}</span><span>Pts vs market</span><span class="${cls(vs)}">${pm(vs,1)}</span><span>Performance</span><span class="${cls(perf)}">${pm(perf,1)}</span><span>Luck</span><span class="${cls(t.luck)}">${pm(t.luck,1)}</span><span>xG · xGA</span><span>${fmt(t.xg,1)} · ${fmt(t.xga,1)}</span><span>Strength Aug → now</span><span>${fmt(t.rating,2)} → ${fmt(t.ratingNow,2)}</span><span>Season xP Aug · sim</span><span>${fmt(t.mktXp,1)} · ${fmt(t.simPts,1)}</span><span>Next 4 (mkt xP)</span><span>${fmt(t.next4Mkt,1)}</span><span>Run-in /gm</span><span>${fmt(t.remPpg,2)}</span><span>Title / promo / releg</span><span>${t.liveTitleF||'–'} / ${t.livePromoF||t.liveTop4F||'–'} / ${t.liveRelegF||'–'}</span>`; };
+  const kv=t=>{ const vs=t.ptsWon-t.mktXpPlayed, perf=t.xgXp-t.mktXpPlayed; return `<span>Position</span><span>${t.pos} · ${t.pts} pts / ${t.played}</span><span>Pts vs expected</span><span class="${cls(vs)}">${pm(vs,1)}</span><span>Performance</span><span class="${cls(perf)}">${pm(perf,1)}</span><span>Luck</span><span class="${cls(t.luck)}">${pm(t.luck,1)}</span><span>xG · xGA</span><span>${fmt(t.xg,1)} · ${fmt(t.xga,1)}</span><span>Strength Aug → now</span><span>${fmt(t.rating,2)} → ${fmt(t.ratingNow,2)}</span><span>Season xP Aug · sim</span><span>${fmt(t.mktXp,1)} · ${fmt(t.simPts,1)}</span><span>Next 4 (mkt xP)</span><span>${fmt(t.next4Mkt,1)}</span><span>Run-in /gm</span><span>${fmt(t.remPpg,2)}</span><span>Title / promo / releg</span><span>${t.liveTitleF||'–'} / ${t.livePromoF||t.liveTop4F||'–'} / ${t.liveRelegF||'–'}</span>`; };
   $('#cAk').innerHTML=kv(ta); $('#cBk').innerHTML=kv(tb);
   renderChart($('#cchart'), [{team:ta.team, games:DATA.divs[da].gamesByTeam[ta.team], color:'var(--mkt)'},{team:tb.team, games:DATA.divs[db_].gamesByTeam[tb.team], color:'var(--xg)'}], DATA.divs[da], false);
-  $('#clg').innerHTML=`<span><i style="border-color:var(--mkt)"></i>${esc(ta.team)} points (dashed = its market xP)</span><span><i style="border-color:var(--xg)"></i>${esc(tb.team)}</span>`;
+  $('#clg').innerHTML=`<span><i style="border-color:var(--mkt)"></i>${esc(ta.team)} points (dashed = expected points)</span><span><i style="border-color:var(--xg)"></i>${esc(tb.team)}</span>`;
   // block bars
   const ba=DATA.divs[da].blocks[ta.team], bb=DATA.divs[db_].blocks[tb.team]; const nb=Math.max(ba.length,bb.length);
   const W=640,H=260,L=36,R=10,T=14,B=30; const vals=[...ba,...bb].filter(k=>k.played).map(k=>k.pts-k.mktXpPlayed); const m=Math.max(2,...vals.map(Math.abs)); const yy=v=>T+(H-T-B)*(1-(v+m)/(2*m)); const bw=(W-L-R)/nb;
@@ -1236,7 +1239,7 @@ function renderEntry(){
   const rounds=[...new Set(d.fixtures.map(f=>f.round))].sort((a,b)=>a-b); const lastPlayed=Math.max(0,...d.fixtures.filter(f=>f.hg!=null).map(f=>f.round));
   if(!sel.options.length || sel.dataset.div!==d.name){ sel.innerHTML=rounds.map(r=>`<option value="${r}">Round ${r}</option>`).join(''); sel.value=String(Math.min(lastPlayed+1, rounds[rounds.length-1])); sel.dataset.div=d.name; sel.onchange=renderEntry; }
   const rd=+sel.value; const fx=d.fixtures.filter(f=>f.round===rd);
-  let h='<thead><tr><th class="l">Date</th><th class="l">Home</th><th class="l">Away</th><th>HG</th><th>AG</th><th>Home xG</th><th>Away xG</th><th></th></tr></thead><tbody>';
+  let h='<thead><tr><th class="l">Date</th><th class="l">Home</th><th class="l">Away</th><th>HG</th><th>AG</th><th>Home xG (optional)</th><th>Away xG (optional)</th><th></th></tr></thead><tbody>';
   for(const f of fx){ const m=MANUAL[f.id]; const has=f.hg!=null && !f.manual;
     h+=`<tr data-id="${f.id}"><td class="l">${dfull(f.date)}</td><td class="l">${esc(f.home)}</td><td class="l">${esc(f.away)}</td>
       <td><input type="number" min="0" max="20" data-k="hg" value="${m?m.hg:(f.hg??'')}" ${has?'disabled':''}></td><td><input type="number" min="0" max="20" data-k="ag" value="${m?m.ag:(f.ag??'')}" ${has?'disabled':''}></td>
@@ -1259,7 +1262,7 @@ function refreshStars(){ $$('button[data-star]').forEach(b=>{ const w=WATCH[slug
 $('#saveNote').onclick=async()=>{ const k=slug(S.team); const [d]=teamOf(S.team); const w=WATCH[k]||{team:S.team,div:d,star:false,note:''}; w.note=$('#teamNote').value; w.updated=new Date().toISOString(); WATCH[k]=w; await persistWatch(k,w); $('#saveNote').textContent='Saved'; setTimeout(()=>$('#saveNote').textContent='Save note',1500); refreshStars(); };
 function renderWatch(){
   const rows=Object.values(WATCH).filter(w=>w.star||w.note).map(w=>{ const [d,t]=teamOf(w.team); return t?{...t,div:d,note:w.note||'',star:w.star,ptsVsMkt:t.ptsWon-t.mktXpPlayed,perf:t.xgXp-t.mktXpPlayed}:null; }).filter(Boolean);
-  let h='<thead><tr><th class="l">Team</th><th>Pos</th><th>P</th><th>Pts</th><th>+/-</th><th>Perf</th><th>Luck</th><th>Next 4 Mkt</th><th>Title</th><th>Promo/Top4</th><th>Releg</th><th class="l">Note</th></tr></thead><tbody>';
+  let h='<thead><tr><th class="l">Team</th><th>Pos</th><th>Played</th><th>Pts</th><th>vs expected</th><th>Playing</th><th>Luck</th><th>Next 4 (expected)</th><th>Title</th><th>Promotion/Top 4</th><th>Relegation</th><th class="l">Note</th></tr></thead><tbody>';
   for(const t of rows) h+=`<tr class="clk" data-team="${esc(t.team)}"><td class="l">${starBtn(t.team)}<span class="tn">${esc(t.team)}</span> <span class="tsub">${DATA.divs[t.div].short}</span></td><td>${t.pos}</td><td>${t.played}</td><td>${t.pts}</td><td class="${cls(t.ptsVsMkt)}">${pm(t.ptsVsMkt,1)}</td><td class="${cls(t.perf)}">${pm(t.perf,1)}</td><td class="${cls(t.luck)}">${pm(t.luck,1)}</td><td>${fmt(t.next4Mkt,1)}</td><td>${t.liveTitleF||''}</td><td>${t.livePromoF||t.liveTop4F||''}</td><td>${t.liveRelegF||''}</td><td class="l" style="white-space:normal;max-width:360px">${esc(t.note)}</td></tr>`;
   $('#wtable').innerHTML=h+(rows.length?'':'<tr><td colspan="12" class="l tsub">Nothing starred yet.</td></tr>')+'</tbody>';
   $$('#wtable tbody tr[data-team]').forEach(tr=>tr.onclick=()=>selectTeam(tr.dataset.team)); bindStars($('#wtable'));

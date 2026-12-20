@@ -38,6 +38,15 @@ Goal minutes are now complete for every played game (`data/goals_<div>.csv`, `go
 - Expectation: modest gain in rating accuracy; biggest payoff in match previews and in explaining luck scores.
 
 ## (C) Availability-weighted strength (injuries/suspensions × player contribution)
+**Groundwork done 20 Dec 2026** (`availability.py`): data model, loaders, contribution shares, availability index and a damped
+strength adjuster (not wired into the model). Header-only templates exist at `data/players_<div>.csv` and `data/team_news_<div>.csv`
+(columns documented at the top of the module). `python availability.py` validates whatever is filled and prints the index.
+Fetch session recipe: (1) field audit - call `getPlayerStats` on ~6 players of different positions and note which of the template
+columns StatsHub actually returns; (2) per club, `getTeam`/`getLineups` for the squad list then `getPlayerStats` per player with
+minutes > 0 (~25 lookups a club, 92 clubs - spread over 2-3 weeks under the 200/day cap, newest/biggest clubs first), append rows with
+`as_of`; (3) each refresh, `getTeamNews` for every fixture in the next 8 days (~90 lookups) -> `team_news_<div>.csv` keyed by
+`match_id` (use `out/this_week.csv` for the ids); (4) `build.py` picks the files up automatically once `model.build_all` calls
+`availability.availability(div, fx)` - add that call + the preview/This-week display when the first division is populated.
 Replaces the manager-H2H idea (small samples, no evidence of edge). Rationale: EFL prices react slowly to team news and
 the pre-season outright line knew none of it.
 1. **StatsHub field audit first** (half a session): what `getPlayerStats` / `getLineups` / `getTeamNews` actually return
