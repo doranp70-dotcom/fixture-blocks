@@ -1,60 +1,60 @@
 team,market,odds_decimal,odds_frac,bookmaker,source,as_of_date
-Arsenal,title,1.2,1/5,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Liverpool,title,11.0,10/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Man City,title,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Brighton,title,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Chelsea,title,41.0,40/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Leeds,title,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Brentford,title,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Bournemouth,title,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Tottenham,title,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Aston Villa,title,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Newcastle,title,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Hull,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Everton,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Man Utd,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Nott'm Forest,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Sunderland,title,2501.0,2500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Fulham,title,2501.0,2500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Coventry,title,3501.0,3500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Crystal Palace,title,4501.0,4500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Ipswich,title,4501.0,4500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Ipswich,relegation,1.4,2/5,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Man City,relegation,1.6667,4/6,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Coventry,relegation,1.9091,10/11,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Crystal Palace,relegation,2.375,11/8,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Sunderland,relegation,3.5,5/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Fulham,relegation,3.75,11/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Man Utd,relegation,5.0,4/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Hull,relegation,9.0,8/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Everton,relegation,11.0,10/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Nott'm Forest,relegation,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Tottenham,relegation,67.0,66/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Newcastle,relegation,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Aston Villa,relegation,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Leeds,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Bournemouth,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Brentford,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Chelsea,relegation,201.0,200/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Brighton,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Liverpool,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Arsenal,top4,1.004,1/250,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Liverpool,top4,1.3333,1/3,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Brighton,top4,1.5,1/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Man City,top4,2.625,13/8,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Chelsea,top4,3.0,2/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Brentford,top4,3.25,9/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Leeds,top4,3.5,5/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Bournemouth,top4,5.5,9/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Tottenham,top4,8.0,7/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Aston Villa,top4,8.0,7/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Newcastle,top4,9.0,8/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Nott'm Forest,top4,41.0,40/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Everton,top4,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Hull,top4,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Man Utd,top4,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Fulham,top4,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Sunderland,top4,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Coventry,top4,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Crystal Palace,top4,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
-Ipswich,top4,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-21
+Arsenal,title,1.2,1/5,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Liverpool,title,11.0,10/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Man City,title,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Brighton,title,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Chelsea,title,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Leeds,title,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Brentford,title,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Aston Villa,title,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Bournemouth,title,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Tottenham,title,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Newcastle,title,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Hull,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Everton,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Man Utd,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Nott'm Forest,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Sunderland,title,2501.0,2500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Fulham,title,2501.0,2500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Coventry,title,3501.0,3500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Crystal Palace,title,4501.0,4500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Ipswich,title,4501.0,4500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Ipswich,relegation,1.4,2/5,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Man City,relegation,1.6667,4/6,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Coventry,relegation,1.9091,10/11,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Crystal Palace,relegation,2.375,11/8,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Sunderland,relegation,3.5,5/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Fulham,relegation,3.75,11/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Man Utd,relegation,5.0,4/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Hull,relegation,9.0,8/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Everton,relegation,11.0,10/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Nott'm Forest,relegation,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Tottenham,relegation,67.0,66/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Newcastle,relegation,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Aston Villa,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Leeds,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Bournemouth,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Brentford,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Chelsea,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Brighton,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Liverpool,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Arsenal,top4,1.004,1/250,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Liverpool,top4,1.3333,1/3,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Brighton,top4,1.5333,8/15,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Man City,top4,2.625,13/8,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Brentford,top4,3.25,9/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Chelsea,top4,3.5,5/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Leeds,top4,3.5,5/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Aston Villa,top4,4.0,3/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Bournemouth,top4,6.0,5/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Tottenham,top4,8.0,7/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Newcastle,top4,9.0,8/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Nott'm Forest,top4,41.0,40/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Everton,top4,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Hull,top4,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Man Utd,top4,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Fulham,top4,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Sunderland,top4,251.0,250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Coventry,top4,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Crystal Palace,top4,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24
+Ipswich,top4,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/premier-league,2026-12-24

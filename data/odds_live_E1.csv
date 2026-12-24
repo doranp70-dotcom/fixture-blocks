@@ -1,73 +1,73 @@
 team,market,odds_decimal,odds_frac,bookmaker,source,as_of_date
-Middlesbrough,promotion,1.1429,1/7,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Wolves,promotion,1.3333,1/3,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-West Ham,promotion,2.5,6/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Southampton,promotion,3.25,9/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-West Brom,promotion,3.5,5/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Birmingham,promotion,5.5,9/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Stoke,promotion,6.0,5/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Norwich,promotion,11.0,10/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Swansea,promotion,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-QPR,promotion,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Sheffield United,promotion,26.0,25/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Wrexham,promotion,34.0,33/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Cardiff,promotion,81.0,80/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Portsmouth,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Millwall,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Bolton,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Blackburn,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Derby,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Burnley,promotion,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Watford,promotion,501.0,500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Bristol City,promotion,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Charlton,promotion,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Lincoln,promotion,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Preston,promotion,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Middlesbrough,title,1.8333,5/6,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Wolves,title,3.25,9/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-West Brom,title,13.0,12/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-West Ham,title,13.0,12/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Southampton,title,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Stoke,title,21.0,20/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Birmingham,title,34.0,33/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Norwich,title,67.0,66/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Swansea,title,126.0,125/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-QPR,title,126.0,125/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Sheffield United,title,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Wrexham,title,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Portsmouth,title,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Cardiff,title,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Bolton,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Blackburn,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Millwall,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Burnley,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Derby,title,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Lincoln,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Bristol City,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Charlton,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Watford,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Preston,title,4501.0,4500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Preston,relegation,1.2857,2/7,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Watford,relegation,1.9091,10/11,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Derby,relegation,2.1,11/10,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Lincoln,relegation,2.25,5/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Bristol City,relegation,3.0,2/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Charlton,relegation,4.0,3/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Burnley,relegation,4.5,7/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Sheffield United,relegation,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Bolton,relegation,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Blackburn,relegation,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Millwall,relegation,21.0,20/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Portsmouth,relegation,26.0,25/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Cardiff,relegation,34.0,33/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Wrexham,relegation,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-QPR,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Swansea,relegation,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Norwich,relegation,501.0,500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-West Ham,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Stoke,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-West Brom,relegation,1251.0,1250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Birmingham,relegation,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Southampton,relegation,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Wolves,relegation,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
-Middlesbrough,relegation,2501.0,2500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-21
+Middlesbrough,promotion,1.1429,1/7,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Wolves,promotion,1.3333,1/3,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+West Ham,promotion,2.5,6/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Southampton,promotion,3.25,9/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+West Brom,promotion,3.5,5/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Birmingham,promotion,5.5,9/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Stoke,promotion,6.0,5/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Norwich,promotion,11.0,10/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Swansea,promotion,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+QPR,promotion,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Sheffield United,promotion,26.0,25/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Wrexham,promotion,34.0,33/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Cardiff,promotion,67.0,66/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Portsmouth,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Millwall,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Bolton,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Blackburn,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Derby,promotion,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Burnley,promotion,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Watford,promotion,501.0,500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Bristol City,promotion,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Charlton,promotion,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Lincoln,promotion,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Preston,promotion,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Middlesbrough,title,1.8333,5/6,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Wolves,title,3.25,9/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+West Brom,title,13.0,12/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+West Ham,title,13.0,12/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Southampton,title,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Stoke,title,21.0,20/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Birmingham,title,34.0,33/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Norwich,title,67.0,66/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Swansea,title,126.0,125/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+QPR,title,126.0,125/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Sheffield United,title,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Wrexham,title,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Portsmouth,title,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Cardiff,title,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Bolton,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Blackburn,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Millwall,title,751.0,750/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Burnley,title,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Derby,title,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Lincoln,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Bristol City,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Charlton,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Watford,title,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Preston,title,4501.0,4500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Preston,relegation,1.2857,2/7,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Watford,relegation,1.9091,10/11,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Derby,relegation,2.1,11/10,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Lincoln,relegation,2.25,5/4,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Bristol City,relegation,3.0,2/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Charlton,relegation,4.0,3/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Burnley,relegation,4.5,7/2,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Sheffield United,relegation,15.0,14/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Bolton,relegation,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Blackburn,relegation,17.0,16/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Millwall,relegation,21.0,20/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Portsmouth,relegation,26.0,25/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Cardiff,relegation,34.0,33/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Wrexham,relegation,101.0,100/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+QPR,relegation,151.0,150/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Swansea,relegation,351.0,350/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Norwich,relegation,501.0,500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+West Ham,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Stoke,relegation,1001.0,1000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+West Brom,relegation,1251.0,1250/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Birmingham,relegation,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Southampton,relegation,1501.0,1500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Wolves,relegation,2001.0,2000/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
+Middlesbrough,relegation,2501.0,2500/1,bet365,https://www.bet365.com/hub/en-gb/football/football-competitions/championship,2026-12-24
