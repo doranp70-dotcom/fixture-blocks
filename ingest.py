@@ -14,6 +14,8 @@ inbox/odds_live_E0.txt .. E3.txt   bet365 hub page: a market heading line ("To W
                                    "To Be Promoted", "Top 4 Finish", "To Finish Top 6", "Top 7 Finish") followed by
                                    "Team 5/6, Team 3/1, ..." on the next line(s)
 inbox/manual.json                  entries typed into the dashboard (list of {id, hg, ag, hxg, axg})
+inbox/allcomp/<div>.json           StatsHub team-performance rows (all competitions) per team, for the fixture-load
+                                   columns: {"div","fetched","teams":[{"team","statshub","matches":[{date,competition,home,away,venue,matchId}]}]}
 inbox/goals/<div>_r<nn>.json       StatsHub match events (goal minutes) per round, written by the refresh session:
                                    {"div":"E0","round":3,"matches":[{"matchId","kickoff","home","away","ft","ht",
                                    "goals":[{"minute":"45+2'","team","side":"home"|"away","type","scorer"}, ...] | null}]}
@@ -412,6 +414,55 @@ def ingest_goals():
         say(f"{div}: goal times - {added_m} matches added, {upgraded} filled in, {added_e} goal rows added ({n_ev} of {len(out_m)} matches have events)")
 
 
+# ------------------------------------------------------------------ all-competition games (fixture load / travel)
+ALLCOMP_COLS = ["team", "date", "competition", "home", "away", "venue", "match_id", "fetched"]
+
+
+def ingest_allcomp():
+    """inbox/allcomp/<div>.json (StatsHub getTeamPerformance rows per team, see WEEKLY.md 1c) -> data/allcomp_games.csv.
+    Rows are added, never removed; a (team, match_id) pair already held is left as it is."""
+    files = sorted((INBOX / "allcomp").glob("*.json")) if (INBOX / "allcomp").exists() else []
+    if not files:
+        return
+    f = DATA / "allcomp_games.csv"
+    cur = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=ALLCOMP_COLS)
+    have = set(zip(cur["team"], cur["match_id"]))
+    new, bad = [], 0
+    for p in files:
+        try:
+            d = json.loads(p.read_text())
+        except json.JSONDecodeError as e:
+            say(f"allcomp: {p.name} is not valid JSON ({e}) - skipped")
+            continue
+        for t in d.get("teams", []):
+            if not t.get("matches"):
+                say(f"allcomp: {t.get('team')} has no rows ({t.get('error', 'null')})")
+                continue
+            try:
+                team = canon(t["team"])
+            except KeyError:
+                say(f"allcomp: unknown team {t['team']!r} in {p.name} - skipped")
+                bad += 1
+                continue
+            for m in t["matches"]:
+                mid = m.get("matchId") or f"{m.get('date')}-{m.get('home')}-{m.get('away')}"
+                if (team, mid) in have:
+                    continue
+                try:
+                    datetime.strptime(m["date"], "%Y-%m-%d")
+                except (KeyError, ValueError, TypeError):
+                    continue
+                new.append(dict(team=team, date=m["date"], competition=m.get("competition", ""), home=m.get("home", ""), away=m.get("away", ""),
+                                venue=m.get("venue", ""), match_id=mid, fetched=d.get("fetched", "")))
+                have.add((team, mid))
+    if new:
+        cur = pd.concat([cur, pd.DataFrame(new, columns=ALLCOMP_COLS)], ignore_index=True)
+    cur = cur.sort_values(["team", "date"]).reset_index(drop=True)
+    cur.to_csv(f, index=False)
+    nl = int((~cur["competition"].isin(["Premier League", "Championship", "League One", "League Two"])).sum())
+    say(f"all-competition games - {len(new)} rows added ({len(cur)} held, {nl} cup/European); teams covered: {cur['team'].nunique()}")
+
+
 def main():
     INBOX.mkdir(exist_ok=True)
     as_of = datetime.now().strftime("%Y-%m-%d")
@@ -424,13 +475,14 @@ def main():
     for div in DIVS:
         ingest_odds_live(div, as_of)
     ingest_goals()
+    ingest_allcomp()
     (ROOT / "inbox" / "last_ingest.log").write_text("\n".join(log))
     # Park the processed inbox files so a later run can't silently re-apply stale ones
     # (match odds and live prices are *replaced* by whatever is in the inbox, not merged).
     done = INBOX / "processed" / as_of
     moved = 0
-    for p in list(INBOX.glob("*.txt")) + list(INBOX.glob("*.json")) + list(INBOX.glob("goals/*.json")):
-        sub = done / "goals" if p.parent.name == "goals" else done
+    for p in list(INBOX.glob("*.txt")) + list(INBOX.glob("*.json")) + list(INBOX.glob("goals/*.json")) + list(INBOX.glob("allcomp/*.json")):
+        sub = done / p.parent.name if p.parent.name in ("goals", "allcomp") else done
         sub.mkdir(parents=True, exist_ok=True)
         p.rename(sub / p.name)
         moved += 1

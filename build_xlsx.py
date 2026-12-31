@@ -538,13 +538,13 @@ def build(results: dict, path: Path):
     wwk["A1"].font = F_TITLE
     wwk["A2"] = "Luck = points minus xG-implied points (negative = playing better than the points say). Perf = xG-implied points minus the August market expectation. Tilt (-5..+5, + = home) = 4 x luck gap + 4 x performance gap (both per game, shrunk toward 0 while samples are small) + 8 x (current-model P(home) - market P(home)). Market P = published pre-match price where football-data has it, else the August model. Rebuilt every week."
     wwk["A2"].font = F_NOTE
-    wh2 = ["League", "Kick-off", "Home", "Pos", "Away", "Pos", "Home luck", "Home perf", "Home vs mkt", "Away luck", "Away perf", "Away vs mkt", "Home xGD/gm", "Away xGD/gm", "P(H) Aug", "P(D) Aug", "P(A) Aug", "P(H) mkt", "P(A) mkt", "Mkt source", "P(H) model", "P(A) model", "Luck gap", "Perf gap", "Model edge (H)", "Tilt", "Lean"]
+    wh2 = ["League", "Kick-off", "Home", "Pos", "Away", "Pos", "Home luck", "Home perf", "Home vs mkt", "Away luck", "Away perf", "Away vs mkt", "Home xGD/gm", "Away xGD/gm", "P(H) Aug", "P(D) Aug", "P(A) Aug", "P(H) mkt", "P(A) mkt", "Mkt source", "P(H) model", "P(A) model", "Luck gap", "Perf gap", "Model edge (H)", "Tilt", "Lean", "Home games 10d", "Home games 20d", "Home games 30d", "Home km 30d", "Home rest (days)", "Away games 10d", "Away games 20d", "Away games 30d", "Away km 30d", "Away rest (days)", "Trip km", "Load gap (A-H, 20d)"]
     for i, h in enumerate(wh2, 1):
         c = wwk.cell(row=4, column=i, value=h); c.font, c.fill, c.alignment = F_HDR, FILL_HDR, CENTER
     r = 5
     if not wk.empty:
         for _, x in wk.assign(a=wk["tilt"].abs()).sort_values("a", ascending=False).iterrows():
-            vals = [league_name[x["div"]], x.kickoff.to_pydatetime(), x.home, x.home_pos, x.away, x.away_pos, x.home_luck, x.home_perf, x.home_vs_mkt, x.away_luck, x.away_perf, x.away_vs_mkt, x.home_xgd_pg, x.away_xgd_pg, x.aug_pH, x.aug_pD, x.aug_pA, x.mkt_pH, x.mkt_pA, x.mkt_source, x.now_pH, x.now_pA, x.luck_gap, x.perf_gap, x.model_edge_home, x.tilt, x.lean]
+            vals = [league_name[x["div"]], x.kickoff.to_pydatetime(), x.home, x.home_pos, x.away, x.away_pos, x.home_luck, x.home_perf, x.home_vs_mkt, x.away_luck, x.away_perf, x.away_vs_mkt, x.home_xgd_pg, x.away_xgd_pg, x.aug_pH, x.aug_pD, x.aug_pA, x.mkt_pH, x.mkt_pA, x.mkt_source, x.now_pH, x.now_pA, x.luck_gap, x.perf_gap, x.model_edge_home, x.tilt, x.lean, x.get("home_g10"), x.get("home_g20"), x.get("home_g30"), x.get("home_km30"), x.get("home_rest"), x.get("away_g10"), x.get("away_g20"), x.get("away_g30"), x.get("away_km30"), x.get("away_rest"), x.get("trip_km"), x.get("load_gap")]
             for c, v in enumerate(vals, 1):
                 if isinstance(v, float) and pd.isna(v):
                     v = None
@@ -559,6 +559,36 @@ def build(results: dict, path: Path):
                     cell.number_format = '+0.0%;-0.0%;0.0%'
             r += 1
         wwk.conditional_formatting.add(f"Z5:Z{r-1}", ColorScaleRule(start_type="num", start_value=-5, start_color="F8696B", mid_type="num", mid_value=0, mid_color="FFFFFF", end_type="num", end_value=5, end_color="63BE7B"))
+
+    # ------------------------------------------------------------------ Load (games + travel in the last 10/20/30 days, all competitions)
+    wld = wb.create_sheet("Load")
+    wld["A1"] = "Fixture load: games played and distance travelled in the last 10 / 20 / 30 days, all competitions"
+    wld["A1"].font = F_TITLE
+    wld["A2"] = ("Games = league + FA Cup + EFL Cup + EFL Trophy + Europe (cup/European games from StatsHub, which can lag a day). Counted up to the day before the 'as of' date. "
+                 "km = one-way straight-line distance from the team's own ground to each away/neutral ground in the window (data/stadiums.csv); 'km unknown' counts away games at grounds with no coordinates. "
+                 "Rest = days since the last game in any competition. Informational - not yet part of the tilt.")
+    wld["A2"].font = F_NOTE
+    lh = ["League", "Team", "As of", "Games 10d", "Games 20d", "Games 30d", "Cup/Euro 30d", "km 10d", "km 20d", "km 30d", "km unknown 30d", "Rest (days)", "Last 30 days"]
+    for i, h in enumerate(lh, 1):
+        c = wld.cell(row=4, column=i, value=h); c.font, c.fill, c.alignment = F_HDR, FILL_HDR, CENTER
+    r = 5
+    for d, res in results.items():
+        ld = res.get("load")
+        if ld is None or ld.empty:
+            continue
+        for _, x in ld.sort_values(["g30", "km30"], ascending=False).iterrows():
+            vals = [league_name[d], x["team"], x["asof"], x.g10, x.g20, x.g30, x.cup30, x.km10, x.km20, x.km30, x.kmunk30, x.days_rest, x.recent]
+            for c, v in enumerate(vals, 1):
+                if isinstance(v, float) and pd.isna(v):
+                    v = None
+                cell = wld.cell(row=r, column=c, value=v); cell.font = F_BASE
+            r += 1
+    if r > 5:
+        wld.conditional_formatting.add(f"E5:E{r-1}", ColorScaleRule(start_type="num", start_value=2, start_color="63BE7B", mid_type="num", mid_value=5, mid_color="FFFFFF", end_type="num", end_value=8, end_color="F8696B"))
+        wld.conditional_formatting.add(f"J5:J{r-1}", ColorScaleRule(start_type="min", start_color="FFFFFF", end_type="max", end_color="F8696B"))
+    for col, w in zip("ABCDEFGHIJKLM", (16, 22, 12, 10, 10, 10, 12, 9, 9, 9, 13, 11, 120)):
+        wld.column_dimensions[col].width = w
+    wld.freeze_panes = "C5"
 
     # ------------------------------------------------------------------ Game state (from goal minutes)
     wgs = wb.create_sheet("Game state")
@@ -929,7 +959,7 @@ def build(results: dict, path: Path):
     wd.sheet_properties.tabColor = "1F3864"
 
     # order sheets
-    order = ["README", "Glossary"] + [DIVS[d]["name"] for d in DIVS] + ["Team", "This week", "Grid read", "Game state", "Match markets", "Tendencies", "Scanner", "Movers", "What-if", "Charts", "Blocks", "TeamGames", "Matches", "Ratings", "Context", "Helper", "NextGames"]
+    order = ["README", "Glossary"] + [DIVS[d]["name"] for d in DIVS] + ["Team", "This week", "Load", "Grid read", "Game state", "Match markets", "Tendencies", "Scanner", "Movers", "What-if", "Charts", "Blocks", "TeamGames", "Matches", "Ratings", "Context", "Helper", "NextGames"]
     wb._sheets = [wb[n] for n in order]
     wb.active = 1
     wb.calculation.fullCalcOnLoad = True

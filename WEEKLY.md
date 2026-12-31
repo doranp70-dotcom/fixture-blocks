@@ -121,10 +121,31 @@ Known limits: StatsHub allows **about 200 distinct lookups per account per day (
 sometimes fail upstream (HTTP 429 / "failed on StatsHub's side"): retry up to 3 times after a short wait.
 Coverage so far is shown on each goal-times column ("goal times from n of m games").
 
+## 1c. All-competition games from StatsHub (for the fixture-load columns: games in the last 10/20/30 days, km travelled)
+The **Load** columns (team table, This week, the Load sheet, the team panel) count every match in every competition
+and the km travelled to away grounds (`data/stadiums.csv` has the 92 grounds plus the cup/European venues seen so far;
+`load.py` does the sums). League games come from `data/fixtures_*.csv`; cup, EFL Trophy and European games come from
+StatsHub's `getTeamPerformance` rows, merged into `data/allcomp_games.csv` by `ingest.py` (rows are only ever added).
+
+After the goal minutes (1b), while the StatsHub allowance lasts (92 lookups; skip teams, newest first by this week's
+fixtures, if `getMyAllowance` shows fewer than ~100 left — the columns then say so for those teams only):
+1. Delegate to four subagents (one per division). Each calls `mcp__Starshub__getTeamPerformance(teamId=<team>, limit=20,
+   _save_result_to_file=true)` per team — pass the full name where the short one misfires ("Leeds United", "Milton Keynes Dons",
+   "AFC Bournemouth", "Nottingham Forest", "Tottenham Hotspur") and check `inputNotes` names the right English club — and
+   writes `inbox/allcomp/<div>.json`:
+   `{"div":"E0","fetched":"YYYY-MM-DD","teams":[{"team":"<our name>","statshub":"<name read>","matches":[{"date","competition","home","away","venue","matchId"}, ...]}]}`
+   (rows copied verbatim; a team that could not be fetched goes in with `"matches": null`). 429s: wait 50 s, retry up to 3 times.
+2. `python ingest.py` (merges and parks the files) then `python build.py`. The ingest line
+   "all-competition games - n rows added" should show new rows for every division that played a cup round.
+3. If the ingest log says `allcomp: unknown team`, add the alias to `names.py`. If `out/load.csv` shows `kmunk30 > 0`,
+   an away ground is missing from `data/stadiums.csv` — add its coordinates (team name exactly as StatsHub spells it).
+StatsHub's team rows lag a day for the newest game, which does not matter for league games (we hold them) but a cup tie
+played the night before a run can be missing until the next run.
+
 ## 2. Ingest, build, check
 ```
 python stage_sources.py # (if not already done in 1a) copies sources/ into inbox/
-python ingest.py        # merges inbox/ into data/, prints what changed (also inbox/last_ingest.log)
+python ingest.py        # merges inbox/ into data/ (incl. inbox/goals/ and inbox/allcomp/), prints what changed (also inbox/last_ingest.log)
                         # then moves the inbox files to inbox/processed/<date>/ — never copy old inbox files back:
                         # match odds and live prices are REPLACED by whatever is in the inbox, so a stale file
                         # silently rolls those columns back

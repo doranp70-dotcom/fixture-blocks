@@ -733,8 +733,13 @@ def build_division(div, refit=False):
 
     # --- this week's fixtures rated on luck / underlying performance
     week = fixtures_this_week(div, fx, ts)
+    # --- fixture load: games and km travelled in the last 10/20/30 days, all competitions (load.py)
+    import load as _load
+    ld, ltg, stadiums = _load.division_load(div, fx)
+    ts = ts.merge(ld.drop(columns=["asof"]), on="team", how="left")
+    week = _load.fixture_load(div, fx, week, ltg, stadiums)
     return dict(div=div, cfg=cfg, fixtures=fx, team_games=tg, blocks=blocks, teams=ts, ratings=ratings,
-                scanner=scanner, week=week, fit_loss=fit_loss, n_rerate=n_fit)
+                scanner=scanner, week=week, fit_loss=fit_loss, n_rerate=n_fit, load=ld)
 
 
 def fixtures_this_week(div, fx, ts, today=None, horizon_days=8):
@@ -858,6 +863,9 @@ def build_all(refit=False, do_snapshot=True):
     wk = [r["week"] for r in divres.values() if not r["week"].empty]
     if wk:
         pd.concat(wk).to_csv(OUT / "this_week.csv", index=False)
+    ld = [r["load"].assign(div=d) for d, r in divres.items() if "load" in r and not r["load"].empty]
+    if ld:
+        pd.concat(ld).to_csv(OUT / "load.csv", index=False)
     if do_snapshot:
         when, movers, dates = snapshot(divres)
         results["_snapshot"] = dict(when=when, movers=movers, dates=dates)

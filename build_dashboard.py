@@ -120,6 +120,9 @@ def build(results: dict, path: Path):
                 "remGames": clean(t.rem_games), "remPpg": clean(t.rem_mkt_ppg), "remNowPpg": clean(t.rem_now_ppg), "next4Mkt": clean(t.next4_mkt), "next4Now": clean(t.next4_now), "next8Mkt": clean(t.next8_mkt), "next4Fix": t.next4_fix if isinstance(t.next4_fix, str) else "",
                 "last4Pts": clean(t.last4_pts), "last4Mkt": clean(t.last4_mkt), "last4Xgxp": clean(t.last4_xgxp), "last4N": clean(t.last4_n),
                 "europe": t.europe if isinstance(t.europe, str) else "", "context": t.context if isinstance(t.context, str) else "",
+                "g10": clean(t.get("g10")), "g20": clean(t.get("g20")), "g30": clean(t.get("g30")), "cup30": clean(t.get("cup30")),
+                "km10": clean(t.get("km10")), "km20": clean(t.get("km20")), "km30": clean(t.get("km30")), "kmunk30": clean(t.get("kmunk30")),
+                "daysRest": clean(t.get("days_rest")), "recent": t.get("recent") if isinstance(t.get("recent"), str) else "",
             })
         games = {}
         for team, g in r["team_games"].groupby("team"):
