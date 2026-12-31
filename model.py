@@ -742,7 +742,7 @@ def build_division(div, refit=False):
                 scanner=scanner, week=week, fit_loss=fit_loss, n_rerate=n_fit, load=ld)
 
 
-def fixtures_this_week(div, fx, ts, today=None, horizon_days=8):
+def fixtures_this_week(div, fx, ts, today=None, horizon_days=28):
     """Upcoming fixtures in the next `horizon_days`, each rated on how the two teams' underlying
     numbers (xG performance vs market, and luck = points vs xG) tilt the game relative to the
     market. Positive tilt favours the home side."""

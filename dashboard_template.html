@@ -344,6 +344,7 @@ table{border-collapse:separate;border-spacing:0;width:100%}
   <div id="v-week" class="hidden">
     <div class="strip" id="wstrip"></div>
     <section class="panel" style="margin-top:14px">
+      <div class="filters" id="wkFilter"><span class="eyebrow">Show</span><div class="seg" id="wkRange"><button data-r="8" aria-pressed="true">Next 8 days</button><button data-r="wkend" aria-pressed="false">Next weekend</button><button data-r="mid" aria-pressed="false">Next midweek</button><button data-r="28" aria-pressed="false">Next 4 weeks</button></div><span class="eyebrow" style="margin-left:10px">Gameweek</span><select id="wkRound" class="sel"><option value="">any</option></select><span class="eyebrow" style="margin-left:10px">Dates</span><span id="wkDates"></span></div>
       <div class="filters"><span class="eyebrow">Sort by</span><div class="seg" id="wkSort"><button data-s="tilt" aria-pressed="true">Tilt</button><button data-s="grid" aria-pressed="false">Grid edge</button><button data-s="gvo" aria-pressed="false">Grid v bookies</button><button data-s="load" aria-pressed="false">Load gap</button><button data-s="ko" aria-pressed="false">Kick-off</button></div><span class="tsub" id="wnote"></span></div>
       <div class="scroll dt"><table id="wktable"></table></div>
       <div class="note"><b>Grid read.</b> What the Match preview's results grid says, as a number: how each side did against the opponents they have both played (venue-matched where possible, residual to the league's home/away averages), plus the home side's home record against the away side's away record. <b>Grid edge</b> is in points per game, positive = home; <b>n</b> is the number of common opponents (fewer than 4 is greyed and never leans). <b>Grid v odds</b> is how much more the grid likes the home side than the match price does, after calibrating this season's grid reads against the bookmakers; positive = the grid is warmer on the home side than the bookmaker. <b>Agree</b> marks where the grid lean and the model tilt point the same way. <span id="gbt"></span></div>
@@ -707,7 +708,7 @@ function startRows(){ const all=[]; for(const d of ALLDIVS){ const D=DATA.divs[d
 function renderStart(){
   const n=Object.values(DATA.divs).reduce((a,d)=>a+d.teams.reduce((x,t)=>x+t.played,0),0)/2;
   $('#intro').innerHTML=`<p><b>What this is.</b> Every team in the Premier League, Championship, League One and League Two, with its season cut into blocks of four games. For each block you see the points the team <b>won</b>, the points the bookmakers <b>expected</b> before the season, and the points the team <b>deserved</b> on the chances it created. Blue means ahead of expectations, red behind.</p>
-    <p><b>How to use it.</b> Pick a division at the top. <b>Blocks</b> is the main grid — click any team for its full story. <b>This week</b> rates the coming fixtures (now with each side's fixture load — games in the last 10/20/30 days in all competitions, km travelled and rest days) and ranks each game week by the results grid. <b>Game state</b> shows what every team does when leading, level and trailing. <b>Match chances</b> gives the model’s chance of things happening in each game in the next 10 days — three or more goals, both teams scoring, who scores first, a team scoring twice, the half-time result, corners and winning margins — from the data only, no odds. <b>Odds check</b> shows where the model and the bookmaker disagree about the title, promotion and relegation. <b>What's changed</b> is the week-on-week movement. Use the <b>?</b> next to any word for a plain explanation, and switch <b>Simple / Everything</b> to hide or show the technical columns.</p>
+    <p><b>How to use it.</b> Pick a division at the top. <b>Blocks</b> is the main grid — click any team for its full story. <b>This week</b> rates the coming fixtures — filter them by the next 8 days, the next weekend or midweek, the next four weeks, a single gameweek or any set of dates (now with each side's fixture load — games in the last 10/20/30 days in all competitions, km travelled and rest days) and ranks each game week by the results grid. <b>Game state</b> shows what every team does when leading, level and trailing. <b>Match chances</b> gives the model’s chance of things happening in each game in the next 10 days — three or more goals, both teams scoring, who scores first, a team scoring twice, the half-time result, corners and winning margins — from the data only, no odds. <b>Odds check</b> shows where the model and the bookmaker disagree about the title, promotion and relegation. <b>What's changed</b> is the week-on-week movement. Use the <b>?</b> next to any word for a plain explanation, and switch <b>Simple / Everything</b> to hide or show the technical columns.</p>
     <p><b>Odds.</b> Every set of odds is shown as <b>August → now</b> (Sky Bet before the season, then bet365 at each refresh), and always with the percentage chance it implies next to it. Click a team for its full odds history with a date picker.</p>
     <p class="tsub">Data to ${DATA.updated} · ${n} games played across the four divisions · updates itself automatically every Monday and Thursday at 7am UK (after the weekend and midweek games) — no need to ask.</p>`;
   const all=startRows();
@@ -847,9 +848,44 @@ function renderGrid(){
 function showTip(e, html){ const t=$('#tip'); t.innerHTML=html; t.style.display='block'; const w=t.offsetWidth, x=e.clientX+14, y=e.clientY+14; t.style.left=Math.min(x, innerWidth-w-8)+'px'; t.style.top=(y+t.offsetHeight>innerHeight? e.clientY-t.offsetHeight-8 : y)+'px'; }
 function hideTip(){ $('#tip').style.display='none'; }
 
+// ---------- this week: date / gameweek filters
+S.wkRange=S.wkRange||'8'; S.wkDates=S.wkDates||new Set(); S.wkRound=S.wkRound||'';
+const dkey=s=>String(s).slice(0,10);
+function addDays(iso,n){ const d=new Date(iso+'T12:00:00'); d.setDate(d.getDate()+n); return d.toISOString().slice(0,10); }
+function weekWindow(){
+  const t0=DATA.today||new Date().toISOString().slice(0,10);
+  if(S.wkRange==='28') return [t0, addDays(t0,28)];
+  if(S.wkRange==='wkend'){ // the next Friday-to-Monday block (today counts if it is Fri-Mon)
+    const dow=new Date(t0+'T12:00:00').getDay(); // 0 Sun .. 6 Sat
+    const toFri=(5-dow+7)%7; let start=addDays(t0,toFri); if(dow===6||dow===0||dow===1) start=addDays(t0,-((dow+2)%7)); return [start<t0?t0:start, addDays(start,4)]; }
+  if(S.wkRange==='mid'){ // the next Tuesday-to-Thursday block
+    const dow=new Date(t0+'T12:00:00').getDay(); const toTue=(2-dow+7)%7; let start=addDays(t0,toTue); if(dow===3) start=addDays(t0,-1); return [start<t0?t0:start, addDays(start,3)]; }
+  return [t0, addDays(t0,8)];
+}
+function weekRowsAll(){ let rows=[]; for(const d of curDivs()) for(const w of DATA.divs[d].week) rows.push({...w, div:d}); return rows; }
+function weekRows(){
+  let rows=weekRowsAll();
+  if(S.wkRound){ const [d,r]=S.wkRound.split(':'); return rows.filter(w=>w.div===d&&String(w.round)===r); }
+  const [a,b]=weekWindow(); rows=rows.filter(w=>dkey(w.kickoff)>=a&&dkey(w.kickoff)<b);
+  if(S.wkDates.size) rows=rows.filter(w=>S.wkDates.has(dkey(w.kickoff)));
+  return rows;
+}
+function renderWeekFilter(){
+  $$('#wkRange button').forEach(b=>{ b.setAttribute('aria-pressed', b.dataset.r===S.wkRange&&!S.wkRound?'true':'false'); b.onclick=()=>{ S.wkRange=b.dataset.r; S.wkRound=''; S.wkDates=new Set(); renderWeek(); }; });
+  const all=weekRowsAll(); const sel=$('#wkRound'); const opts=[];
+  for(const d of curDivs()){ const rs=[...new Set(all.filter(w=>w.div===d).map(w=>w.round))].sort((a,b)=>a-b); for(const r of rs){ const ks=all.filter(w=>w.div===d&&w.round===r).map(w=>dkey(w.kickoff)).sort(); const f=d1=>new Date(d1+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'}); opts.push(`<option value="${d}:${r}" ${S.wkRound===d+':'+r?'selected':''}>${DATA.divs[d].short} round ${r} · ${ks[0]===ks[ks.length-1]?f(ks[0]):f(ks[0])+' – '+f(ks[ks.length-1])} (${ks.length})</option>`); } }
+  sel.innerHTML='<option value="">any</option>'+opts.join(''); sel.value=S.wkRound; sel.onchange=()=>{ S.wkRound=sel.value; S.wkDates=new Set(); renderWeek(); };
+  const [a,b]=weekWindow(); const inWin=S.wkRound?all.filter(w=>{const [d,r]=S.wkRound.split(':'); return w.div===d&&String(w.round)===r;}):all.filter(w=>dkey(w.kickoff)>=a&&dkey(w.kickoff)<b);
+  const dates=[...new Set(inWin.map(w=>dkey(w.kickoff)))].sort();
+  $('#wkDates').innerHTML=dates.map(k=>{ const n=inWin.filter(w=>dkey(w.kickoff)===k).length; const on=S.wkDates.has(k); return `<button class="chip" data-k="${k}" style="cursor:pointer;margin:0 3px 3px 0;${on?'background:var(--ink);color:#fff;border-color:var(--ink)':''}">${new Date(k+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})} <span style="opacity:.7">${n}</span></button>`; }).join('')+(S.wkDates.size?`<button class="chip" id="wkDatesClear" style="cursor:pointer">all dates ×</button>`:'');
+  $$('#wkDates button[data-k]').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(S.wkDates.has(k)) S.wkDates.delete(k); else S.wkDates.add(k); renderWeek(); });
+  const c=$('#wkDatesClear'); if(c) c.onclick=()=>{ S.wkDates=new Set(); renderWeek(); };
+}
+function weekLabel(){ if(S.wkRound){ const [d,r]=S.wkRound.split(':'); return `${DATA.divs[d].name} round ${r}`; } const lab={'8':'the next 8 days','wkend':'the next weekend (Fri–Mon)','mid':'the next midweek (Tue–Thu)','28':'the next 4 weeks'}[S.wkRange]; const ds=S.wkDates.size?` on ${[...S.wkDates].sort().map(k=>new Date(k+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})).join(', ')}`:''; return lab+ds+(S.div==='ALL'?' across all four divisions':' in the '+DATA.divs[S.div].name); }
 // ---------- this week
 function renderWeek(){
-  let rows=[]; for(const d of ALLDIVS) for(const w of DATA.divs[d].week) rows.push({...w, div:d});
+  renderWeekFilter();
+  let rows=weekRows();
   // cards: unlucky (playing better than points) / lucky (worse than points) with next fixture
   const all=[]; for(const d of ALLDIVS) for(const t of DATA.divs[d].teams) if(t.played>0){ const sh=t.played/(t.played+4); const nxt=DATA.divs[d].gamesByTeam[t.team].find(g=>g.pts==null); all.push({...t, div:d, luckPg:t.luck/t.played*sh, perfPg:(t.xgXp-t.mktXpPlayed)/t.played*sh, nxt}); }
   const card=(title, list, good)=>`<div class="card"><h3>${title}</h3><ol>${list.map(t=>`<li data-team="${esc(t.team)}"><span>${esc(t.team)} <span class="tsub">${DATA.divs[t.div].short} · luck ${pm(t.luck,1)} · perf ${pm(t.xgXp-t.mktXpPlayed,1)}</span><br><span class="tsub">next: ${t.nxt?(t.nxt.v==='H'?'v ':'@ ')+esc(t.nxt.opp)+' '+dfmt(t.nxt.date):'—'}</span></span><b class="${cls(t.luckPg)}">${pm(t.luckPg,2)}<span class="tsub">/gm</span></b></li>`).join('')}</ol></div>`;
@@ -870,7 +906,7 @@ function renderWeek(){
     <td class="${cls(w.home_luck)}">${pm(w.home_luck,1)}</td><td class="${cls(w.home_perf)}">${pm(w.home_perf,1)}</td><td class="${cls(w.away_luck)}">${pm(w.away_luck,1)}</td><td class="${cls(w.away_perf)}">${pm(w.away_perf,1)}</td>${loadCell(w,'home')}${loadCell(w,'away')}${travelCell(w,'home')}${travelCell(w,'away')}<td class="adv ${w.load_gap==null?'':w.load_gap>0?'pos':w.load_gap<0?'neg':''}">${w.load_gap==null?'–':pm(w.load_gap,0)}</td>
     <td class="adv">${pct(w.aug_pH)}</td><td title="${esc(w.mkt_source)}">${pct(w.mkt_pH)}<span class="tsub"> ${w.mkt_source==='Aug model'?'':'★'}</span></td><td>${pct(w.now_pH)}</td><td><b class="${w.lean==='Home'?'pos':w.lean==='Away'?'neg':''}">${w.lean}</b></td><td>${bar(w.tilt)} <span class="tsub">${pm(w.tilt,1)}</span></td>${gridCells(w)}</tr>`; }
   const sortLab={tilt:'biggest tilt first',grid:'clearest grid edge first',gvo:'biggest gap between grid and odds first',load:'biggest difference in recent games played first (then most km travelled in 20 days)',ko:'by kick-off'}[S.wkSort];
-  $('#wktable').innerHTML=h+'</tbody>'; bindHelp($('#wktable')); $('#wnote').textContent=`${rows.length} fixtures in the next 8 days across all four divisions, ${sortLab} · ★ = published pre-match price`;
+  $('#wktable').innerHTML=h+'</tbody>'; bindHelp($('#wktable')); $('#wnote').textContent=`${rows.length} fixtures in ${weekLabel()}, ${sortLab} · ★ = published pre-match price`;
   $$('#wktable .clk[data-team]').forEach(b=>b.onclick=()=>selectTeam(b.dataset.team)); bindPreviewButtons($('#wktable'));
   const bt=DATA.gridBacktest; if(bt&&bt.bands&&bt.bands.length){ const b4=bt.bands.filter(x=>x.with_lean>0); $('#gbt').innerHTML=`<b>Backtest so far</b> (${bt.n} played games with a price, grid read computed as it stood before each game): `+b4.map(x=>`${esc(x.band)}: grid lean right ${Math.round(x.grid_hit_rate*100)}% of ${x.with_lean} games, the bookmaker's favourite ${Math.round(x.mkt_fav_hit_rate_same*100)}% of the same games`).join('; ')+`. So far the grid is a read of form, not an edge over the price — use it with the tilt, not instead of it.`; } else $('#gbt').textContent='';
   renderWeekRank();
@@ -884,10 +920,10 @@ function gridCells(w){
 function renderWeekRank(){
   const divs=curDivs(); let out='';
   for(const d of divs){
-    const D=DATA.divs[d]; const G=D.grid||{}; const wk=D.week||[];
-    const rounds=[...new Set(wk.map(w=>w.round))].sort((a,b)=>a-b); if(!rounds.length){ continue; }
+    const D=DATA.divs[d]; const G=D.grid||{}; const wk=D.week||[]; const shown=weekRows().filter(w=>w.div===d);
+    const rounds=[...new Set(shown.map(w=>w.round))].sort((a,b)=>a-b); if(!rounds.length){ continue; }
     for(const rnd of rounds){
-      const fx=D.fixtures.filter(f=>f.round===rnd && f.hg==null && G[f.id]).map(f=>({...f, g:G[f.id], w:wk.find(x=>x.match_id===f.id)}));
+      const keep=new Set(shown.filter(w=>w.round===rnd).map(w=>w.match_id)); const fx=D.fixtures.filter(f=>f.round===rnd && f.hg==null && G[f.id] && (S.wkRound||keep.has(f.id))).map(f=>({...f, g:G[f.id], w:wk.find(x=>x.match_id===f.id)}));
       if(!fx.length) continue;
       fx.sort((a,b)=>(a.g.grid_rank_week||99)-(b.g.grid_rank_week||99));
       out+=`<h3 style="font-family:'Barlow Condensed',Arial,sans-serif;font-size:17px;font-weight:600;margin:10px 0 4px">${esc(D.name)} · round ${rnd} <span class="tsub">(${fx.length} fixtures, best to worst by grid edge)</span></h3>
@@ -899,7 +935,7 @@ function renderWeekRank(){
     }
   }
   $('#rkbody').innerHTML=out||'<div class="tsub" style="padding:8px 0">No upcoming round with grid data.</div>';
-  $('#rknote').textContent='One table per division for the round(s) in the next 8 days; # is the rank by clearest grid edge. Common opp. and Venue form are the two halves of the edge, in points per game, positive = home.';
+  $('#rknote').textContent='One table per division for the round(s) shown above (follows the Show / Gameweek / Dates filters; a gameweek shows its whole round); # is the rank by clearest grid edge. Common opp. and Venue form are the two halves of the edge, in points per game, positive = home.';
   bindHelp($('#rkbody')); $$('#rkbody .clk[data-team]').forEach(b=>b.onclick=()=>selectTeam(b.dataset.team)); bindPreviewButtons($('#rkbody'));
 }
 
