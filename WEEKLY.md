@@ -139,6 +139,9 @@ fixtures, if `getMyAllowance` shows fewer than ~100 left — the columns then sa
    "all-competition games - n rows added" should show new rows for every division that played a cup round.
 3. If the ingest log says `allcomp: unknown team`, add the alias to `names.py`. If `out/load.csv` shows `kmunk30 > 0`,
    an away ground is missing from `data/stadiums.csv` — add its coordinates (team name exactly as StatsHub spells it).
+`build.py` refits the load effects every run (`loadfx.py`: this season's results against the market price, by games in the
+last 10 days, rest days and km travelled, each side relative to the other) and folds them into the This-week tilt at half
+weight, capped; `out/load_effects.json` and the Load sheet show what was fitted and what is applied. Nothing to do by hand.
 StatsHub's team rows lag a day for the newest game, which does not matter for league games (we hold them) but a cup tie
 played the night before a run can be missing until the next run.
 

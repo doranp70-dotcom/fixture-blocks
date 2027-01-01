@@ -93,9 +93,11 @@ def build(results: dict, path: Path):
     grid_info = results.get("_grid", {})
     gsdf = results.get("_gamestate", pd.DataFrame())
     gsdf = gsdf if isinstance(gsdf, pd.DataFrame) else pd.DataFrame()
+    lf = results.get("_loadfx", {})
     results = {k: v for k, v in results.items() if not k.startswith("_")}
     data = {"updated": datetime.now().strftime("%-d %b %Y"), "today": datetime.now().strftime("%Y-%m-%d"), "snapshot": snap.get("when"), "divs": {}, "history": load_history()}
     gs = grid_info.get("summary", pd.DataFrame()) if grid_info else pd.DataFrame()
+    data["loadfx"] = {"text": lf.get("text", ""), "effects": lf.get("effects", {})}
     data["gridBacktest"] = {"a": clean(grid_info.get("a")), "b": clean(grid_info.get("b")),
                             "bands": [{k: clean(x[k]) for k in gs.columns} for _, x in gs.iterrows()] if not gs.empty else [],
                             "n": int(len(grid_info["backtest"])) if grid_info and not grid_info.get("backtest", pd.DataFrame()).empty else 0}

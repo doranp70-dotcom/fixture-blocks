@@ -223,8 +223,16 @@ def build_markets(results, horizon_days=10, today=None):
         for _, m in up.iterrows():
             h, a = m.home, m.away
             lh, la = lambdas(ts.loc[h, "att_now"], ts.loc[h, "def_now"], ts.loc[a, "att_now"], ts.loc[a, "def_now"], cfg)
+            # fixture-load adjustment (loadfx.py): travel and short rest trim a side's expected goals, shrunk and capped
+            mult_h = mult_a = 1.0
+            eff = results.get("_loadfx", {}).get("effects")
+            if eff and "load_tg" in r:
+                import loadfx
+                mult_h = loadfx.goal_multiplier(eff, loadfx.side_load(r["load_tg"], r["stadiums"], h, m.kickoff))
+                mult_a = loadfx.goal_multiplier(eff, loadfx.side_load(r["load_tg"], r["stadiums"], a, m.kickoff))
+                lh, la = lh * mult_h, la * mult_a
             row = dict(div=div, league=cfg["name"], match_id=m.match_id, kickoff=m.kickoff, home=h, away=a, round=int(m["round"]),
-                       exp_home_goals=float(lh), exp_away_goals=float(la))
+                       exp_home_goals=float(lh), exp_away_goals=float(la), load_mult_home=mult_h, load_mult_away=mult_a)
             row.update(goals_markets(float(lh), float(la), cfg["rho"]))
             row.update(half_markets(float(lh), float(la), share))
             mu_h = lh_avg * cfac[h][0] * cfac[a][1]

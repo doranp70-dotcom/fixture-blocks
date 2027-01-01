@@ -739,7 +739,7 @@ def build_division(div, refit=False):
     ts = ts.merge(ld.drop(columns=["asof"]), on="team", how="left")
     week = _load.fixture_load(div, fx, week, ltg, stadiums)
     return dict(div=div, cfg=cfg, fixtures=fx, team_games=tg, blocks=blocks, teams=ts, ratings=ratings,
-                scanner=scanner, week=week, fit_loss=fit_loss, n_rerate=n_fit, load=ld)
+                scanner=scanner, week=week, fit_loss=fit_loss, n_rerate=n_fit, load=ld, load_tg=ltg, stadiums=stadiums)
 
 
 def fixtures_this_week(div, fx, ts, today=None, horizon_days=28):
@@ -838,10 +838,43 @@ def add_grid_read(results):
     return results
 
 
+def apply_load_effects(results):
+    """Backtest this season's games against fixture load (loadfx.py) and fold the shrunk effects into the
+    this-week tilt: load_tilt = 8 x the change in the home side's win chance implied by the two sides' load."""
+    import loadfx
+    hist = loadfx.build_history(results)
+    eff = loadfx.fit(hist) if not hist.empty else {}
+    loadfx.save(eff, hist)
+    results["_loadfx"] = dict(effects=eff, history=hist, text=loadfx.describe(eff))
+    for d, r in results.items():
+        if d.startswith("_") or r["week"].empty:
+            continue
+        wk = r["week"]
+        shifts, tilts = [], []
+        for _, m in wk.iterrows():
+            hl = loadfx.side_load(r["load_tg"], r["stadiums"], m.home, m.kickoff)
+            al = loadfx.side_load(r["load_tg"], r["stadiums"], m.away, m.kickoff)
+            sh = loadfx.result_shift(eff, hl, al)
+            pH2, _, _ = loadfx.adjust_1x2(m.mkt_pH, m.mkt_pD, m.mkt_pA, sh)
+            shifts.append(sh)
+            tilts.append(8.0 * (pH2 - m.mkt_pH) if not pd.isna(pH2) else 0.0)
+        wk["load_shift"] = shifts
+        wk["load_tilt"] = tilts
+        wk["tilt_base"] = wk["tilt"]
+        wk["tilt"] = np.clip(wk["tilt_base"] + wk["load_tilt"], -5, 5)
+        wk["lean"] = np.where(wk["tilt"] >= 1.0, "Home", np.where(wk["tilt"] <= -1.0, "Away", "Neutral"))
+        if "grid_lean" in wk.columns:
+            wk["grid_agree"] = np.where(wk["grid_lean"].isin(["Home", "Away"]) & wk["lean"].isin(["Home", "Away"]),
+                                        np.where(wk["grid_lean"] == wk["lean"], "agree", "disagree"), "")
+        r["week"] = wk
+    return results
+
+
 def build_all(refit=False, do_snapshot=True):
     OUT.mkdir(exist_ok=True)
     results = {d: build_division(d, refit) for d in DIVS}
     add_grid_read(results)
+    apply_load_effects(results)
     gr = [r["grid"].drop(columns="grid_detail") for d, r in results.items() if not d.startswith("_") and not r["grid"].empty]
     if gr:
         pd.concat(gr).to_csv(OUT / "grid_read.csv", index=False)
