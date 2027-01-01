@@ -1,93 +1,93 @@
 team,asof,g10,cup10,km10,kmunk10,g20,cup20,km20,kmunk20,g30,cup30,km30,kmunk30,days_rest,recent,ground_known,div
-Arsenal,2026-12-31,2,0,29,0,4,0,29,0,7,1,50,0,1,30 Dec @ Fulham; 27 Dec @ Crystal Palace; 20 Dec v Man Utd; 13 Dec v Bournemouth; 9 Dec v Real Madrid (Champions League); 6 Dec @ Tottenham; 2 Dec @ Brentford,True,E0
-Aston Villa,2026-12-31,3,0,163,0,4,0,190,0,7,1,190,0,1,30 Dec v Liverpool; 26 Dec v Leeds; 21 Dec @ Chelsea; 13 Dec @ Coventry; 8 Dec v Paris Saint-Germain (Champions League); 5 Dec v Crystal Palace; 2 Dec v Everton,True,E0
-Bournemouth,2026-12-31,2,0,300,0,5,1,760,0,8,2,760,0,1,30 Dec @ Crystal Palace; 26 Dec @ Tottenham; 19 Dec v Coventry; 16 Dec @ Liverpool (EFL Cup); 13 Dec @ Arsenal; 10 Dec v Viktoria Plzeň (Europa League); 5 Dec v Hull; 2 Dec v Brighton,True,E0
-Brentford,2026-12-31,2,0,252,0,4,0,257,0,6,0,257,0,1,30 Dec @ Coventry; 26 Dec @ Ipswich; 19 Dec v Newcastle; 12 Dec @ Fulham; 5 Dec v Man City; 2 Dec v Arsenal,True,E0
-Brighton,2026-12-31,2,0,151,0,5,1,2505,0,8,2,2871,0,2,29 Dec @ Tottenham; 26 Dec @ Fulham; 20 Dec v Ipswich; 17 Dec @ Panathinaikos (Conference League); 13 Dec v Everton; 10 Dec v AS Monaco (Conference League); 5 Dec @ Nott'm Forest; 2 Dec @ Bournemouth,True,E0
-Chelsea,2026-12-31,3,0,252,0,4,0,512,0,6,0,512,0,1,30 Dec @ Ipswich; 27 Dec @ Coventry; 21 Dec v Aston Villa; 12 Dec @ Man City; 5 Dec v Liverpool; 2 Dec v Crystal Palace,True,E0
-Coventry,2026-12-31,2,0,0,0,4,0,192,0,6,0,317,0,1,30 Dec v Brentford; 27 Dec v Chelsea; 19 Dec @ Bournemouth; 13 Dec v Aston Villa; 5 Dec @ Man Utd; 1 Dec v Ipswich,True,E0
-Crystal Palace,2026-12-31,2,0,0,0,5,1,400,0,8,2,2173,0,1,30 Dec v Bournemouth; 27 Dec v Arsenal; 20 Dec @ Sunderland; 16 Dec v Sunderland (EFL Cup); 13 Dec v Man Utd; 10 Dec @ Jagiellonia Białystok (Europa League); 5 Dec @ Aston Villa; 2 Dec @ Chelsea,True,E0
-Everton,2026-12-31,2,0,0,0,5,1,538,0,7,1,664,0,2,29 Dec v Man City; 26 Dec v Sunderland; 20 Dec @ Nott'm Forest; 17 Dec @ Fleetwood (EFL Cup); 13 Dec @ Brighton; 6 Dec v Fulham; 2 Dec @ Aston Villa,True,E0
-Fulham,2026-12-31,2,0,0,0,4,0,272,0,6,0,577,0,1,30 Dec v Arsenal; 26 Dec v Brighton; 19 Dec @ Leeds; 12 Dec v Brentford; 6 Dec @ Everton; 3 Dec @ Tottenham,True,E0
-Hull,2026-12-31,2,0,0,0,4,0,124,0,6,0,474,0,2,29 Dec v Leeds; 26 Dec v Liverpool; 19 Dec @ Man City; 14 Dec v Tottenham; 5 Dec @ Bournemouth; 2 Dec v Nott'm Forest,True,E0
-Ipswich,2026-12-31,2,0,0,0,4,0,158,0,6,0,607,0,1,30 Dec v Chelsea; 26 Dec v Brentford; 20 Dec @ Brighton; 12 Dec v Newcastle; 5 Dec @ Leeds; 1 Dec @ Coventry,True,E0
-Leeds,2026-12-31,2,0,222,0,4,0,321,0,6,0,374,0,2,29 Dec @ Hull; 26 Dec @ Aston Villa; 19 Dec v Fulham; 12 Dec @ Liverpool; 5 Dec v Ipswich; 2 Dec @ Man City,True,E0
-Liverpool,2026-12-31,2,0,300,0,5,1,300,0,8,2,587,0,1,30 Dec @ Aston Villa; 26 Dec @ Hull; 19 Dec v Tottenham; 16 Dec v Bournemouth (EFL Cup); 12 Dec v Leeds; 9 Dec v FC Porto (Champions League); 5 Dec @ Chelsea; 2 Dec v Sunderland,True,E0
-Man City,2026-12-31,2,0,223,0,5,1,223,0,8,2,1864,0,2,29 Dec @ Everton; 26 Dec @ Newcastle; 19 Dec v Hull; 15 Dec v Bradford (EFL Cup); 12 Dec v Chelsea; 8 Dec @ Barcelona (Champions League); 5 Dec @ Brentford; 2 Dec v Leeds,True,E0
-Man Utd,2026-12-31,2,0,0,0,4,0,532,0,7,1,706,0,1,30 Dec v Sunderland; 27 Dec v Nott'm Forest; 20 Dec @ Arsenal; 13 Dec @ Crystal Palace; 8 Dec v RB Leipzig (Champions League); 5 Dec v Coventry; 2 Dec @ Newcastle,True,E0
-Newcastle,2026-12-31,2,0,0,0,4,0,770,0,6,0,770,0,1,30 Dec v Nott'm Forest; 26 Dec v Man City; 19 Dec @ Brentford; 12 Dec @ Ipswich; 6 Dec v Sunderland; 2 Dec v Man Utd,True,E0
-Nott'm Forest,2026-12-31,2,0,325,0,4,0,545,0,6,0,648,0,1,30 Dec @ Newcastle; 27 Dec @ Man Utd; 20 Dec v Everton; 13 Dec @ Sunderland; 5 Dec v Brighton; 2 Dec @ Hull,True,E0
-Sunderland,2026-12-31,2,0,368,0,5,1,768,0,8,2,2264,0,1,30 Dec @ Man Utd; 26 Dec @ Everton; 20 Dec v Crystal Palace; 16 Dec @ Crystal Palace (EFL Cup); 13 Dec v Nott'm Forest; 10 Dec @ Milan (Europa League); 6 Dec @ Newcastle; 2 Dec @ Liverpool,True,E0
-Tottenham,2026-12-31,2,0,0,0,4,0,521,0,6,0,521,0,2,29 Dec v Brighton; 26 Dec v Bournemouth; 19 Dec @ Liverpool; 14 Dec @ Hull; 6 Dec v Arsenal; 3 Dec v Fulham,True,E0
-Birmingham,2026-12-31,2,0,145,0,4,0,340,0,6,0,511,0,2,29 Dec v Cardiff; 26 Dec @ Blackburn; 19 Dec v West Ham; 12 Dec @ Portsmouth; 8 Dec v Watford; 5 Dec @ Charlton,True,E1
-Blackburn,2026-12-31,2,0,83,0,4,0,405,0,6,0,422,0,2,29 Dec @ Wrexham; 26 Dec v Birmingham; 19 Dec @ Southampton; 12 Dec v Derby; 8 Dec v Norwich; 5 Dec @ Bolton,True,E1
-Bolton,2026-12-31,2,0,140,0,4,0,399,0,6,0,634,0,2,29 Dec @ Middlesbrough; 26 Dec v Burnley; 19 Dec @ Watford; 11 Dec v Wrexham; 8 Dec @ Swansea; 5 Dec v Blackburn,True,E1
-Bristol City,2026-12-31,2,0,166,0,4,0,346,0,6,0,529,0,2,29 Dec v Stoke; 26 Dec @ QPR; 19 Dec v Cardiff; 12 Dec @ West Ham; 9 Dec @ Derby; 5 Dec v Swansea,True,E1
-Burnley,2026-12-31,2,0,31,0,4,0,99,0,6,0,425,0,2,29 Dec v Lincoln; 26 Dec @ Bolton; 19 Dec v Stoke; 12 Dec @ Sheffield United; 9 Dec @ Southampton; 6 Dec v Preston,True,E1
-Cardiff,2026-12-31,2,0,144,0,4,0,185,0,6,0,328,0,2,29 Dec @ Birmingham; 26 Dec v Millwall; 19 Dec @ Bristol City; 12 Dec v Southampton; 8 Dec @ West Brom; 5 Dec v Lincoln,True,E1
-Charlton,2026-12-31,2,0,153,0,4,0,159,0,6,0,429,0,2,29 Dec @ Norwich; 26 Dec v Southampton; 19 Dec @ Millwall; 12 Dec v Swansea; 8 Dec @ Wrexham; 5 Dec v Birmingham,True,E1
-Derby,2026-12-31,2,0,126,0,4,0,240,0,6,0,425,0,2,29 Dec v Sheffield United; 26 Dec @ Preston; 19 Dec v Lincoln; 12 Dec @ Blackburn; 9 Dec v Bristol City; 5 Dec @ Middlesbrough,True,E1
-Lincoln,2026-12-31,2,0,129,0,4,0,198,0,6,0,463,0,2,29 Dec @ Burnley; 26 Dec v West Brom; 19 Dec @ Derby; 13 Dec v Norwich; 9 Dec v Stoke; 5 Dec @ Cardiff,True,E1
-Middlesbrough,2026-12-31,2,0,135,0,4,0,266,0,6,0,614,0,2,29 Dec v Bolton; 26 Dec @ Sheffield United; 19 Dec v Portsmouth; 12 Dec @ Preston; 8 Dec @ West Ham; 5 Dec v Derby,True,E1
-Millwall,2026-12-31,2,0,218,0,4,0,406,0,6,0,437,0,2,29 Dec v Portsmouth; 26 Dec @ Cardiff; 19 Dec v Charlton; 12 Dec @ Wolves; 8 Dec v Sheffield United; 5 Dec @ Watford,True,E1
-Norwich,2026-12-31,2,0,151,0,4,0,291,0,6,0,573,0,2,29 Dec v Charlton; 26 Dec @ West Ham; 19 Dec v Wolves; 13 Dec @ Lincoln; 8 Dec @ Blackburn; 5 Dec v Wrexham,True,E1
-Portsmouth,2026-12-31,2,0,104,0,4,0,525,0,6,0,874,0,2,29 Dec @ Millwall; 26 Dec v Watford; 19 Dec @ Middlesbrough; 12 Dec v Birmingham; 9 Dec @ Preston; 5 Dec v West Brom,True,E1
-Preston,2026-12-31,2,0,149,0,4,0,400,0,6,0,430,0,2,29 Dec @ West Brom; 26 Dec v Derby; 19 Dec @ Swansea; 12 Dec v Middlesbrough; 9 Dec v Portsmouth; 6 Dec @ Burnley,True,E1
-QPR,2026-12-31,2,0,256,0,4,0,511,0,6,0,722,0,2,29 Dec @ Swansea; 26 Dec v Bristol City; 19 Dec @ Wrexham; 12 Dec v Watford; 8 Dec v Wolves; 5 Dec @ Stoke,True,E1
-Sheffield United,2026-12-31,2,0,51,0,4,0,152,0,6,0,383,0,2,29 Dec @ Derby; 26 Dec v Middlesbrough; 18 Dec @ West Brom; 12 Dec v Burnley; 8 Dec @ Millwall; 4 Dec v West Ham,True,E1
-Southampton,2026-12-31,2,0,119,0,4,0,260,0,6,0,454,0,2,29 Dec v West Ham; 26 Dec @ Charlton; 19 Dec v Blackburn; 12 Dec @ Cardiff; 9 Dec v Burnley; 5 Dec @ Wolves,True,E1
-Stoke,2026-12-31,2,0,175,0,4,0,264,0,6,0,376,0,2,29 Dec @ Bristol City; 26 Dec v Wrexham; 19 Dec @ Burnley; 12 Dec v West Brom; 9 Dec @ Lincoln; 5 Dec v QPR,True,E1
-Swansea,2026-12-31,2,0,162,0,4,0,437,0,6,0,531,0,2,29 Dec v QPR; 26 Dec @ Wolves; 19 Dec v Preston; 12 Dec @ Charlton; 8 Dec v Bolton; 5 Dec @ Bristol City,True,E1
-Watford,2026-12-31,2,0,106,0,4,0,125,0,6,0,261,0,2,29 Dec v Wolves; 26 Dec @ Portsmouth; 19 Dec v Bolton; 12 Dec @ QPR; 8 Dec @ Birmingham; 5 Dec v Millwall,True,E1
-West Brom,2026-12-31,2,0,124,0,4,0,179,0,6,0,379,0,2,29 Dec v Preston; 26 Dec @ Lincoln; 18 Dec v Sheffield United; 12 Dec @ Stoke; 8 Dec v Cardiff; 5 Dec @ Portsmouth,True,E1
-West Ham,2026-12-31,2,0,119,0,4,0,283,0,6,0,509,0,2,29 Dec @ Southampton; 26 Dec v Norwich; 19 Dec @ Birmingham; 12 Dec v Bristol City; 8 Dec v Middlesbrough; 4 Dec @ Sheffield United,True,E1
-Wolves,2026-12-31,2,0,158,0,4,0,390,0,6,0,567,0,2,29 Dec @ Watford; 26 Dec v Swansea; 19 Dec @ Norwich; 12 Dec v Millwall; 8 Dec @ QPR; 5 Dec v Southampton,True,E1
-Wrexham,2026-12-31,2,0,56,0,4,0,122,0,6,0,415,0,2,29 Dec v Blackburn; 26 Dec @ Stoke; 19 Dec v QPR; 11 Dec @ Bolton; 8 Dec v Charlton; 5 Dec @ Norwich,True,E1
-AFC Wimbledon,2026-12-31,2,0,147,0,4,0,432,0,5,0,612,0,2,29 Dec v Luton; 26 Dec @ Leicester; 19 Dec v Oxford; 12 Dec @ Bradford; 1 Dec @ Notts County,True,E2
-Barnsley,2026-12-31,2,0,49,0,5,0,187,0,7,1,265,0,2,29 Dec v Burton; 26 Dec @ Mansfield; 19 Dec v Huddersfield; 15 Dec v MK Dons; 12 Dec @ Peterborough; 5 Dec @ Wigan (FA Cup); 1 Dec v Wycombe,True,E2
-Blackpool,2026-12-31,3,1,245,0,5,1,508,0,7,2,820,0,2,29 Dec v Bradford; 26 Dec @ Huddersfield; 22 Dec @ Notts County (EFL Trophy Knockout stage); 19 Dec v Burton; 12 Dec @ Oxford; 6 Dec @ Salisbury (FA Cup); 1 Dec v Luton,True,E2
-Bradford,2026-12-31,2,0,85,0,5,1,425,0,8,3,759,0,2,29 Dec @ Blackpool; 26 Dec v Stockport; 19 Dec @ Bromley; 15 Dec @ Man City (EFL Cup); 12 Dec v AFC Wimbledon; 8 Dec v Nottingham Forest U21 (EFL Trophy Knockout stage); 4 Dec @ Wimborne Town (FA Cup); 1 Dec v MK Dons,True,E2
-Bromley,2026-12-31,2,0,63,0,4,0,311,0,5,0,624,0,2,29 Dec v Oxford; 26 Dec @ Luton; 19 Dec v Bradford; 12 Dec @ Doncaster; 1 Dec @ Plymouth,True,E2
-Burton,2026-12-31,2,0,82,0,4,0,226,0,6,1,303,0,2,29 Dec @ Barnsley; 26 Dec v Sheffield Wed; 19 Dec @ Blackpool; 12 Dec v Reading; 5 Dec @ Shrewsbury (FA Cup); 1 Dec v Wigan,True,E2
-Cambridge,2026-12-31,2,0,119,0,4,0,184,0,6,1,184,0,2,29 Dec v Doncaster; 26 Dec @ Notts County; 18 Dec v Stevenage; 12 Dec @ MK Dons; 8 Dec v Exeter (EFL Trophy Knockout stage); 1 Dec v Leicester,True,E2
-Doncaster,2026-12-31,2,0,168,0,5,0,378,0,7,1,712,0,2,29 Dec @ Cambridge; 26 Dec v Wigan; 19 Dec @ Wycombe; 15 Dec v Oxford; 12 Dec v Bromley; 8 Dec @ Wigan (EFL Trophy Knockout stage); 1 Dec @ Reading,True,E2
-Huddersfield,2026-12-31,2,0,39,0,4,0,62,0,6,1,62,0,2,29 Dec @ Stockport; 26 Dec v Blackpool; 19 Dec @ Barnsley; 12 Dec v Leyton Orient; 8 Dec v Newcastle United U21 (EFL Trophy Knockout stage); 1 Dec v Stevenage,True,E2
-Leicester,2026-12-31,3,1,266,0,4,1,400,0,7,2,733,0,2,29 Dec @ Leyton Orient; 26 Dec v AFC Wimbledon; 22 Dec @ Barnet (EFL Trophy Knockout stage); 19 Dec @ Reading; 10 Dec v Sheffield Wed; 5 Dec @ Dover Athletic (FA Cup); 1 Dec @ Cambridge,True,E2
-Leyton Orient,2026-12-31,3,0,263,0,5,0,525,0,7,1,747,0,2,29 Dec v Leicester; 26 Dec @ MK Dons; 22 Dec @ Mansfield; 19 Dec v Notts County; 12 Dec @ Huddersfield; 5 Dec @ Port Vale (FA Cup); 1 Dec v Peterborough,True,E2
-Luton,2026-12-31,3,1,53,0,5,1,238,0,7,2,783,0,2,29 Dec @ AFC Wimbledon; 26 Dec v Bromley; 22 Dec v Crystal Palace U21 (EFL Trophy Knockout stage); 19 Dec @ Sheffield Wed; 12 Dec v Wigan; 6 Dec @ AFC Fylde (FA Cup); 1 Dec @ Blackpool,True,E2
-MK Dons,2026-12-31,2,0,299,0,5,0,659,0,8,2,913,0,2,29 Dec @ Plymouth; 26 Dec v Leyton Orient; 19 Dec @ Stockport; 15 Dec @ Barnsley; 12 Dec v Cambridge; 8 Dec v Chelsea U21 (EFL Trophy Knockout stage); 4 Dec @ Wycombe (FA Cup); 1 Dec @ Bradford,True,E2
-Mansfield,2026-12-31,3,0,37,0,5,0,404,0,7,1,599,0,2,29 Dec @ Sheffield Wed; 26 Dec v Barnsley; 22 Dec v Leyton Orient; 19 Dec @ Plymouth; 12 Dec v Wycombe; 5 Dec @ Colchester (FA Cup); 1 Dec v Stockport,True,E2
-Notts County,2026-12-31,3,1,122,0,6,1,366,0,8,2,477,0,2,29 Dec @ Wigan; 26 Dec v Cambridge; 22 Dec v Blackpool (EFL Trophy Knockout stage); 19 Dec @ Leyton Orient; 15 Dec @ Peterborough; 12 Dec v Plymouth; 7 Dec @ Guiseley (FA Cup); 1 Dec v AFC Wimbledon,True,E2
-Oxford,2026-12-31,2,0,92,0,5,0,369,0,8,1,484,0,2,29 Dec @ Bromley; 26 Dec v Plymouth; 19 Dec @ AFC Wimbledon; 15 Dec @ Doncaster; 12 Dec v Blackpool; 8 Dec v Brentford U21 (EFL Trophy Knockout stage); 5 Dec @ Peterborough; 1 Dec v Sheffield Wed,True,E2
-Peterborough,2026-12-31,2,0,137,0,5,0,332,0,8,1,808,0,2,29 Dec @ Reading; 26 Dec v Wycombe; 19 Dec @ Wigan; 15 Dec v Notts County; 12 Dec v Barnsley; 9 Dec @ Plymouth (EFL Trophy Knockout stage); 5 Dec v Oxford; 1 Dec @ Leyton Orient,True,E2
-Plymouth,2026-12-31,2,0,253,0,4,0,605,0,7,2,928,0,2,29 Dec v MK Dons; 26 Dec @ Oxford; 19 Dec v Mansfield; 12 Dec @ Notts County; 9 Dec v Peterborough (EFL Trophy Knockout stage); 6 Dec @ Crewe (FA Cup); 1 Dec v Bromley,True,E2
-Reading,2026-12-31,2,0,75,0,4,0,237,0,6,1,237,0,2,29 Dec v Peterborough; 26 Dec @ Stevenage; 19 Dec v Leicester; 12 Dec @ Burton; 5 Dec v Stockport (FA Cup); 1 Dec v Doncaster,True,E2
-Sheffield Wed,2026-12-31,2,0,66,0,3,0,66,0,5,0,347,0,2,29 Dec v Mansfield; 26 Dec @ Burton; 19 Dec v Luton; 10 Dec @ Leicester; 1 Dec @ Oxford,True,E2
-Stevenage,2026-12-31,2,0,51,0,4,0,94,0,7,2,581,0,2,29 Dec @ Wycombe; 26 Dec v Reading; 18 Dec @ Cambridge; 12 Dec v Stockport; 8 Dec v Gillingham (EFL Trophy Knockout stage); 5 Dec @ Exeter (FA Cup); 1 Dec @ Huddersfield,True,E2
-Stockport,2026-12-31,2,0,52,0,4,0,267,0,7,2,572,0,2,29 Dec v Huddersfield; 26 Dec @ Bradford; 19 Dec v MK Dons; 12 Dec @ Stevenage; 8 Dec v Port Vale (EFL Trophy Knockout stage); 5 Dec @ Reading (FA Cup); 1 Dec @ Mansfield,True,E2
-Wigan,2026-12-31,2,0,102,0,4,0,340,0,7,2,446,0,2,29 Dec v Notts County; 26 Dec @ Doncaster; 19 Dec v Peterborough; 12 Dec @ Luton; 8 Dec v Doncaster (EFL Trophy Knockout stage); 5 Dec v Barnsley (FA Cup); 1 Dec @ Burton,True,E2
-Wycombe,2026-12-31,3,1,111,0,5,1,280,0,7,2,499,0,2,29 Dec v Stevenage; 26 Dec @ Peterborough; 22 Dec v Arsenal U21 (EFL Trophy Knockout stage); 19 Dec v Doncaster; 12 Dec @ Mansfield; 4 Dec v MK Dons (FA Cup); 1 Dec @ Barnsley,True,E2
-Accrington,2026-12-31,2,0,62,0,4,0,315,0,6,1,315,0,2,29 Dec v Rotherham; 26 Dec @ Tranmere; 19 Dec v Chesterfield; 12 Dec @ Bristol Rovers; 8 Dec v Tranmere (EFL Trophy Knockout stage); 1 Dec v Crewe,True,E3
-Barnet,2026-12-31,3,1,65,0,5,1,284,0,7,2,583,0,2,29 Dec @ Gillingham; 26 Dec v Colchester; 22 Dec v Leicester (EFL Trophy Knockout stage); 19 Dec @ Grimsby; 12 Dec v Northampton; 6 Dec @ Plymouth Parkway (FA Cup); 1 Dec v Rotherham,True,E3
-Bristol Rovers,2026-12-31,2,0,176,0,4,0,415,0,6,1,878,0,2,29 Dec @ Port Vale; 26 Dec v Walsall; 19 Dec @ Rochdale; 12 Dec v Accrington; 5 Dec @ Rotherham (FA Cup); 1 Dec @ Oldham,True,E3
-Cheltenham,2026-12-31,2,0,85,0,4,0,275,0,6,1,431,0,2,29 Dec @ Northampton; 26 Dec v Port Vale; 19 Dec @ Gillingham; 12 Dec v Crewe; 5 Dec @ Chesterfield (FA Cup); 1 Dec v Rochdale,True,E3
-Chesterfield,2026-12-31,2,0,86,0,4,0,171,0,7,2,171,0,2,29 Dec @ Walsall; 26 Dec v Northampton; 19 Dec @ Accrington; 12 Dec v Grimsby; 8 Dec v Oldham (EFL Trophy Knockout stage); 5 Dec v Cheltenham (FA Cup); 1 Dec v Exeter,True,E3
-Colchester,2026-12-31,2,0,90,0,5,0,367,0,7,1,561,0,2,29 Dec v Crawley; 26 Dec @ Barnet; 20 Dec v Fleetwood; 15 Dec v Port Vale; 12 Dec @ Salford; 5 Dec v Mansfield (FA Cup); 1 Dec @ Grimsby,True,E3
-Crawley,2026-12-31,2,0,119,0,4,0,446,0,6,0,650,0,2,29 Dec @ Colchester; 26 Dec v Gillingham; 19 Dec @ York; 12 Dec v Newport; 5 Dec @ Walsall; 1 Dec v Port Vale,True,E3
-Crewe,2026-12-31,2,0,100,0,4,0,234,0,6,1,309,0,2,29 Dec v Tranmere; 26 Dec @ Fleetwood; 17 Dec v Salford; 12 Dec @ Cheltenham; 6 Dec v Plymouth (FA Cup); 1 Dec @ Accrington,True,E3
-Exeter,2026-12-31,2,0,153,0,4,0,398,0,7,2,1017,0,2,29 Dec @ Swindon; 26 Dec v Newport; 19 Dec @ Northampton; 12 Dec v Rochdale; 8 Dec @ Cambridge (EFL Trophy Knockout stage); 5 Dec v Stevenage (FA Cup); 1 Dec @ Chesterfield,True,E3
-Fleetwood,2026-12-31,2,0,129,0,5,1,473,0,6,1,706,0,2,29 Dec @ York; 26 Dec v Crewe; 20 Dec @ Colchester; 17 Dec v Everton (EFL Cup); 12 Dec v Swindon; 1 Dec @ Northampton,True,E3
-Gillingham,2026-12-31,2,0,61,0,4,0,364,0,6,1,440,0,2,29 Dec v Barnet; 26 Dec @ Crawley; 19 Dec v Cheltenham; 12 Dec @ Oldham; 8 Dec @ Stevenage (EFL Trophy Knockout stage); 1 Dec v Swindon,True,E3
-Grimsby,2026-12-31,2,0,147,0,4,0,245,0,6,1,245,0,2,29 Dec v Oldham; 26 Dec @ Salford; 19 Dec v Barnet; 12 Dec @ Chesterfield; 5 Dec v Oldham (FA Cup); 1 Dec v Colchester,True,E3
-Newport,2026-12-31,2,0,102,0,4,0,304,0,6,1,536,0,2,29 Dec v Shrewsbury; 26 Dec @ Exeter; 19 Dec v Oldham; 12 Dec @ Crawley; 5 Dec @ Rochdale (FA Cup); 1 Dec v Walsall,True,E3
-Northampton,2026-12-31,2,0,118,0,4,0,199,0,5,0,199,0,2,29 Dec v Cheltenham; 26 Dec @ Chesterfield; 19 Dec v Exeter; 12 Dec @ Barnet; 1 Dec v Fleetwood,True,E3
-Oldham,2026-12-31,2,0,138,0,4,0,364,0,7,2,559,0,2,29 Dec @ Grimsby; 26 Dec v York; 19 Dec @ Newport; 12 Dec v Gillingham; 8 Dec @ Chesterfield (EFL Trophy Knockout stage); 5 Dec @ Grimsby (FA Cup); 1 Dec v Bristol Rovers,True,E3
-Port Vale,2026-12-31,2,0,127,0,5,0,426,0,8,2,721,0,2,29 Dec v Bristol Rovers; 26 Dec @ Cheltenham; 19 Dec v Rotherham; 15 Dec @ Colchester; 12 Dec @ Shrewsbury; 8 Dec @ Stockport (EFL Trophy Knockout stage); 5 Dec v Leyton Orient (FA Cup); 1 Dec @ Crawley,True,E3
-Rochdale,2026-12-31,2,0,58,0,4,0,392,0,6,1,583,0,2,29 Dec v Salford; 26 Dec @ Rotherham; 19 Dec v Bristol Rovers; 12 Dec @ Exeter; 5 Dec v Newport (FA Cup); 1 Dec @ Cheltenham,True,E3
-Rotherham,2026-12-31,2,0,76,0,4,0,146,0,6,1,360,0,2,29 Dec @ Accrington; 26 Dec v Rochdale; 19 Dec @ Port Vale; 12 Dec v Walsall; 5 Dec v Bristol Rovers (FA Cup); 1 Dec @ Barnet,True,E3
-Salford,2026-12-31,2,0,14,0,4,0,62,0,5,0,114,0,2,29 Dec @ Rochdale; 26 Dec v Grimsby; 17 Dec @ Crewe; 12 Dec v Colchester; 5 Dec @ Tranmere,True,E3
-Shrewsbury,2026-12-31,2,0,123,0,4,0,176,0,6,1,360,0,2,29 Dec @ Newport; 26 Dec v Swindon; 19 Dec @ Walsall; 12 Dec v Port Vale; 5 Dec v Burton (FA Cup); 1 Dec @ York,True,E3
-Swindon,2026-12-31,2,0,142,0,4,0,417,0,5,0,579,0,2,29 Dec v Exeter; 26 Dec @ Shrewsbury; 19 Dec v Tranmere; 12 Dec @ Fleetwood; 1 Dec @ Gillingham,True,E3
-Tranmere,2026-12-31,2,0,51,0,4,0,269,0,6,1,331,0,2,29 Dec @ Crewe; 26 Dec v Accrington; 19 Dec @ Swindon; 12 Dec v York; 8 Dec @ Accrington (EFL Trophy Knockout stage); 5 Dec v Salford,True,E3
-Walsall,2026-12-31,2,0,127,0,4,0,231,0,6,0,360,0,2,29 Dec v Chesterfield; 26 Dec @ Bristol Rovers; 19 Dec v Shrewsbury; 12 Dec @ Rotherham; 5 Dec v Crawley; 1 Dec @ Newport,True,E3
-York,2026-12-31,2,0,86,0,4,0,233,0,6,1,233,0,2,29 Dec v Fleetwood; 26 Dec @ Oldham; 19 Dec v Crawley; 12 Dec @ Tranmere; 5 Dec v Carlisle United (FA Cup); 1 Dec v Shrewsbury,True,E3
+Arsenal,2027-01-01,2,0,29,0,4,0,29,0,7,1,50,0,2,30 Dec @ Fulham; 27 Dec @ Crystal Palace; 20 Dec v Man Utd; 13 Dec v Bournemouth; 9 Dec v Real Madrid (Champions League); 6 Dec @ Tottenham; 2 Dec @ Brentford,True,E0
+Aston Villa,2027-01-01,2,0,0,0,4,0,190,0,7,1,190,0,2,30 Dec v Liverpool; 26 Dec v Leeds; 21 Dec @ Chelsea; 13 Dec @ Coventry; 8 Dec v Paris Saint-Germain (Champions League); 5 Dec v Crystal Palace; 2 Dec v Everton,True,E0
+Bournemouth,2027-01-01,2,0,300,0,5,1,760,0,8,2,760,0,2,30 Dec @ Crystal Palace; 26 Dec @ Tottenham; 19 Dec v Coventry; 16 Dec @ Liverpool (EFL Cup); 13 Dec @ Arsenal; 10 Dec v Viktoria Plzeň (Europa League); 5 Dec v Hull; 2 Dec v Brighton,True,E0
+Brentford,2027-01-01,2,0,252,0,4,0,257,0,6,0,257,0,2,30 Dec @ Coventry; 26 Dec @ Ipswich; 19 Dec v Newcastle; 12 Dec @ Fulham; 5 Dec v Man City; 2 Dec v Arsenal,True,E0
+Brighton,2027-01-01,2,0,151,0,5,1,2505,0,8,2,2871,0,3,29 Dec @ Tottenham; 26 Dec @ Fulham; 20 Dec v Ipswich; 17 Dec @ Panathinaikos (Conference League); 13 Dec v Everton; 10 Dec v AS Monaco (Conference League); 5 Dec @ Nott'm Forest; 2 Dec @ Bournemouth,True,E0
+Chelsea,2027-01-01,2,0,252,0,4,0,512,0,6,0,512,0,2,30 Dec @ Ipswich; 27 Dec @ Coventry; 21 Dec v Aston Villa; 12 Dec @ Man City; 5 Dec v Liverpool; 2 Dec v Crystal Palace,True,E0
+Coventry,2027-01-01,2,0,0,0,4,0,192,0,5,0,317,0,2,30 Dec v Brentford; 27 Dec v Chelsea; 19 Dec @ Bournemouth; 13 Dec v Aston Villa; 5 Dec @ Man Utd,True,E0
+Crystal Palace,2027-01-01,2,0,0,0,5,1,400,0,8,2,2173,0,2,30 Dec v Bournemouth; 27 Dec v Arsenal; 20 Dec @ Sunderland; 16 Dec v Sunderland (EFL Cup); 13 Dec v Man Utd; 10 Dec @ Jagiellonia Białystok (Europa League); 5 Dec @ Aston Villa; 2 Dec @ Chelsea,True,E0
+Everton,2027-01-01,2,0,0,0,5,1,538,0,7,1,664,0,3,29 Dec v Man City; 26 Dec v Sunderland; 20 Dec @ Nott'm Forest; 17 Dec @ Fleetwood (EFL Cup); 13 Dec @ Brighton; 6 Dec v Fulham; 2 Dec @ Aston Villa,True,E0
+Fulham,2027-01-01,2,0,0,0,4,0,272,0,6,0,577,0,2,30 Dec v Arsenal; 26 Dec v Brighton; 19 Dec @ Leeds; 12 Dec v Brentford; 6 Dec @ Everton; 3 Dec @ Tottenham,True,E0
+Hull,2027-01-01,2,0,0,0,4,0,124,0,6,0,474,0,3,29 Dec v Leeds; 26 Dec v Liverpool; 19 Dec @ Man City; 14 Dec v Tottenham; 5 Dec @ Bournemouth; 2 Dec v Nott'm Forest,True,E0
+Ipswich,2027-01-01,2,0,0,0,4,0,158,0,5,0,422,0,2,30 Dec v Chelsea; 26 Dec v Brentford; 20 Dec @ Brighton; 12 Dec v Newcastle; 5 Dec @ Leeds,True,E0
+Leeds,2027-01-01,2,0,222,0,4,0,321,0,6,0,374,0,3,29 Dec @ Hull; 26 Dec @ Aston Villa; 19 Dec v Fulham; 12 Dec @ Liverpool; 5 Dec v Ipswich; 2 Dec @ Man City,True,E0
+Liverpool,2027-01-01,2,0,300,0,5,1,300,0,8,2,587,0,2,30 Dec @ Aston Villa; 26 Dec @ Hull; 19 Dec v Tottenham; 16 Dec v Bournemouth (EFL Cup); 12 Dec v Leeds; 9 Dec v FC Porto (Champions League); 5 Dec @ Chelsea; 2 Dec v Sunderland,True,E0
+Man City,2027-01-01,2,0,223,0,5,1,223,0,8,2,1864,0,3,29 Dec @ Everton; 26 Dec @ Newcastle; 19 Dec v Hull; 15 Dec v Bradford (EFL Cup); 12 Dec v Chelsea; 8 Dec @ Barcelona (Champions League); 5 Dec @ Brentford; 2 Dec v Leeds,True,E0
+Man Utd,2027-01-01,2,0,0,0,4,0,532,0,7,1,706,0,2,30 Dec v Sunderland; 27 Dec v Nott'm Forest; 20 Dec @ Arsenal; 13 Dec @ Crystal Palace; 8 Dec v RB Leipzig (Champions League); 5 Dec v Coventry; 2 Dec @ Newcastle,True,E0
+Newcastle,2027-01-01,2,0,0,0,4,0,770,0,6,0,770,0,2,30 Dec v Nott'm Forest; 26 Dec v Man City; 19 Dec @ Brentford; 12 Dec @ Ipswich; 6 Dec v Sunderland; 2 Dec v Man Utd,True,E0
+Nott'm Forest,2027-01-01,2,0,325,0,4,0,545,0,6,0,648,0,2,30 Dec @ Newcastle; 27 Dec @ Man Utd; 20 Dec v Everton; 13 Dec @ Sunderland; 5 Dec v Brighton; 2 Dec @ Hull,True,E0
+Sunderland,2027-01-01,2,0,368,0,5,1,768,0,8,2,2264,0,2,30 Dec @ Man Utd; 26 Dec @ Everton; 20 Dec v Crystal Palace; 16 Dec @ Crystal Palace (EFL Cup); 13 Dec v Nott'm Forest; 10 Dec @ Milan (Europa League); 6 Dec @ Newcastle; 2 Dec @ Liverpool,True,E0
+Tottenham,2027-01-01,2,0,0,0,4,0,521,0,6,0,521,0,3,29 Dec v Brighton; 26 Dec v Bournemouth; 19 Dec @ Liverpool; 14 Dec @ Hull; 6 Dec v Arsenal; 3 Dec v Fulham,True,E0
+Birmingham,2027-01-01,2,0,145,0,4,0,340,0,6,0,511,0,3,29 Dec v Cardiff; 26 Dec @ Blackburn; 19 Dec v West Ham; 12 Dec @ Portsmouth; 8 Dec v Watford; 5 Dec @ Charlton,True,E1
+Blackburn,2027-01-01,2,0,83,0,4,0,405,0,6,0,422,0,3,29 Dec @ Wrexham; 26 Dec v Birmingham; 19 Dec @ Southampton; 12 Dec v Derby; 8 Dec v Norwich; 5 Dec @ Bolton,True,E1
+Bolton,2027-01-01,2,0,140,0,3,0,399,0,6,0,634,0,3,29 Dec @ Middlesbrough; 26 Dec v Burnley; 19 Dec @ Watford; 11 Dec v Wrexham; 8 Dec @ Swansea; 5 Dec v Blackburn,True,E1
+Bristol City,2027-01-01,2,0,166,0,4,0,346,0,6,0,529,0,3,29 Dec v Stoke; 26 Dec @ QPR; 19 Dec v Cardiff; 12 Dec @ West Ham; 9 Dec @ Derby; 5 Dec v Swansea,True,E1
+Burnley,2027-01-01,2,0,31,0,4,0,99,0,6,0,425,0,3,29 Dec v Lincoln; 26 Dec @ Bolton; 19 Dec v Stoke; 12 Dec @ Sheffield United; 9 Dec @ Southampton; 6 Dec v Preston,True,E1
+Cardiff,2027-01-01,2,0,144,0,4,0,185,0,6,0,328,0,3,29 Dec @ Birmingham; 26 Dec v Millwall; 19 Dec @ Bristol City; 12 Dec v Southampton; 8 Dec @ West Brom; 5 Dec v Lincoln,True,E1
+Charlton,2027-01-01,2,0,153,0,4,0,159,0,6,0,429,0,3,29 Dec @ Norwich; 26 Dec v Southampton; 19 Dec @ Millwall; 12 Dec v Swansea; 8 Dec @ Wrexham; 5 Dec v Birmingham,True,E1
+Derby,2027-01-01,2,0,126,0,4,0,240,0,6,0,425,0,3,29 Dec v Sheffield United; 26 Dec @ Preston; 19 Dec v Lincoln; 12 Dec @ Blackburn; 9 Dec v Bristol City; 5 Dec @ Middlesbrough,True,E1
+Lincoln,2027-01-01,2,0,129,0,4,0,198,0,6,0,463,0,3,29 Dec @ Burnley; 26 Dec v West Brom; 19 Dec @ Derby; 13 Dec v Norwich; 9 Dec v Stoke; 5 Dec @ Cardiff,True,E1
+Middlesbrough,2027-01-01,2,0,135,0,4,0,266,0,6,0,614,0,3,29 Dec v Bolton; 26 Dec @ Sheffield United; 19 Dec v Portsmouth; 12 Dec @ Preston; 8 Dec @ West Ham; 5 Dec v Derby,True,E1
+Millwall,2027-01-01,2,0,218,0,4,0,406,0,6,0,437,0,3,29 Dec v Portsmouth; 26 Dec @ Cardiff; 19 Dec v Charlton; 12 Dec @ Wolves; 8 Dec v Sheffield United; 5 Dec @ Watford,True,E1
+Norwich,2027-01-01,2,0,151,0,4,0,291,0,6,0,573,0,3,29 Dec v Charlton; 26 Dec @ West Ham; 19 Dec v Wolves; 13 Dec @ Lincoln; 8 Dec @ Blackburn; 5 Dec v Wrexham,True,E1
+Portsmouth,2027-01-01,2,0,104,0,4,0,525,0,6,0,874,0,3,29 Dec @ Millwall; 26 Dec v Watford; 19 Dec @ Middlesbrough; 12 Dec v Birmingham; 9 Dec @ Preston; 5 Dec v West Brom,True,E1
+Preston,2027-01-01,2,0,149,0,4,0,400,0,6,0,430,0,3,29 Dec @ West Brom; 26 Dec v Derby; 19 Dec @ Swansea; 12 Dec v Middlesbrough; 9 Dec v Portsmouth; 6 Dec @ Burnley,True,E1
+QPR,2027-01-01,2,0,256,0,4,0,511,0,6,0,722,0,3,29 Dec @ Swansea; 26 Dec v Bristol City; 19 Dec @ Wrexham; 12 Dec v Watford; 8 Dec v Wolves; 5 Dec @ Stoke,True,E1
+Sheffield United,2027-01-01,2,0,51,0,4,0,152,0,6,0,383,0,3,29 Dec @ Derby; 26 Dec v Middlesbrough; 18 Dec @ West Brom; 12 Dec v Burnley; 8 Dec @ Millwall; 4 Dec v West Ham,True,E1
+Southampton,2027-01-01,2,0,119,0,4,0,260,0,6,0,454,0,3,29 Dec v West Ham; 26 Dec @ Charlton; 19 Dec v Blackburn; 12 Dec @ Cardiff; 9 Dec v Burnley; 5 Dec @ Wolves,True,E1
+Stoke,2027-01-01,2,0,175,0,4,0,264,0,6,0,376,0,3,29 Dec @ Bristol City; 26 Dec v Wrexham; 19 Dec @ Burnley; 12 Dec v West Brom; 9 Dec @ Lincoln; 5 Dec v QPR,True,E1
+Swansea,2027-01-01,2,0,162,0,4,0,437,0,6,0,531,0,3,29 Dec v QPR; 26 Dec @ Wolves; 19 Dec v Preston; 12 Dec @ Charlton; 8 Dec v Bolton; 5 Dec @ Bristol City,True,E1
+Watford,2027-01-01,2,0,106,0,4,0,125,0,6,0,261,0,3,29 Dec v Wolves; 26 Dec @ Portsmouth; 19 Dec v Bolton; 12 Dec @ QPR; 8 Dec @ Birmingham; 5 Dec v Millwall,True,E1
+West Brom,2027-01-01,2,0,124,0,4,0,179,0,6,0,379,0,3,29 Dec v Preston; 26 Dec @ Lincoln; 18 Dec v Sheffield United; 12 Dec @ Stoke; 8 Dec v Cardiff; 5 Dec @ Portsmouth,True,E1
+West Ham,2027-01-01,2,0,119,0,4,0,283,0,6,0,509,0,3,29 Dec @ Southampton; 26 Dec v Norwich; 19 Dec @ Birmingham; 12 Dec v Bristol City; 8 Dec v Middlesbrough; 4 Dec @ Sheffield United,True,E1
+Wolves,2027-01-01,2,0,158,0,4,0,390,0,6,0,567,0,3,29 Dec @ Watford; 26 Dec v Swansea; 19 Dec @ Norwich; 12 Dec v Millwall; 8 Dec @ QPR; 5 Dec v Southampton,True,E1
+Wrexham,2027-01-01,2,0,56,0,3,0,56,0,6,0,415,0,3,29 Dec v Blackburn; 26 Dec @ Stoke; 19 Dec v QPR; 11 Dec @ Bolton; 8 Dec v Charlton; 5 Dec @ Norwich,True,E1
+AFC Wimbledon,2027-01-01,2,0,147,0,4,0,432,0,4,0,432,0,3,29 Dec v Luton; 26 Dec @ Leicester; 19 Dec v Oxford; 12 Dec @ Bradford,True,E2
+Barnsley,2027-01-01,2,0,49,0,5,0,187,0,6,1,265,0,3,29 Dec v Burton; 26 Dec @ Mansfield; 19 Dec v Huddersfield; 15 Dec v MK Dons; 12 Dec @ Peterborough; 5 Dec @ Wigan (FA Cup),True,E2
+Blackpool,2027-01-01,3,1,245,0,5,1,508,0,6,2,820,0,3,29 Dec v Bradford; 26 Dec @ Huddersfield; 22 Dec @ Notts County (EFL Trophy Knockout stage); 19 Dec v Burton; 12 Dec @ Oxford; 6 Dec @ Salisbury (FA Cup),True,E2
+Bradford,2027-01-01,2,0,85,0,5,1,425,0,7,3,759,0,3,29 Dec @ Blackpool; 26 Dec v Stockport; 19 Dec @ Bromley; 15 Dec @ Man City (EFL Cup); 12 Dec v AFC Wimbledon; 8 Dec v Nottingham Forest U21 (EFL Trophy Knockout stage); 4 Dec @ Wimborne Town (FA Cup),True,E2
+Bromley,2027-01-01,2,0,63,0,4,0,311,0,4,0,311,0,3,29 Dec v Oxford; 26 Dec @ Luton; 19 Dec v Bradford; 12 Dec @ Doncaster,True,E2
+Burton,2027-01-01,2,0,82,0,4,0,226,0,5,1,303,0,3,29 Dec @ Barnsley; 26 Dec v Sheffield Wed; 19 Dec @ Blackpool; 12 Dec v Reading; 5 Dec @ Shrewsbury (FA Cup),True,E2
+Cambridge,2027-01-01,2,0,119,0,4,0,184,0,5,1,184,0,3,29 Dec v Doncaster; 26 Dec @ Notts County; 18 Dec v Stevenage; 12 Dec @ MK Dons; 8 Dec v Exeter (EFL Trophy Knockout stage),True,E2
+Doncaster,2027-01-01,2,0,168,0,5,0,378,0,6,1,479,0,3,29 Dec @ Cambridge; 26 Dec v Wigan; 19 Dec @ Wycombe; 15 Dec v Oxford; 12 Dec v Bromley; 8 Dec @ Wigan (EFL Trophy Knockout stage),True,E2
+Huddersfield,2027-01-01,2,0,39,0,4,0,62,0,5,1,62,0,3,29 Dec @ Stockport; 26 Dec v Blackpool; 19 Dec @ Barnsley; 12 Dec v Leyton Orient; 8 Dec v Newcastle United U21 (EFL Trophy Knockout stage),True,E2
+Leicester,2027-01-01,3,1,266,0,4,1,400,0,6,2,634,0,3,29 Dec @ Leyton Orient; 26 Dec v AFC Wimbledon; 22 Dec @ Barnet (EFL Trophy Knockout stage); 19 Dec @ Reading; 10 Dec v Sheffield Wed; 5 Dec @ Dover Athletic (FA Cup),True,E2
+Leyton Orient,2027-01-01,3,0,263,0,5,0,525,0,6,1,747,0,3,29 Dec v Leicester; 26 Dec @ MK Dons; 22 Dec @ Mansfield; 19 Dec v Notts County; 12 Dec @ Huddersfield; 5 Dec @ Port Vale (FA Cup),True,E2
+Luton,2027-01-01,3,1,53,0,5,1,238,0,6,2,506,0,3,29 Dec @ AFC Wimbledon; 26 Dec v Bromley; 22 Dec v Crystal Palace U21 (EFL Trophy Knockout stage); 19 Dec @ Sheffield Wed; 12 Dec v Wigan; 6 Dec @ AFC Fylde (FA Cup),True,E2
+MK Dons,2027-01-01,2,0,299,0,5,0,659,0,7,2,702,0,3,29 Dec @ Plymouth; 26 Dec v Leyton Orient; 19 Dec @ Stockport; 15 Dec @ Barnsley; 12 Dec v Cambridge; 8 Dec v Chelsea U21 (EFL Trophy Knockout stage); 4 Dec @ Wycombe (FA Cup),True,E2
+Mansfield,2027-01-01,3,0,37,0,5,0,404,0,6,1,599,0,3,29 Dec @ Sheffield Wed; 26 Dec v Barnsley; 22 Dec v Leyton Orient; 19 Dec @ Plymouth; 12 Dec v Wycombe; 5 Dec @ Colchester (FA Cup),True,E2
+Notts County,2027-01-01,3,1,122,0,6,1,366,0,7,2,477,0,3,29 Dec @ Wigan; 26 Dec v Cambridge; 22 Dec v Blackpool (EFL Trophy Knockout stage); 19 Dec @ Leyton Orient; 15 Dec @ Peterborough; 12 Dec v Plymouth; 7 Dec @ Guiseley (FA Cup),True,E2
+Oxford,2027-01-01,2,0,92,0,5,0,369,0,7,1,484,0,3,29 Dec @ Bromley; 26 Dec v Plymouth; 19 Dec @ AFC Wimbledon; 15 Dec @ Doncaster; 12 Dec v Blackpool; 8 Dec v Brentford U21 (EFL Trophy Knockout stage); 5 Dec @ Peterborough,True,E2
+Peterborough,2027-01-01,2,0,137,0,5,0,332,0,7,1,695,0,3,29 Dec @ Reading; 26 Dec v Wycombe; 19 Dec @ Wigan; 15 Dec v Notts County; 12 Dec v Barnsley; 9 Dec @ Plymouth (EFL Trophy Knockout stage); 5 Dec v Oxford,True,E2
+Plymouth,2027-01-01,2,0,253,0,4,0,605,0,6,2,928,0,3,29 Dec v MK Dons; 26 Dec @ Oxford; 19 Dec v Mansfield; 12 Dec @ Notts County; 9 Dec v Peterborough (EFL Trophy Knockout stage); 6 Dec @ Crewe (FA Cup),True,E2
+Reading,2027-01-01,2,0,75,0,4,0,237,0,5,1,237,0,3,29 Dec v Peterborough; 26 Dec @ Stevenage; 19 Dec v Leicester; 12 Dec @ Burton; 5 Dec v Stockport (FA Cup),True,E2
+Sheffield Wed,2027-01-01,2,0,66,0,3,0,66,0,4,0,157,0,3,29 Dec v Mansfield; 26 Dec @ Burton; 19 Dec v Luton; 10 Dec @ Leicester,True,E2
+Stevenage,2027-01-01,2,0,51,0,4,0,94,0,6,2,358,0,3,29 Dec @ Wycombe; 26 Dec v Reading; 18 Dec @ Cambridge; 12 Dec v Stockport; 8 Dec v Gillingham (EFL Trophy Knockout stage); 5 Dec @ Exeter (FA Cup),True,E2
+Stockport,2027-01-01,2,0,52,0,4,0,267,0,6,2,501,0,3,29 Dec v Huddersfield; 26 Dec @ Bradford; 19 Dec v MK Dons; 12 Dec @ Stevenage; 8 Dec v Port Vale (EFL Trophy Knockout stage); 5 Dec @ Reading (FA Cup),True,E2
+Wigan,2027-01-01,2,0,102,0,4,0,340,0,6,2,340,0,3,29 Dec v Notts County; 26 Dec @ Doncaster; 19 Dec v Peterborough; 12 Dec @ Luton; 8 Dec v Doncaster (EFL Trophy Knockout stage); 5 Dec v Barnsley (FA Cup),True,E2
+Wycombe,2027-01-01,3,1,111,0,5,1,280,0,6,2,280,0,3,29 Dec v Stevenage; 26 Dec @ Peterborough; 22 Dec v Arsenal U21 (EFL Trophy Knockout stage); 19 Dec v Doncaster; 12 Dec @ Mansfield; 4 Dec v MK Dons (FA Cup),True,E2
+Accrington,2027-01-01,2,0,62,0,4,0,315,0,5,1,315,0,3,29 Dec v Rotherham; 26 Dec @ Tranmere; 19 Dec v Chesterfield; 12 Dec @ Bristol Rovers; 8 Dec v Tranmere (EFL Trophy Knockout stage),True,E3
+Barnet,2027-01-01,3,1,65,0,5,1,284,0,6,2,583,0,3,29 Dec @ Gillingham; 26 Dec v Colchester; 22 Dec v Leicester (EFL Trophy Knockout stage); 19 Dec @ Grimsby; 12 Dec v Northampton; 6 Dec @ Plymouth Parkway (FA Cup),True,E3
+Bristol Rovers,2027-01-01,2,0,176,0,4,0,415,0,5,1,646,0,3,29 Dec @ Port Vale; 26 Dec v Walsall; 19 Dec @ Rochdale; 12 Dec v Accrington; 5 Dec @ Rotherham (FA Cup),True,E3
+Cheltenham,2027-01-01,2,0,85,0,4,0,275,0,5,1,431,0,3,29 Dec @ Northampton; 26 Dec v Port Vale; 19 Dec @ Gillingham; 12 Dec v Crewe; 5 Dec @ Chesterfield (FA Cup),True,E3
+Chesterfield,2027-01-01,2,0,86,0,4,0,171,0,6,2,171,0,3,29 Dec @ Walsall; 26 Dec v Northampton; 19 Dec @ Accrington; 12 Dec v Grimsby; 8 Dec v Oldham (EFL Trophy Knockout stage); 5 Dec v Cheltenham (FA Cup),True,E3
+Colchester,2027-01-01,2,0,90,0,5,0,367,0,6,1,367,0,3,29 Dec v Crawley; 26 Dec @ Barnet; 20 Dec v Fleetwood; 15 Dec v Port Vale; 12 Dec @ Salford; 5 Dec v Mansfield (FA Cup),True,E3
+Crawley,2027-01-01,2,0,119,0,4,0,446,0,5,0,650,0,3,29 Dec @ Colchester; 26 Dec v Gillingham; 19 Dec @ York; 12 Dec v Newport; 5 Dec @ Walsall,True,E3
+Crewe,2027-01-01,2,0,100,0,4,0,234,0,5,1,234,0,3,29 Dec v Tranmere; 26 Dec @ Fleetwood; 17 Dec v Salford; 12 Dec @ Cheltenham; 6 Dec v Plymouth (FA Cup),True,E3
+Exeter,2027-01-01,2,0,153,0,4,0,398,0,6,2,702,0,3,29 Dec @ Swindon; 26 Dec v Newport; 19 Dec @ Northampton; 12 Dec v Rochdale; 8 Dec @ Cambridge (EFL Trophy Knockout stage); 5 Dec v Stevenage (FA Cup),True,E3
+Fleetwood,2027-01-01,2,0,129,0,5,1,473,0,5,1,473,0,3,29 Dec @ York; 26 Dec v Crewe; 20 Dec @ Colchester; 17 Dec v Everton (EFL Cup); 12 Dec v Swindon,True,E3
+Gillingham,2027-01-01,2,0,61,0,4,0,364,0,5,1,440,0,3,29 Dec v Barnet; 26 Dec @ Crawley; 19 Dec v Cheltenham; 12 Dec @ Oldham; 8 Dec @ Stevenage (EFL Trophy Knockout stage),True,E3
+Grimsby,2027-01-01,2,0,147,0,4,0,245,0,5,1,245,0,3,29 Dec v Oldham; 26 Dec @ Salford; 19 Dec v Barnet; 12 Dec @ Chesterfield; 5 Dec v Oldham (FA Cup),True,E3
+Newport,2027-01-01,2,0,102,0,4,0,304,0,5,1,536,0,3,29 Dec v Shrewsbury; 26 Dec @ Exeter; 19 Dec v Oldham; 12 Dec @ Crawley; 5 Dec @ Rochdale (FA Cup),True,E3
+Northampton,2027-01-01,2,0,118,0,4,0,199,0,4,0,199,0,3,29 Dec v Cheltenham; 26 Dec @ Chesterfield; 19 Dec v Exeter; 12 Dec @ Barnet,True,E3
+Oldham,2027-01-01,2,0,138,0,4,0,364,0,6,2,559,0,3,29 Dec @ Grimsby; 26 Dec v York; 19 Dec @ Newport; 12 Dec v Gillingham; 8 Dec @ Chesterfield (EFL Trophy Knockout stage); 5 Dec @ Grimsby (FA Cup),True,E3
+Port Vale,2027-01-01,2,0,127,0,5,0,426,0,7,2,465,0,3,29 Dec v Bristol Rovers; 26 Dec @ Cheltenham; 19 Dec v Rotherham; 15 Dec @ Colchester; 12 Dec @ Shrewsbury; 8 Dec @ Stockport (EFL Trophy Knockout stage); 5 Dec v Leyton Orient (FA Cup),True,E3
+Rochdale,2027-01-01,2,0,58,0,4,0,392,0,5,1,392,0,3,29 Dec v Salford; 26 Dec @ Rotherham; 19 Dec v Bristol Rovers; 12 Dec @ Exeter; 5 Dec v Newport (FA Cup),True,E3
+Rotherham,2027-01-01,2,0,76,0,4,0,146,0,5,1,146,0,3,29 Dec @ Accrington; 26 Dec v Rochdale; 19 Dec @ Port Vale; 12 Dec v Walsall; 5 Dec v Bristol Rovers (FA Cup),True,E3
+Salford,2027-01-01,2,0,14,0,4,0,62,0,5,0,114,0,3,29 Dec @ Rochdale; 26 Dec v Grimsby; 17 Dec @ Crewe; 12 Dec v Colchester; 5 Dec @ Tranmere,True,E3
+Shrewsbury,2027-01-01,2,0,123,0,4,0,176,0,5,1,176,0,3,29 Dec @ Newport; 26 Dec v Swindon; 19 Dec @ Walsall; 12 Dec v Port Vale; 5 Dec v Burton (FA Cup),True,E3
+Swindon,2027-01-01,2,0,142,0,4,0,417,0,4,0,417,0,3,29 Dec v Exeter; 26 Dec @ Shrewsbury; 19 Dec v Tranmere; 12 Dec @ Fleetwood,True,E3
+Tranmere,2027-01-01,2,0,51,0,4,0,269,0,6,1,331,0,3,29 Dec @ Crewe; 26 Dec v Accrington; 19 Dec @ Swindon; 12 Dec v York; 8 Dec @ Accrington (EFL Trophy Knockout stage); 5 Dec v Salford,True,E3
+Walsall,2027-01-01,2,0,127,0,4,0,231,0,5,0,231,0,3,29 Dec v Chesterfield; 26 Dec @ Bristol Rovers; 19 Dec v Shrewsbury; 12 Dec @ Rotherham; 5 Dec v Crawley,True,E3
+York,2027-01-01,2,0,86,0,4,0,233,0,5,1,233,0,3,29 Dec v Fleetwood; 26 Dec @ Oldham; 19 Dec v Crawley; 12 Dec @ Tranmere; 5 Dec v Carlisle United (FA Cup),True,E3

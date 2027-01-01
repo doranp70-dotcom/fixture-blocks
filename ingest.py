@@ -327,6 +327,12 @@ def fix_id(div, home, away):
 
 def _kick_date(s):
     """'Sat 14 Nov 2026, 15:00 UTC' -> '14/11/2026' (kick-off date in UK time, as the fixtures file uses)."""
+    iso = re.match(r"^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?", s or "")
+    if iso:   # ISO kick-off as the subagents sometimes write it ('2026-12-29T19:30:00Z' = UTC)
+        ts = datetime(int(iso.group(1)), int(iso.group(2)), int(iso.group(3)), int(iso.group(4) or 0), int(iso.group(5) or 0))
+        if is_bst(ts):
+            ts += timedelta(hours=1)
+        return ts.strftime("%d/%m/%Y")
     m = re.search(r"(\d{1,2})\s+(\w{3})\w*\s+(\d{4})(?:,\s*(\d{1,2}):(\d{2}))?", s or "")
     if not m:
         return None
